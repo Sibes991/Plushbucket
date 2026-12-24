@@ -1460,7 +1460,9 @@ const ICO={
  air:`<svg class="ic" viewBox="0 0 30 44" aria-hidden="true"><g transform="translate(2 0)"><circle cx="13" cy="4" r="3"/><rect class="f" x="7" y="8" width="12" height="17" rx="3"/><path class="a" d="M13 25v6"/><rect class="f" x="9.5" y="29" width="7" height="8" rx="1.5"/><circle cx="13" cy="40" r="3"/></g></svg>`,
  coil:`<svg class="ic" viewBox="0 0 30 44" aria-hidden="true"><circle cx="15" cy="4" r="3"/><rect class="f" x="11" y="7" width="8" height="30" rx="2"/><path d="M7 9h16M8 35h14"/><path class="a" d="M8 12l14 3-14 3 14 3-14 3 14 3-14 3 14 3"/><circle cx="15" cy="40" r="3"/></svg>`};
 const forkIc=x=>/inverted/i.test(x.sub||"")?ICO.inv:/dual crown/i.test(x.sub||"")?ICO.dual:ICO.fork;
-function chips(id,items,cur,on){const el=$(id);if(el.tagName==="SELECT"){el.innerHTML=items.map(([v,lab])=>`<option value="${v}">${String(lab).replace(/<[^>]+>/g,"")}</option>`).join("");el.value=String(cur);el.onchange=()=>on(el.value);return}const had=el.contains(document.activeElement);el.innerHTML="";items.forEach(([v,lab,sub,ic])=>{const b=document.createElement("button");
+// text without its tags; no "<" can be left over
+const plain=h=>String(h).split("<").map((x,i)=>i?x.slice(x.indexOf(">")+1):x).join("");
+function chips(id,items,cur,on){const el=$(id);if(el.tagName==="SELECT"){el.innerHTML=items.map(([v,lab])=>`<option value="${v}">${plain(lab)}</option>`).join("");el.value=String(cur);el.onchange=()=>on(el.value);return}const had=el.contains(document.activeElement);el.innerHTML="";items.forEach(([v,lab,sub,ic])=>{const b=document.createElement("button");
  b.setAttribute("aria-pressed",String(String(v)===String(cur)));if(/^c-(brand|fork|year|ver|travel|damp|sbrand|shock|stroke)$/.test(id))b.addEventListener("click",()=>{USERPICK=true});b.innerHTML=(ic?`<span class="tx">${lab}${sub?`<small>${sub}</small>`:""}</span>${ic}`:lab+(sub?`<small>${sub}</small>`:""));if(ic)b.classList.add("hasic");b.onclick=()=>on(v);el.appendChild(b)});if(had){const p=el.querySelector('[aria-pressed="true"]');if(p)p.focus({preventScroll:true})}}
 const band10=w=>Math.max(0,Math.min(12,Math.floor((w-120)/10)));
 // rows of [from lb, to lb, high-speed, low-speed, rebound], all counted from fully closed
@@ -1940,7 +1942,7 @@ function gdData(){const tx=id=>$(id).textContent.trim(),fork=U.mode==="fork",sh=
 // the pump steps point at numbers "above" on the Spring page; here the numbers sit on the same screen
 const gdClean=t=>t.replace(/\s*\(see (above|below)\)/g,"").replace(/\s+above(?=\s*[.,;:()]|$)/g,"");
 function gdChips(t,D){const out=[],has=re=>re.test(t),num=x=>/\d/.test(x.v);
- const kw=l=>{const w=(l||"").split(" ")[0];if(!/\w/.test(w))return new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));return/^[A-Z]{2,}$/.test(w)?new RegExp("\\b"+w+"\\b"):new RegExp("\\b"+w.replace(/-/g,"\\-")+"\\b","i")};
+ const kw=l=>{const w=(l||"").split(" ")[0];const q=(/^\w/.test(w)?"\\b":"")+w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+(/\w$/.test(w)?"\\b":"");return new RegExp(q,!/\w/.test(w)||/^[A-Z]{2,}$/.test(w)?"":"i")};
  const PR=/\bpump (to|it|the)\b|pressure|psi|inflate|add air|\bfill|top (it )?(back )?up|gauge/i;
  if(has(/\bsag\b(?! check)/i))out.push({s:D.SG});
  else if(has(/reservoir|bladder|IFP/i)){const r=D.L["Reservoir bladder"]||D.L["Reservoir (IFP)"];if(r)out.push({row:["Reservoir",r]})}
@@ -1979,7 +1981,7 @@ function gdKnobSVG(n,T,ls){T=T>=n&&T>0?T:Math.max(n+4,12);const s=Math.min(22,30
  for(let i=0;i<18;i++){const[x1,y1]=gdPol(c,25,i*20),[x2,y2]=gdPol(c,21.5,i*20);kn+=`<line class="kn" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`}
  return`<svg class="gk" viewBox="0 0 80 80" aria-hidden="true" data-anim="knob" data-n="${n}" data-s="${s}" data-t="${T}" data-ls="${ls?1:""}"><g class="gk-t">${t}</g><g class="gk-k" transform="rotate(${(-n*s).toFixed(1)} ${c} ${c})"><circle class="gk-b" cx="${c}" cy="${c}" r="25"/>${kn}<line class="gk-p" x1="${c}" y1="${c-13}" x2="${c}" y2="${c-23}"/></g><circle class="gk-c" cx="${c}" cy="${c}" r="11"/><text class="gk-n" x="${c}" y="${c+4}" text-anchor="middle">${n}</text></svg>`}
 // a dial line gets the counting animation when it's a single click number, counted from fully closed
-function gdDialRow(t,html,D,anim){const txt=String(html).replace(/<[^>]+>/g,""),N=dialNums([[t,txt]]),n=t==="Rebound"?N.reb:t==="Compression"?N.lsc:null,T=!D?0:t==="Rebound"?D.tot.r:D.tot.l;
+function gdDialRow(t,html,D,anim){const txt=plain(html),N=dialNums([[t,txt]]),n=t==="Rebound"?N.reb:t==="Compression"?N.lsc:null,T=!D?0:t==="Rebound"?D.tot.r:D.tot.l;
  const ok=anim&&n!=null&&/counterclockwise from fully closed/.test(txt)&&!/^\D*\d+\s*[–-]\s*\d+/.test(txt)&&(t!=="Compression"||T>0);
  return ok?`<li class="gd-kr">${gdKnobSVG(n,T,/low-speed/i.test(txt))}<div><b>${t}</b>${html}<small class="gk-cap" aria-hidden="true">${n} click${n===1?"":"s"} out from closed</small></div></li>`:`<li><b>${t}</b>${html}</li>`}
 function gdAnimStart(root){gdStop();const rm=gdRM();
@@ -2057,7 +2059,7 @@ function gdRender(){const g=$("guide"),S=GD.steps,st=S[GD.i],D=GD.D,last=GD.i===
   <div class="gd-more"><button type="button" id="gd-damp">See what each dial does</button><button type="button" id="gd-card">Setup card</button></div>`}
  g.innerHTML=`<div class="gd-top"><div class="gd-wrap"><div class="gd-row"><div><b>First-time setup</b><small>${esc(D.name)}</small></div><button type="button" class="gd-x" id="gd-x">Close</button></div>
   <div class="ld-prog" aria-hidden="true">${S.map((x,i)=>`<i class="${i<=GD.i?"on":""}"></i>`).join("")}</div></div></div>
-  <div class="gd-body" id="gd-body"><div class="gd-wrap">${n?`<span class="gd-n">${n}</span>`:""}<h2 class="gd-h${h.replace(/<[^>]+>/g,"").length>70?" long":""}" id="gd-h" tabindex="-1">${h}</h2>${b}</div></div>
+  <div class="gd-body" id="gd-body"><div class="gd-wrap">${n?`<span class="gd-n">${n}</span>`:""}<h2 class="gd-h${plain(h).length>70?" long":""}" id="gd-h" tabindex="-1">${h}</h2>${b}</div></div>
   <div class="gd-foot"><div class="gd-wrap">${GD.i>0?`<button type="button" id="gd-back">Back</button>`:""}<button type="button" class="primary" id="gd-next">${GD.i===0?"Start":nx?`Next: your ${nx.kind==="shock"?"shock":"fork"}`:last?"Done":"Next"}</button></div></div>`;
  $("gd-x").onclick=()=>gdClose();if($("gd-back"))$("gd-back").onclick=()=>{GD.i--;gdRender()};
  $("gd-next").onclick=()=>{if(nx)gdNextPart(nx);else if(last)gdClose();else{GD.i++;gdRender()}};
@@ -2645,7 +2647,7 @@ function renderSpring(){
  $("n-help").textContent="A firmer, more supportive start of the travel."+(SHK[U.sb]&&U.mode==="shock"&&SHK[U.sb].shocks[U.sk].negGuess?" DVO doesn't publish how many fit; the app shows up to 2.":"");
  $("pv").textContent=coil?s.p+" lb/in":realP(s.p)+" psi";{const cc=Math.round(s.t*TCC),tc=$("t").closest(".ctl");$("tv").textContent=TCC?cc+" cc":s.t+" of "+TMAX+" max";tc.querySelector("label").textContent=U.mode==="shock"?"Volume spacers":"Tokens (volume spacers)";tc.querySelector("p").textContent=(TCC?(cc?ccMix(cc)+". ":"None fitted. ")+"Moves in 1 cc steps. ":"")+"More ramp-up at the end of the travel."}$("nv").textContent=s.n+" of "+NMAX+" max";if(ramp)$("rpv").textContent=s.rp+" psi";
  document.querySelector('label[for="p"]').textContent=coil?"Spring rate":"Air pressure";$("cut").setAttribute("aria-label",coil?"Cutaway of the coil spring":"Cutaway of the air spring");document.querySelector(".howto>summary").textContent=coil?"How to set it up":"How to pump it up";
- $("s-sum").innerHTML=`<div class="stats" style="margin-top:0"><div class="stat"><small>${coil?"Spring":"Pump to"}</small><strong class="big">${$("r-psi").textContent}</strong></div><div class="stat"><small>Sag target</small><strong>${$("r-sag").innerHTML}</strong></div><div class="stat"><small>${$("r-l3").textContent}</small><strong>${$("r-tok").textContent}</strong></div></div>`;
+ $("s-sum").innerHTML=`<div class="stats" style="margin-top:0"><div class="stat"><small>${coil?"Spring":"Pump to"}</small><strong class="big"></strong></div><div class="stat"><small>Sag target</small><strong></strong></div><div class="stat"><small></small><strong></strong></div></div>`;{const b=$("s-sum").querySelectorAll("strong");b[0].textContent=$("r-psi").textContent;b[1].append(...$("r-sag").cloneNode(true).childNodes);b[2].textContent=$("r-tok").textContent;b[2].previousElementSibling.textContent=$("r-l3").textContent}
  drawCut(CUT);renderLinks();
  $("cap").textContent=last?NOUN((coil&&CAPC[last])||CAP[last]):"Move a slider under Adjust the spring. The picture stays pinned at the top while you do, and a dashed line keeps "+(wr==="start"?"your starting setup":"the setup you set as comparison")+" on the graph.";
  $("vf").setAttribute("aria-pressed",String(!zoom));$("vs").setAttribute("aria-pressed",String(zoom));
