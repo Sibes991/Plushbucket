@@ -47,35 +47,37 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);ov
 .legal{margin:10px auto 4px;max-width:520px;text-align:left}.legal summary{cursor:pointer;text-align:center;font-weight:600;padding:8px 0;list-style-position:inside}.legal p{margin:4px 0 8px}
 .copy{margin:32px 4px 0;padding-top:14px;border-top:1px solid rgba(26,51,40,.12);text-align:center;font-size:.8rem;line-height:1.5;opacity:.7}.copy a{color:inherit;display:inline-block;padding:8px 2px;margin:-8px 0}
 main{max-width:640px;margin:0 auto;padding-block:0 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.hero{position:relative;margin:0 calc(50% - 50vw + (max(16px,env(safe-area-inset-left,0px)) - max(16px,env(safe-area-inset-right,0px))) / 2) 0 calc(50% - 50vw + (max(16px,env(safe-area-inset-right,0px)) - max(16px,env(safe-area-inset-left,0px))) / 2);background:var(--pine);color:var(--on-pine);padding:calc(28px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 58px max(16px,env(safe-area-inset-left,0px));clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),0 100%);overflow:hidden}
+.hero{position:relative;margin:0 calc(50% - 50vw + (max(16px,env(safe-area-inset-left,0px)) - max(16px,env(safe-area-inset-right,0px))) / 2) 0 calc(50% - 50vw + (max(16px,env(safe-area-inset-right,0px)) - max(16px,env(safe-area-inset-left,0px))) / 2);background:var(--pine);color:var(--on-pine);padding:calc(16px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px));clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),0 100%);overflow:hidden}
 .topo{position:absolute;inset:0;width:100%;height:100%}
 .topo .ct path{fill:none;stroke:var(--on-pine);stroke-opacity:.10;stroke-width:1}
 .topo .trail{fill:none;stroke:var(--accent);stroke-width:3.5;stroke-dasharray:10 7;stroke-linecap:round;opacity:.95}
 .hero-in{position:relative;max-width:608px;margin:0 auto}
-.brand{display:inline-flex;align-items:center;gap:8px;margin:0 0 10px;font:italic 800 condensed 1.05rem/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--on-pine)}
-.slogan{margin:-4px 0 12px;font:italic 600 .92rem/1.3 var(--display);color:var(--accent);letter-spacing:.01em}
+.brand{display:inline-flex;align-items:center;gap:8px;margin:0 0 8px;font:italic 800 condensed 1.05rem/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--on-pine)}
+.slogan{margin:0 0 8px;font:italic 600 .92rem/1.3 var(--display);color:#ff7a2e;letter-spacing:.01em}
 .brand i{width:22px;height:4px;border-radius:2px;background:var(--accent);display:inline-block}
-h1{font:italic 800 condensed 2.6rem/.95 var(--display);margin:0;text-wrap:balance;letter-spacing:-.005em}
-.sub{color:var(--pine-mut);margin:10px 0 0;max-width:42ch;font-size:1rem}
+h1{font:italic 800 condensed 2.15rem/1 var(--display);margin:0;text-wrap:balance;letter-spacing:-.005em}
+.sub{color:var(--pine-mut);margin:4px 0 0;max-width:46ch;font-size:.95rem;line-height:1.4;min-height:2.8em}
 h2{font:italic 700 semi-condensed 1.35rem/1.15 var(--display);margin:0;text-wrap:balance}
 .h2{font:italic 700 semi-condensed 1.3rem/1.1 var(--display);margin:28px 0 8px}
 p{margin:0}
-.fk{color:var(--muted);font-size:.92rem}
-button{font:inherit;font-weight:600;font-size:.95rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;min-height:42px;padding:8px 16px;cursor:pointer}
+.fk{color:var(--muted);font-size:.92rem;line-height:1.45}
+button{font:inherit;font-weight:600;font-size:.95rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 16px;cursor:pointer}
+button:disabled{opacity:.45;cursor:not-allowed}
+@media (hover:hover){button:not(:disabled):hover{border-color:var(--accent)}.primary:not(:disabled):hover{filter:brightness(1.06)}}
 button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent);border-radius:10px;font:italic 700 semi-condensed 1.05rem/1 var(--display);padding:12px 20px;min-height:48px}
-.link{border:0;background:none;padding:6px 4px;min-height:36px;color:var(--accent-ink)}
+.link{border:0;background:none;padding:6px 4px;min-height:44px;color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 /* top nav */
 .tabs>button{flex:1;border:0;background:none;color:var(--muted);min-height:40px}
 .tabs>button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
-.ctx{margin:14px 2px 0;color:var(--muted);font-size:.9rem}
+.ctx{display:flex;align-items:center;gap:4px 12px;margin:12px 2px 0;color:var(--muted);font-size:.9rem;line-height:1.35}.ctx>span{flex:1;min-width:0}
 .ctx b{color:var(--ink);font-weight:600}
 /* segmented + chips */
 .chips,.seg{display:flex;flex-wrap:wrap;gap:6px}
 .chips.scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -4px;padding:2px 4px 6px;-webkit-overflow-scrolling:touch}.chips.scroll::-webkit-scrollbar{display:none}.chips.scroll button{flex:0 0 auto;white-space:nowrap}
-.profrow{margin:-4px 0 14px}.proflab{display:block;font-weight:600;margin:0 0 6px;opacity:.75}
+.profrow{margin:-4px 0 14px}.proflab{display:block;font-size:.88rem;font-weight:600;margin:0 0 6px;color:var(--muted)}
 .profbox{border-left:4px solid var(--accent,#e8701a);background:rgba(232,112,26,.08);border-radius:10px;padding:10px 14px;margin:12px 0}.profbox p{margin:0 0 6px}.profbox ul{margin:0;padding-left:18px}.profbox li{margin:4px 0}.profbox .fk{margin:8px 0 0}
-.chips button,.seg button{min-height:38px;padding:6px 14px;font-weight:500}
+.chips button,.seg button{min-height:40px;padding:6px 14px;font-weight:500;border-radius:999px}
 .chips button[aria-pressed="true"],.seg button[aria-pressed="true"],.seg button[aria-selected="true"]{background:var(--sel-bg);border-color:var(--sel-bg);color:var(--sel-ink)}
 .mode{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;background:var(--sunk);border-radius:12px}
 .mode button{border:0;background:none;border-radius:9px;min-height:44px;font-size:1rem}
@@ -96,26 +98,27 @@ select,input[type=number],input[type=date],input[type=text],input[type=url]{font
 .tiles button[aria-pressed="true"] small{color:var(--sel-mut)}
 .tiles button.hasic{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px;padding-right:8px}
 .tiles .tx{min-width:0}
-.tiles .ic{width:30px;height:44px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
-.tiles .ic .a{stroke:var(--accent)}.tiles .ic .f{fill:currentColor;fill-opacity:.12}
+.ic{width:30px;height:44px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ic .a{stroke:var(--accent)}.ic .f{fill:currentColor;fill-opacity:.12}
+.tiles .ic{opacity:.75}
 .tiles button[aria-pressed="true"] .ic{opacity:1}
 .rider{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
 .rider input[type=number]{width:7em;font-size:1.15rem;font-weight:600}
 .sw{display:inline-flex;align-items:center;gap:10px;font-weight:600;cursor:pointer;min-height:40px}
 .sw input{width:22px;height:22px;accent-color:var(--accent);margin:0}
 /* result */
-.result{border-top:6px solid var(--accent)}
+.result{border-top:4px solid var(--accent)}
 .result h2{font:600 1rem/1.35 var(--body);color:var(--muted)}
 .stats{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:12px;margin:14px 0 4px}
 .stat{min-width:0}
 .stat small{display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
-.stat strong{display:block;font:italic 700 condensed 1.9rem/1.05 var(--display);font-variant-numeric:tabular-nums;margin-top:4px}
-.stat strong.big{font-size:3.2rem;font-weight:800;color:var(--accent-ink)}
+.stat strong{display:block;font:italic 700 condensed 1.65rem/1.1 var(--display);font-variant-numeric:tabular-nums;margin-top:4px}
+.stat strong.big{font-size:3.2rem;line-height:1;font-weight:800;color:var(--accent-ink)}
 .stat em{font-style:normal;color:var(--muted);font-size:.85rem}
 @media (max-width:430px){.stats{grid-template-columns:1fr 1fr}.stats .stat:first-child{grid-column:1/-1}}
 .lines{list-style:none;margin:12px 0 0;padding:0;display:grid}
-.lines li{padding:10px 0;border-top:1px solid var(--line);font-size:.97rem}
-.lines li b{display:block;font-size:.9rem;color:var(--accent-ink);font-weight:700;margin-bottom:2px}
+.lines li{padding:10px 0;border-top:1px solid var(--line);font-size:1rem;line-height:1.45}
+.lines li b{display:block;font-size:.88rem;color:var(--muted);font-weight:600;margin-bottom:1px}
 .stat strong em{display:block;font:normal 500 normal .85rem/1.3 var(--body);color:var(--muted);margin-top:2px}
 .notes2{list-style:none;margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--line);display:grid;gap:6px;color:var(--muted);font-size:.88rem}
 .notes2:empty{display:none}
@@ -159,28 +162,29 @@ body.landing .bnav,body.landing .steps,body.landing [role=tabpanel],body.landing
 .ld-pick{display:grid;gap:10px}
 .ld-pick button{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:14px;text-align:left;min-height:76px;padding:12px 16px;border-radius:14px;background:var(--surface);font:italic 700 condensed 1.45rem/1.1 var(--display)}
 .ld-pick button small{display:block;font:400 .85rem/1.3 var(--body);color:var(--muted);margin-top:2px}
-.ld-pick .ics{display:flex;gap:2px;color:var(--accent)}.ld-pick .ic{width:26px;height:38px}
+.ld-pick .ics{display:flex;gap:4px;color:var(--ink);width:60px;justify-content:center}.ld-pick .ic{width:26px;height:38px}
 .ld-pick button:hover{border-color:var(--accent)}
 .ld-nav{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-top:16px}
 .ld-nav .primary{flex:1}
 .ld-sum{margin:0;padding:10px 12px;border-radius:10px;background:var(--sunk);list-style:none;display:grid;gap:4px;font-size:.92rem}
 .ld-sum b{font-weight:600}
-.ld-skip{display:block;margin:14px auto 0}
+.ld-skip{display:block;margin:2px auto 0}
 .addg{margin:14px 0 0;padding:12px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;background:var(--surface)}
 .addg h3{margin:0 0 2px;font-size:1rem}.addg p{margin:0 0 8px;color:var(--muted);font-size:.9rem}
 .addg .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.addg input{flex:1 1 100%;min-width:0;font:inherit;font-size:1rem;color:var(--ink);background:var(--sunk);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 12px}
 .addg .done{color:var(--ok);font-weight:600}
 .gadd{flex:none;border-style:dashed;border-radius:12px;min-height:52px;padding:6px 14px;font-weight:600;color:var(--accent-ink)}
 .savebar input{flex:1;min-width:0;font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 12px}
+.svc-empty{margin:10px 0 0;padding:14px 16px;border:1px dashed var(--line);border-radius:var(--r);color:var(--muted)}
 .savebar .done{color:var(--ok);font-weight:600;align-self:center}
-.link{border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;background:var(--surface);padding:12px 14px;margin:12px 0 0}
-.link h3{margin:0 0 6px;font:italic 700 semi-condensed 1.05rem/1.2 var(--display)}
-.link ul{margin:6px 0 0;padding-left:1.1em;display:grid;gap:4px}
-.link .chg{font-variant-numeric:tabular-nums;font-weight:600}
-.link button{margin-top:10px}
-.cta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.lnk{border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;background:var(--surface);padding:12px 14px;margin:12px 0 0}
+.lnk h3{margin:0 0 6px;font:italic 700 semi-condensed 1.05rem/1.2 var(--display)}
+.lnk ul{margin:6px 0 0;padding-left:1.1em;display:grid;gap:4px}
+.lnk .chg{font-variant-numeric:tabular-nums;font-weight:600}
+.lnk button{margin-top:10px}
+.cta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}.cta .primary{flex:1}
 /* learn */
-.steps{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 0}
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0}
 .steps::before{content:"";position:absolute;left:8%;right:8%;top:50%;border-top:2px dashed var(--line);z-index:0}
 .steps button{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;min-height:48px;background:var(--surface);color:var(--muted);padding:6px 8px;font-weight:600}
 .steps b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1.5px solid currentColor;font-size:.8rem;flex:none}
@@ -207,6 +211,7 @@ svg text.lv{fill:var(--accent-ink)}
 .pnl .stats{grid-template-columns:1fr 1fr;margin:8px 4px 2px}
 .pnl .stats .stat:first-child{grid-column:auto}
 .pnl .seg{margin:4px 2px 10px}
+#scn{flex-wrap:nowrap}#scn button{flex:1 1 auto;padding:6px 4px;font-size:.88rem;min-width:0;line-height:1.2}
 .cap{margin:12px 2px 0;min-height:3em}
 .verdict{margin:12px 4px 2px;font-weight:600;border-left:4px solid var(--accent);padding:2px 0 2px 10px}
 #cut{background:var(--sunk);border-radius:10px}
@@ -235,9 +240,9 @@ svg text.lv{fill:var(--accent-ink)}
 .cutstat strong{display:block;font:italic 800 condensed 1.6rem/1.1 var(--display);font-variant-numeric:tabular-nums;margin-top:2px}
 .cutstat div.now strong{color:var(--accent-ink)}
 .cutstat em{display:block;font-style:normal;font-size:.78rem;color:var(--muted);line-height:1.25}
-.why{margin:10px 2px 0;padding:8px 10px;border-left:4px solid var(--accent);background:var(--sunk);border-radius:0 8px 8px 0;font-size:.92rem}
+p.why{margin:10px 2px 0;padding:8px 10px;border-left:4px solid var(--accent);background:var(--sunk);border-radius:0 8px 8px 0;font-size:.92rem}
 .stops{display:flex;flex-wrap:wrap;gap:6px;margin:8px 4px 0}
-.stops button{min-height:36px;padding:4px 12px;font-size:.88rem}
+.stops button{min-height:40px;padding:4px 12px;font-size:.88rem}#stops button{padding:4px 2px;flex:1 1 auto;min-width:0}
 .howread{margin:2px 4px 10px;padding-left:18px;font-size:.92rem;color:var(--muted)}
 .howread li{margin:3px 0}.howread b{color:var(--ink)}
 .h3s{margin:2px 4px 6px;font-size:1.02rem}
@@ -265,14 +270,14 @@ svg text.lv{fill:var(--accent-ink)}
 .readme{margin:0 2px 6px}.readme summary{cursor:pointer;font-weight:600;font-size:.92rem;color:var(--accent-ink);padding:4px 0}
 .readme .howread{margin:4px 0 6px}
 #s-sum{padding-top:12px;padding-bottom:12px}
-#s-sum .stats{grid-template-columns:1.2fr 1fr 1fr;gap:8px}
+#s-sum .stats{grid-template-columns:1.1fr 1fr 1.2fr;gap:8px}
 #s-sum .stats .stat:first-child{grid-column:auto}
-#s-sum .stat strong{font-size:1.25rem}#s-sum .stat strong.big{font-size:1.9rem}
+#s-sum .stat strong{font-size:1.15rem}#s-sum .stat strong.big{font-size:1.9rem}
 #s-sum .stat strong em{font-size:.75rem}
 .cutstat strong{font-size:1.35rem}.cutstat div{padding:6px 8px}.cutstat em{font-size:.74rem}
 .stops{flex-wrap:nowrap}.stops button{flex:1 1 0;min-width:0;padding:4px 4px;font-size:.84rem;white-space:nowrap}
 .pnl .stats .stat strong{font-size:1.5rem}
-.why{padding:6px 10px;font-size:.88rem}
+p.why{padding:6px 10px;font-size:.88rem}
 .ctl{display:grid;gap:4px;padding:14px 0;border-top:1px solid var(--line)}
 .ctl:first-child{border-top:0}
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-weight:600}
@@ -329,7 +334,7 @@ button.ghost{border-color:transparent;color:var(--muted);background:none}
 /* iOS Safari gives date inputs a fixed intrinsic width that ignores width:100% and spills out of the grid */
 input[type=date]{-webkit-appearance:none;appearance:none;display:block;max-width:100%;text-align:left}
 input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
-.rides{list-style:none;margin:0;padding:0}.rides li{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:6px 0;gap:8px}
+.rides{list-style:none;margin:0;padding:0}.rides li:last-child{border-bottom:0}.rides li{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:6px 0;gap:8px}
 #ride-parts{display:grid;gap:2px}
 .hr-rides li{flex-wrap:wrap;align-items:flex-start;padding:8px 0}.hr-rides .sw{min-height:36px;align-items:flex-start;font-weight:600}
 .hr-rides .sw input{margin-top:2px}.hr-rides small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
@@ -343,7 +348,7 @@ input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 .scard .sc-h{display:flex;justify-content:space-between;align-items:baseline;font:italic 800 .8rem var(--display);letter-spacing:.14em;color:#b4480f}.scard .sc-h span{font:500 .78rem var(--body,inherit);letter-spacing:0;color:#4b5c53}
 .scard h2{margin:4px 0 0;font:italic 800 semi-condensed 1.5rem/1.1 var(--display);color:#13221b}.scard .sc-sub{margin:2px 0 0;color:#4b5c53}
 .scard h3{margin:12px 0 6px;padding-top:10px;border-top:2px solid #1a3328;font:700 .92rem/1.25 var(--body,inherit);color:#13221b}
-.scard .sc-st{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.scard .sc-st div{background:#f1f3ee;border-radius:8px;padding:6px 8px}.scard .sc-st small{display:block;color:#4b5c53;font-size:.72rem}.scard .sc-st b{font:italic 800 semi-condensed 1.15rem/1.15 var(--display);color:#b4480f}
+.scard .sc-st{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:6px}.scard .sc-st div{background:#f1f3ee;border-radius:8px;padding:6px 8px}.scard .sc-st small{display:block;color:#4b5c53;font-size:.72rem}.scard .sc-st b{font:italic 800 condensed 1.12rem/1.2 var(--display);color:#b4480f}
 .scard ul{list-style:none;margin:6px 0 0;padding:0}.scard li{padding:3px 0;border-bottom:1px solid #e3e7df}.scard li b{color:#13221b}
 .scard .sc-f{margin:10px 0 0;font-size:.74rem;color:#4b5c53}
 .scbtns{max-width:460px;margin:10px auto 0;display:flex;gap:8px;justify-content:flex-end;align-items:center}.scbtns .fk{margin:0;flex:1;color:#f6efe4}
@@ -352,7 +357,7 @@ input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 @media print{body>*:not(#card-ov){display:none!important}#card-ov{position:static;background:#fff;padding:0}.scbtns{display:none}.scard{max-width:none}}
 /* bracketing and shop mode */
 .brk-feel{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.brk-feel div{background:var(--sunk);border-radius:10px;padding:10px 12px;font-size:.92rem}.brk-feel b{display:block;margin-bottom:2px}
-.brk-runs{display:grid;gap:8px;margin-top:12px}.brk-run{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.brk-runs{display:grid;gap:8px;margin-top:12px}.brk-run>*{min-width:0}.brk-run{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
 .brk-run .lt{font:italic 800 semi-condensed 1.6rem/1 var(--display);color:var(--accent-ink);width:1.4em;text-align:center}.brk-run .cl{font-weight:700}.brk-run small{display:block;color:var(--muted);font-size:.84rem}
 .brk-run button{min-height:40px;padding:6px 12px}.brk-run.on{border:2px solid var(--accent);background:var(--sunk)}
 .brk-res{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--sunk);border-left:4px solid var(--accent)}.brk-res p{margin:0 0 8px}.brk-btns{display:flex;flex-wrap:wrap;gap:8px}
@@ -373,10 +378,10 @@ input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 .tipjar h3{margin:0 0 6px}.tipjar p{margin:0 0 12px}.tiprow{display:flex;flex-wrap:wrap;gap:10px}.tiprow button{flex:1 1 140px;min-height:48px}
 /* Ko-fi button, top right of the website header (hidden in the apps by .native .kofi) */
 .hero-in{position:relative}
-.kofi-top{position:absolute;top:-9px;right:0;display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 14px;border-radius:999px;background:var(--accent);color:#1a1208;font-weight:700;font-size:.92rem;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.kofi-top{position:absolute;top:-7px;right:0;display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 14px;border-radius:999px;background:var(--accent);color:#1a1208;font-weight:700;font-size:.92rem;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.25)}
 .kofi-top:hover{filter:brightness(1.07)}.kofi-top:focus-visible{outline:3px solid #f6efe4;outline-offset:2px}
 @media (max-width:380px){.kofi-top .kf-long{display:none}}
-@media (max-width:430px){.kofi-top{font-size:.82rem;padding:0 12px;gap:5px;top:-10px;min-height:34px}}
+@media (max-width:430px){.kofi-top{font-size:.82rem;padding:0 12px;gap:5px;top:-8px;min-height:34px}}
 .kofi-top svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 /* trail notes */
 textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--sunk);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:64px;resize:vertical}
@@ -393,8 +398,8 @@ textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--sunk);bor
 .tnl .tx,.tnl .oc .tx{background:none;border:0;box-shadow:none;color:var(--accent-ink);font-weight:600;min-height:34px;padding:4px 6px;text-decoration:underline}
 #tn-list:not(:empty){margin-top:10px}
 /* tabs */
-.bnav{display:flex;gap:6px;margin:18px 0 14px;padding:6px;background:var(--pine);border-radius:18px;border:2px solid var(--accent);box-shadow:0 6px 18px rgba(12,23,18,.22)}
-.bnav button{flex:1;border:0;background:none;border-radius:13px;min-height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font:italic 800 condensed 1.12rem/1 var(--display);letter-spacing:.01em;color:var(--on-pine);padding:8px 4px}
+.bnav{display:flex;gap:6px;margin:14px 0 12px;padding:5px;background:var(--pine);border-radius:16px;border:1px solid var(--line);box-shadow:0 4px 14px rgba(12,23,18,.18)}
+.bnav button{flex:1;border:0;background:none;border-radius:12px;min-height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font:italic 800 condensed 1.12rem/1 var(--display);letter-spacing:.01em;color:var(--on-pine);padding:8px 4px}
 .bnav button svg{width:26px;height:26px;flex:none;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .bnav button:hover{background:rgba(255,255,255,.07)}
 .bnav button span{white-space:nowrap}
@@ -409,7 +414,7 @@ textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--sunk);bor
 .pick-sum .ps-ic{grid-row:1/4;grid-column:1}.ps-tx{display:contents}
 .ps-tx small{grid-row:1;grid-column:2}.ps-tx b{grid-row:2;grid-column:2/4}.ps-tx span{grid-row:3;grid-column:2/4}
 .pick-sum .ps-ch{grid-row:1;grid-column:3}
-.ps-ic{display:flex;color:var(--ink)}.ps-ic .ic{width:30px;height:44px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.ps-ic .ic .a{stroke:var(--accent)}.ps-ic .ic .f{fill:currentColor;fill-opacity:.12}
+.ps-ic{display:flex;color:var(--ink)}
 .ps-tx small{display:block;font-size:.78rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
 .ps-tx b{display:block;font:italic 700 condensed 1.45rem/1.1 var(--display);margin-top:1px}
 .ps-tx span{display:block;color:var(--muted);font-size:.9rem;line-height:1.35;margin-top:2px}
@@ -469,7 +474,7 @@ body.gd-on{overflow:hidden}
 .gauge.pb{margin-bottom:32px}
 /* "Set it up now" is the easy mode */
 /* shop mode tab */
-#pane-p .card{margin-top:18px}
+#pane-p .card{margin-top:18px}#shop>.grid2{align-items:end}#shop-parts .fk{margin-top:8px}
 #pane-p .shop-hint{margin:0}#shop-list:empty{display:none}
 /* four tabs in the bottom bar: on small phones, let the longer labels take more room */
 @media (max-width:380px){.bnav{gap:4px;padding:5px}.bnav button{flex:1 1 auto;font-size:.9rem;padding:8px 3px}}
@@ -478,7 +483,7 @@ body.gd-on{overflow:hidden}
 /* first-time setup and the setup card, side by side and the same size */
 .r-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .r-btns button{width:100%;min-height:48px;padding:8px 10px}
-.r-btns .gd-btn{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.r-btns .gd-btn{background:var(--accent-soft);border-color:var(--accent);color:var(--ink)}
 .tcard-row{margin:14px 0 0}.tcard-row button{width:100%;min-height:48px;padding:8px 10px}
 .r-acts .why-t{justify-self:start}
 @media (max-width:360px){.r-btns button{font-size:.9rem;padding:8px 4px}}
@@ -514,13 +519,14 @@ svg text.gk-n{font:700 11px var(--body);fill:var(--ink);font-variant-numeric:tab
 /* Big landscape screens: the iPhone Duo open and turned sideways, iPads, computers (html.wide is set by wideCheck).
    Two pages at once: your fork or shock and its numbers on the left; Spring, Damping, Service or Shop on the right. */
 html.wide,html.wide body{height:100%;overflow:hidden}
-html.wide main{max-width:none;height:100vh;height:100dvh;box-sizing:border-box;margin:0;padding:0 max(18px,env(safe-area-inset-right,0px)) 0 max(12px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:96px minmax(0,600px) minmax(0,720px);justify-content:center;grid-template-rows:auto auto minmax(0,1fr);column-gap:20px}
+html.wide body{display:flex;flex-direction:column}html.wide body>.inst{flex:none}
+html.wide main{width:100%;flex:1 1 0;min-height:0;max-width:none;height:auto;box-sizing:border-box;margin:0;padding:0 max(18px,env(safe-area-inset-right,0px)) 0 max(12px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:96px minmax(0,600px) minmax(0,720px);justify-content:center;grid-template-rows:auto auto minmax(0,1fr);column-gap:20px}
 html.wide .hero{grid-column:2/4;grid-row:1;margin:0;padding:calc(env(safe-area-inset-top,0px) + 12px) 22px 14px;border-radius:0 0 20px 20px;overflow:hidden}
 html.wide .hero-in{max-width:none;display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:baseline}
 html.wide .hero .brand{grid-column:1;grid-row:1;margin:0}
-html.wide .hero .slogan{grid-column:2;grid-row:1;margin:0;font-size:.82rem}
+@media (min-width:600px) and (max-width:680px){html.wide .kofi-top span{display:none}}html.wide .hero .slogan{grid-column:2;grid-row:1;margin:0;font-size:.82rem}
 html.wide h1{grid-column:1/3;grid-row:2;font-size:1.7rem;margin-top:6px}
-html.wide .hero .sub{grid-column:1/3;grid-row:3;margin-top:3px;font-size:.92rem;max-width:none}
+html.wide .hero .sub{grid-column:1/3;grid-row:3;margin-top:3px;font-size:.92rem;max-width:none;min-height:0}
 html.wide .bnav{grid-column:1;grid-row:1/4;flex-direction:column;justify-content:flex-start;gap:8px;margin:calc(env(safe-area-inset-top,0px) + 12px) 0 calc(env(safe-area-inset-bottom,0px) + 12px);padding:8px 6px;border-radius:20px}
 html.wide .bnav button{flex:none;min-height:78px;font-size:.86rem;padding:10px 2px}
 html.wide .bnav button span{white-space:normal;text-align:center;line-height:1.05}
@@ -568,16 +574,17 @@ html.w3 #landing{grid-column:2/5}
 html.w3 body.landing #landing,html.w3 body.landing .hero{grid-column:1/5}
 /* narrow columns: pressure on its own line, sag and tokens side by side under it */
 html.wide #pane-u,html.wide #pane-s,html.wide #pane-d{container-type:inline-size}
-@container (max-width:350px){.stats{grid-template-columns:1fr 1fr;row-gap:8px}.stats>.stat:first-child{grid-column:1/-1}.stats>.stat:first-child small{display:inline;margin-right:8px}.stats .stat strong:not(.big){font-size:1.6rem}}
+@container (max-width:420px){.stats{grid-template-columns:1fr 1fr;row-gap:8px}.stats>.stat:first-child{grid-column:1/-1}.stats>.stat:first-child small{display:inline;margin-right:8px}.stats .stat strong:not(.big){font-size:1.6rem}}
 .w3h{display:none}
 html.w3 .w3h{display:flex;align-items:center;gap:10px;margin:14px 0 6px;font:italic 800 condensed 1.35rem/1 var(--display);color:var(--ink)}
 html.w3 .w3h b{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--on-accent);font:800 .95rem/1 var(--display);font-style:normal}
 
 /* Trail session, tune log, prep checklist */
+#ts-in>.field{margin-top:18px}#ts-in>.ts-btns{margin-top:16px}#ts-in .lab{color:var(--ink)}
 .ts-tips{margin:4px 0 0;padding-left:20px}.ts-tips>li{margin:5px 0}
 .prep{margin:8px 0;border:1px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--surface)}
-.prep summary{cursor:pointer;font-weight:600}.prep ul{margin:8px 0 2px;padding-left:20px}.prep li{margin:4px 0;font-size:.95rem}
-.ts-dials{display:grid;gap:8px}.ts-dials label{display:flex;justify-content:space-between;align-items:center;gap:10px}.ts-dials input{width:88px}
+.prep summary{cursor:pointer;font-weight:600;padding:9px 0}.prep ul{margin:8px 0 2px;padding-left:20px}.prep li{margin:4px 0;font-size:.95rem}
+.ts-dials{display:grid;gap:8px}.ts-dials label{display:flex;justify-content:space-between;align-items:center;gap:10px}.ts-dials input{width:80px;flex:none;text-align:center}
 .ts-h{display:flex;justify-content:space-between;align-items:baseline;gap:4px 10px;flex-wrap:wrap}.ts-h small{color:var(--muted)}
 .ts-set{list-style:none;margin:10px 0;padding:0;display:grid;gap:4px}
 .ts-set li{display:flex;justify-content:space-between;gap:8px;padding:7px 10px;border-radius:8px;background:var(--sunk)}
@@ -612,7 +619,6 @@ html.w3 .w3h b{display:grid;place-items:center;width:28px;height:28px;border-rad
 </div>
 </header>
 <section id="landing" hidden aria-live="polite"></section>
-<p class="ctx" id="ctx" hidden></p>
 <nav class="bnav" role="tablist" aria-label="Sections">
 <button role="tab" id="tb-u" aria-selected="true" aria-controls="pane-u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12M8 3v9M16 3v9M7 12h2v9H7zM15 12h2v9h-2z"/></svg><span>My fork</span></button>
 <button role="tab" id="tb-k" aria-selected="false" aria-controls="pane-u"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><circle cx="12" cy="20" r="2"/><path d="M12 6v2M12 16v2M9 8h6v4H9zM10 12l4 1-4 1 4 1"/></svg><span>My shock</span></button>
@@ -621,6 +627,7 @@ html.w3 .w3h b{display:grid;place-items:center;width:28px;height:28px;border-rad
 <button role="tab" id="tb-p" aria-selected="false" aria-controls="pane-p" aria-label="Shop mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9 5 4h14l1.5 5z"/><path d="M5 9v11h14V9"/><path d="M10 20v-6h4v6"/></svg><span>Shop</span></button>
 </nav>
 <div class="steps" id="learn-head" role="tablist" aria-label="Setup steps"><button role="tab" id="st-u" aria-selected="true" aria-controls="pane-u"><b>1</b><span id="st-u-l">Fork</span></button><button role="tab" id="tb-s" aria-selected="false" aria-controls="pane-s"><b>2</b><span>Spring</span></button><button role="tab" id="tb-d" aria-selected="false" aria-controls="pane-d"><b>3</b><span>Damping</span></button></div>
+<p class="ctx" id="ctx" hidden></p>
 
 <!-- SETUP -->
 <div id="pane-u" role="tabpanel" aria-labelledby="tb-u">
@@ -634,8 +641,8 @@ html.w3 .w3h b{display:grid;place-items:center;width:28px;height:28px;border-rad
 <div class="field"><span class="lab">Fork</span><div class="tiles" id="c-fork"></div></div>
 <div class="grid2">
 <div class="field"><label for="c-year">Model year</label><select id="c-year"></select></div>
-<div class="field wide" id="ver-row"><label for="c-ver">Version</label><select id="c-ver"></select></div>
 <div class="field"><label for="c-travel">Travel</label><select id="c-travel"></select></div>
+<div class="field wide" id="ver-row"><label for="c-ver">Version</label><select id="c-ver"></select></div>
 <div class="field wide"><label for="c-damp">Damper</label><select id="c-damp"></select></div>
 </div>
 </div>
@@ -754,7 +761,7 @@ html.w3 .w3h b{display:grid;place-items:center;width:28px;height:28px;border-rad
 </div>
 <div class="cutstat" id="cutstat"></div>
 <p class="why" id="cutwhy"></p>
-<div class="scrub"><label for="spt" id="spt-l">Push the fork into its travel</label><div class="srow"><input id="spt" type="range" min="0" max="95" step="1" value="0"><button class="link" id="sanim">Animate</button></div></div>
+<div class="scrub"><label for="spt" id="spt-l">Push the fork into its travel</label><div class="srow"><input id="spt" type="range" min="0" max="95" step="1" value="0"><button id="sanim">Animate</button></div></div>
 <div class="stops" id="stops"></div>
 <p class="cutcap" id="cutcap"></p>
 <h3 class="ctl-h">Adjust the spring <small>The picture stays pinned at the top while you slide.</small></h3><section class="controls" id="ctl-s">
@@ -767,7 +774,7 @@ html.w3 .w3h b{display:grid;place-items:center;width:28px;height:28px;border-rad
 <div class="minor" id="smin"></div>
 </section>
 <p class="cap" id="cap"></p>
-<section class="link" id="slink" hidden></section>
+<section class="lnk" id="slink" hidden></section>
 <div class="cta"><button id="back-u">Back</button><button class="primary" id="go-d">Next: set the damping</button></div>
 </div>
 
@@ -804,7 +811,7 @@ html.w3 .w3h b{display:grid;place-items:center;width:28px;height:28px;border-rad
 <div class="minor" id="dmin"><button class="link" id="play">Replay</button></div>
 </section>
 <p class="cap" id="cap2"></p>
-<section class="link" id="dlink"></section>
+<section class="lnk" id="dlink"></section>
 <details class="sect" id="bikechk"><summary>Check rebound on the bike</summary><div class="sect-body" id="bikechk-body"></div></details>
 <details class="sect" id="trailtune"><summary>Tune it on the trail</summary><div class="sect-body" id="trailtune-body"></div></details>
 <details class="sect"><summary>Something feels wrong?</summary><div class="sect-body" id="fixes"></div></details>
@@ -823,7 +830,7 @@ html.w3 .w3h b{display:grid;place-items:center;width:28px;height:28px;border-rad
 <h2 class="h2">Trail notes</h2>
 <section class="card picker" style="margin-top:0">
 <p class="fk" style="margin-top:0">How did it ride? Pick the closest match and the app shows one change to try next ride. Notes are saved with your service log and backup.</p>
-<p class="fk" id="tn-empty" hidden>Add your fork or shock on the Service page first, then come back after a ride. <button type="button" class="link" id="tn-go-v">Go to Service</button></p>
+<p class="fk" id="tn-empty" hidden>Add your fork or shock under Service first, then come back after a ride. <button type="button" class="link" id="tn-go-v">Go to Service</button></p>
 <div id="tn-form">
 <div class="field"><span class="lab">Which part</span><div class="chips" id="tn-part"></div></div>
 <div class="field"><label for="tn-text">What you felt (optional)</label><textarea id="tn-text" rows="2" maxlength="400" placeholder="e.g. harsh on roots, kicked me off the big jump"></textarea><div class="tn-ai" id="tn-ai-row" hidden><button type="button" id="tn-ai">Match it for me</button><span class="fk" id="tn-ai-msg">Uses the AI built into your iPhone. Works offline, nothing leaves your phone.</span></div></div>
@@ -838,9 +845,9 @@ html.w3 .w3h b{display:grid;place-items:center;width:28px;height:28px;border-rad
 <!-- SERVICE -->
 <div id="pane-v" role="tabpanel" aria-labelledby="tb-v" hidden>
 <h2 class="h2">Your fork and shock</h2>
-<p class="fk" style="margin-top:0">Intervals come from each maker's own service schedule. DVO shocks borrow DVO's fork interval, since we couldn't find one for them.</p>
+<p class="fk" style="margin-top:0">Intervals come from each maker's own service schedule.</p>
 <div id="svc-parts"></div>
-<div class="cta" style="margin-top:6px"><button id="svc-add">Add <span id="svc-add-what">the one in Setup</span></button></div>
+<div class="cta" style="margin-top:6px"><button id="svc-add">Add <span id="svc-add-what">your fork or shock</span></button></div>
 <h2 class="h2" id="hr-h" hidden>Rides from <span class="hr-name">Apple Health</span></h2>
 <section class="card picker" id="hr-box" style="margin-top:0" hidden>
 <p class="fk" style="margin-top:0" id="hr-intro"></p>
@@ -853,7 +860,7 @@ html.w3 .w3h b{display:grid;place-items:center;width:28px;height:28px;border-rad
 <div class="logrow"><div class="field"><label for="ride-h">Hours</label><input id="ride-h" type="number" inputmode="decimal" min="0.1" step="0.25" value="1.5"></div><div class="field"><label for="ride-date">Date</label><input id="ride-date" type="date"></div></div>
 <div class="field"><span class="lab">Conditions</span><div class="chips" id="c-cond"></div><span class="fk">Wet, muddy or dusty hours count 1.5×, e-bike hours 1.25×. That's this app's estimate; Fox and RockShox only say to service sooner.</span></div>
 <div class="field"><span class="lab">Parts ridden</span><div id="ride-parts"></div></div>
-<div><button class="primary" id="ride-add">Log ride</button></div>
+<div><button class="primary" id="ride-add">Log ride</button> <span class="fk" id="ride-msg" role="status"></span></div>
 </section>
 <h2 class="h2">Recent rides</h2>
 <ul class="rides" id="ride-list"></ul>
@@ -871,7 +878,7 @@ html.w3 .w3h b{display:grid;place-items:center;width:28px;height:28px;border-rad
 <p class="fk shop-hint">It starts from the fork and shock picked in <b>My fork</b> and <b>My shock</b>. Change any number to what you actually set, then make the link. When the rider opens it, Plushbucket shows your settings and can add the bike to their garage.</p>
 <div class="grid2">
 <div class="field"><label for="shop-name">Shop name</label><input id="shop-name" type="text" maxlength="60" autocomplete="organization"></div>
-<div class="field"><label for="shop-cust">Customer or bike name</label><input id="shop-cust" type="text" maxlength="60" placeholder="e.g. Sam's Ripmo"></div>
+<div class="field"><label for="shop-cust">Customer or bike</label><input id="shop-cust" type="text" maxlength="60" placeholder="Sam's Ripmo"></div>
 </div>
 <div id="shop-parts"></div>
 <div class="field"><label for="shop-notes">Notes for the rider (optional)</label><textarea id="shop-notes" rows="2" maxlength="400" placeholder="e.g. Fresh lower leg service. Check pressure again after the first ride."></textarea></div>
@@ -1103,7 +1110,7 @@ Object.assign(DMP,{
   start:`Low-speed compression: the dial has two zones. Racers start 6 ${CWO} and close it from there for more support. Comfort riders use the finer-spaced clicks between 6 and fully open to tune support for rider input and brake dive. The app doesn't know the dial's total clicks, so count yours.`,init:{l:6},
   rebText:"the rebound knob on top is clickless: start in the middle of its range, then adjust until the front wheel doesn't lift off the ground when you push the fork down and release it fast",rebR:5},
  intst:{name:"Super TR",r:10,rUnk:true,rClickless:true,l:12,lGuess:true,h:0,hFix:.5,
-  start:`Low-speed compression 5 ${CWO}. Adjust it with a long 3 mm Allen key through the dropout. The app doesn't know the total clicks, so count yours.`,init:{l:5},
+  start:`Low-speed compression 5 ${CWO}. Adjust it with a long 3 mm Allen key through the dropout. The app doesn't know the total clicks, so count yours.`,init:{l:7},
   rebText:"the rebound knob on top is clickless: compress the fork quickly and let go of the bar; the front wheel should barely lift off the ground",rebR:5},
  intrd:{name:"RockShox Charger Race Day",r:15,rGuess:true,l:2,lever:["Open","Pedal","Lock"],h:0,hFix:.4,start:"Lever in Open for descending; Pedal and Lock are for climbs.",init:{l:0},
   rebText:`about halfway, 7 ${CWO}. RockShox's TrailHead numbers are for its own forks, so set it so the fork returns quickly without kicking`,rebR:7},
@@ -1173,7 +1180,7 @@ CAT.dvo={name:"DVO",forks:{
 Object.assign(DMP,{
  ttx18:{name:"TTX18",r:16,l:16,h:3,start:`Low-speed 8 ${CWO} (of 16). High-speed 2 ${CWO} (of 3): Öhlins labels that position 2, and fully clockwise (0) is for long climbs only. Öhlins' manual doesn't list starting clicks, so these are the halfway points.`,init:{l:8,h:1},
   rebText:`8 ${CWO} (of 16). Öhlins' manual doesn't list a starting number, so this is halfway`},
- onyxprime:{name:"DVO Prime damper",r:28,l:7,h:7,start:`Low-speed and high-speed compression: position 4 of 8 on both, 4 ${CWO}. DVO's dials run from 8 (fully closed) to 1 (fully open), and DVO hasn't given a starting position, so this is the middle, Plushbucket's starting point. Add support from there.`,init:{l:4,h:4},
+ onyxprime:{name:"DVO Prime damper",r:28,l:7,h:7,start:`Low-speed and high-speed compression: position 4 of 8 on both, 4 ${CWO}. DVO's dials run from 8 (fully closed) to 1 (fully open), and DVO hasn't given a starting position, so this is the middle, Plushbucket's starting point. Add support from there.`,init:{l:3,h:3},
   rebPsi:[[40,50,22,18],[50,60,20,16],[60,70,18,14],[70,80,16,12],[80,90,14,10]]},
  onyx:{name:"DVO Onyx D1 damper",r:25,l:4,h:20,hGuess:true,start:"",init:{l:0,h:4},
   rebPsi:[[50,55,24,20],[55,60,22,18],[60,65,20,16],[65,70,18,14],[70,75,16,12],[75,80,14,10],[80,90,12,8],[90,95,10,6],[95,101,8,4]],
@@ -1395,7 +1402,7 @@ CAT.mz={name:"Marzocchi",forks:{
 Object.assign(DMP,{
  mgrip:{name:"GRIP (compression sweep)",r:13,rUnk:true,l:4,lever:["Open","¼","½","¾","Firm"],h:0,hFix:.5,fox:"grip",start:"Compression sweep fully counterclockwise (Open). Set sag there, then add compression clockwise to taste; positions between Open and Firm fine-tune it.",init:{l:0}},
  mrail:{name:"Rail (compression sweep)",r:13,rUnk:true,l:4,lever:["Open","¼","½","¾","Firm"],h:0,hFix:.5,fox:"grip",start:"Compression sweep fully counterclockwise (Open). Set sag there, then add compression clockwise to counter bob; positions between Open and Firm fine-tune it.",init:{l:0}},
- m58:{name:"Bomber 58 damper",r:13,rUnk:true,l:10,lGuess:true,h:0,hFix:.5,fox:"grip",needCount:true,start:"Compression fully counterclockwise (open) to set sag. Marzocchi's 2017 guide then shows a start of 8 clicks out from fully closed in one place and 4 in another, so start at 8 clicks counterclockwise from fully closed.",init:{l:3}},
+ m58:{name:"Bomber 58 damper",r:13,rUnk:true,l:10,lGuess:true,h:0,hFix:.5,fox:"grip",needCount:true,start:"Compression fully counterclockwise (open) to set sag. Marzocchi's 2017 guide then shows a start of 8 clicks out from fully closed in one place and 4 in another, so start at 8 clicks counterclockwise from fully closed.",init:{l:2}},
  mgx:{name:"GRIP X",r:16,rUnk:true,l:16,h:15,firmAtMax:true,fox:"mgx",start:`Low-speed 10 and high-speed 10 ${CWO} (of 16 and 15), Marzocchi's start. The last high-speed click is Firm mode for climbs.`,init:{l:6,h:5}}});
 SHK.mz={name:"Marzocchi",shocks:{
  mzair:{name:"Bomber Air",sub:"air · trail/enduro",years:"2022–2027",kind:"air",maxPsi:350,sag:[25,30],start:"weight",rule:"Marzocchi's rule",rebPsi:[10,10,9,8,7,6,5,4,3,2,1],
@@ -1405,7 +1412,7 @@ SHK.mz={name:"Marzocchi",shocks:{
 
 // ---------- setup state ----------
 const $=id=>document.getElementById(id);
-let COILF=null;
+let COILF=null,WBACK=null;// the weight before switching lb/kg, so switching back returns the same number
 let U={bike:"",levA:0,levB:0,prof:"trail",mode:"fork",brand:"rs",fork:"zeb",year:"2027",ver:0,travel:170,damp:"c32",w:175,unit:"lb",eb:false,sb:"fox",sk:"x2",stroke:60,rate:450,wtrav:150,csag:30,cbias:65};
 const forkOf=()=>CAT[U.brand].forks[U.fork];
 const yearOf=()=>forkOf().years.find(y=>y.label===U.year);
@@ -1437,7 +1444,7 @@ function runtV(v,up,low){const k=(up?"u":"")+(low?"l":"");if(!RUNTC.has(v))RUNTC
   warns:[...o.warns,"The Lower Runt replaces the ZEB's ButterCup assembly and the stock gold piston and tower (DSD). The spring picture on the next step still shows the stock lower air spring."]}}
  return C[k]=o}
 const verOf=()=>{const v=verRaw();if(U.mode!=="fork")return v;const up=!!U.runt&&runtOK(v),low=!!U.lrunt&&lruntOK(v);return up||low?runtV(v,up,low):v};
-function fixU(){const fs=CAT[U.brand].forks;if(!fs[U.fork])U.fork=Object.keys(fs)[0];
+function fixU(){if(!CAT[U.brand])U.brand=Object.keys(CAT)[0];if(!SHK[U.sb])U.sb=Object.keys(SHK)[0];const fs=CAT[U.brand].forks;if(!fs[U.fork])U.fork=Object.keys(fs)[0];
  const ys=fs[U.fork].years;if(!ys.find(y=>y.label===U.year)){const yr=s=>(String(s).match(/\d{4}/g)||[]).map(Number),w=yr(U.year),hit=w.length&&ys.find(y=>{const r=yr(y.label);return r.length&&w[0]>=r[0]&&w[w.length-1]<=r[r.length-1]});U.year=(hit||ys[ys.length-1]).label}
  const vs=yearOf().versions;if(U.ver>=vs.length)U.ver=0;
  const v=verOf();if(!v.travel.includes(U.travel))U.travel=v.travel[Math.floor(v.travel.length/2)];
@@ -1453,8 +1460,10 @@ const ICO={
  air:`<svg class="ic" viewBox="0 0 30 44" aria-hidden="true"><g transform="translate(2 0)"><circle cx="13" cy="4" r="3"/><rect class="f" x="7" y="8" width="12" height="17" rx="3"/><path class="a" d="M13 25v6"/><rect class="f" x="9.5" y="29" width="7" height="8" rx="1.5"/><circle cx="13" cy="40" r="3"/></g></svg>`,
  coil:`<svg class="ic" viewBox="0 0 30 44" aria-hidden="true"><circle cx="15" cy="4" r="3"/><rect class="f" x="11" y="7" width="8" height="30" rx="2"/><path d="M7 9h16M8 35h14"/><path class="a" d="M8 12l14 3-14 3 14 3-14 3 14 3-14 3 14 3"/><circle cx="15" cy="40" r="3"/></svg>`};
 const forkIc=x=>/inverted/i.test(x.sub||"")?ICO.inv:/dual crown/i.test(x.sub||"")?ICO.dual:ICO.fork;
-function chips(id,items,cur,on){const el=$(id);if(el.tagName==="SELECT"){el.innerHTML=items.map(([v,lab])=>`<option value="${v}">${String(lab).replace(/<[^>]+>/g,"")}</option>`).join("");el.value=String(cur);el.onchange=()=>on(el.value);return}el.innerHTML="";items.forEach(([v,lab,sub,ic])=>{const b=document.createElement("button");
- b.setAttribute("aria-pressed",String(String(v)===String(cur)));if(/^c-(brand|fork|year|ver|travel|damp|sbrand|shock|stroke)$/.test(id))b.addEventListener("click",()=>{USERPICK=true});b.innerHTML=(ic?`<span class="tx">${lab}${sub?`<small>${sub}</small>`:""}</span>${ic}`:lab+(sub?`<small>${sub}</small>`:""));if(ic)b.classList.add("hasic");b.onclick=()=>on(v);el.appendChild(b)})}
+// text without its tags; no "<" can be left over
+const plain=h=>String(h).split("<").map((x,i)=>i?x.slice(x.indexOf(">")+1):x).join("");
+function chips(id,items,cur,on){const el=$(id);if(el.tagName==="SELECT"){el.innerHTML=items.map(([v,lab])=>`<option value="${v}">${plain(lab)}</option>`).join("");el.value=String(cur);el.onchange=()=>on(el.value);return}const had=el.contains(document.activeElement);el.innerHTML="";items.forEach(([v,lab,sub,ic])=>{const b=document.createElement("button");
+ b.setAttribute("aria-pressed",String(String(v)===String(cur)));if(/^c-(brand|fork|year|ver|travel|damp|sbrand|shock|stroke)$/.test(id))b.addEventListener("click",()=>{USERPICK=true});b.innerHTML=(ic?`<span class="tx">${lab}${sub?`<small>${sub}</small>`:""}</span>${ic}`:lab+(sub?`<small>${sub}</small>`:""));if(ic)b.classList.add("hasic");b.onclick=()=>on(v);el.appendChild(b)});if(had){const p=el.querySelector('[aria-pressed="true"]');if(p)p.focus({preventScroll:true})}}
 const band10=w=>Math.max(0,Math.min(12,Math.floor((w-120)/10)));
 // rows of [from lb, to lb, high-speed, low-speed, rebound], all counted from fully closed
 const clkRow=(dm,w)=>dm.clkW.find(x=>w>=x[0]&&w<x[1])||dm.clkW[dm.clkW.length-1];
@@ -1462,8 +1471,9 @@ function interp(W,P,w){const o={flags:[]};let i=0;
  if(w<W[0]){o.psi=P[0]-(W[0]-w)*(P[1]-P[0])/(W[1]-W[0]);o.flags.push("You're below the lightest weight on the chart, so this is an estimate.")}
  else if(w>W[W.length-1]){const n=W.length-1;o.psi=P[n]+(w-W[n])*(P[n]-P[n-1])/(W[n]-W[n-1]);o.flags.push("You're above the heaviest weight on the chart, so this is an estimate.")}
  else{while(i<W.length-2&&w>W[i+1])i++;o.psi=P[i]+(w-W[i])/(W[i+1]-W[i])*(P[i+1]-P[i])}
- o.psi=Math.round(o.psi);if(o.psi<1&&w<W[0]){o.psi=P[0];o.flags=["You're below the lightest weight on the chart, so this is its lightest setting. You'll probably need a little less air: set it by sag."]}return o}
+ o.psi=Math.round(o.psi);if(o.psi<P[0]/2&&w<W[0]){o.psi=Math.round(P[0]/2);o.flags=["You're well below the lightest weight on the chart, so this is a rough guess: half its lightest setting. Set it by sag."]}return o}
 // with the e-bike switch on, use the maker's e-bike version for rebound and tokens too
+const tokOf=v=>ebV(v).tokens[String(U.travel)]||v.tokens[String(U.travel)];
 const ebV=v=>{if(U.eb&&v.ebikeOf){const e=yearOf().versions.find(x=>x.name===v.ebikeOf);if(e)return e}return v};
 function forkPsi(v,w,trav,eb){const o=forkPsi0(v,w,trav,eb);if(v.runtOn&&o.psi!=null){o.psi=Math.max(20,o.psi-8);o.src+=", minus 8 psi for the Runt (DSD's guide)"}return o}
 const rampPsi=(v,w)=>v.runtOn?Math.min(200,2*(forkPsi(v,w,U.travel,U.eb).psi||0)):interp(rampOf(v).W,rampOf(v).P,w).psi;
@@ -1473,7 +1483,7 @@ function forkPsi0(v,w,trav,eb){
   if(eb&&v.ebikeOf){const e=yearOf().versions.find(x=>x.name===v.ebikeOf);if(e){src=e;used=e.name;o.flags.push(`${CAT[U.brand].name}'s e-bike numbers are for its ${e.name} fork. If yours is a standard ${v.name}, treat this as a guide and set it by sag.`)}}
   else if(eb)o.flags.push(`${CAT[U.brand].name} doesn't publish an e-bike adjustment for this fork. Start at the chart and set it by sag.`);
   if(w<120)o.flags.push(`Your weight is below ${CAT[U.brand].name}'s chart (120–250 lb), so this is the lightest row. You'll probably need a little less air to reach sag.`);
-  if(w>=250){const mx=src.maxPsi,top=src.chart.psi[12];o.flags.push(`Your weight is above ${CAT[U.brand].name}'s chart (120–250 lb), so this is the heaviest row. ${mx&&top>=mx?`That's already this fork's ${mx} psi maximum: don't add more air. If sag is still too deep, ask a shop about a firmer setup.`:`You'll probably need more air to reach sag${mx?`, but never more than the ${mx} psi maximum`:""}.`}`)}
+  if(w>250){const mx=src.maxPsi,top=src.chart.psi[12];o.flags.push(`Your weight is above ${CAT[U.brand].name}'s chart (120–250 lb), so this is the heaviest row. ${mx&&top>=mx?`That's already this fork's ${mx} psi maximum: don't add more air. If sag is still too deep, ask a shop about a firmer setup.`:`You'll probably need more air to reach sag${mx?`, but never more than the ${mx} psi maximum`:""}.`}`)}
   o.psi=src.chart.psi[band10(w)];o.src=`${CAT[U.brand].name} ${used} chart`;return o}
  if(c.kind==="none")return o;
  const P=c.byTravel[String(trav)];if(!P){o.flags.push("No chart value for this travel.");return o}
@@ -1508,7 +1518,7 @@ function rebFor(v,id,w){const dm=DMP[id],ov=(v.reb||{})[id],i=band10(w);
   return{text:`low-speed ${fo(L[i],dm.r)} and high-speed ${fo(H[i],dm.hr)} ${CWO} (of ${dm.r} and ${dm.hr})`,r:L[i],hr:H[i]}}
  const T=(ov&&ov.r)||(dm.fox==="gx"?DEFREB.gx:dm.fox==="fit4"?null:DEFREB.grip);
  if(!T)return{text:"see your fork's manual",r:null};
- return{text:cwc(T[i],dm.rUnk?0:dm.r),r:T[i]}}
+ const z=dm.rUnk?T[i]:Math.min(T[i],dm.r);return{text:cwc(z,dm.rUnk?0:dm.r),r:z}}
 function startFor(v,id){const st=v.start||{};
  if(DMP[id].clkW){const row=clkRow(DMP[id],lb());NEEDCOUNT=true;return `High-speed ${row[2]} and low-speed ${row[3]} ${CWO}, from ${CAT[U.brand].name}'s chart for your weight. ${CAT[U.brand].name} doesn't publish how many clicks each dial has, so count yours.`}
  if(DMP[id].hscClk){const T=DMP[id].hscClk,ps=forkPsi(v,lb(),U.travel,U.eb).psi,row=ps==null?null:(T.find(x=>ps>=x[0]&&ps<x[1])||T[ps<50?0:T.length-1]);
@@ -1712,8 +1722,9 @@ let USERPICK=false,gSaveT=null;const NOTNOW=new Set();
 const saveSoon=()=>{clearTimeout(gSaveT);gSaveT=setTimeout(svcSave,800)};
 function bikeNames(){return[...new Set((G.saved||[]).map(x=>x.name).filter(Boolean))]}
 function renderAddPrompt(){const el=$("addg");if(!el)return;try{G.saved=G.saved||[]}catch(e){return}
- const m=U.mode,key=idOf(m,U),hit=G.saved.find(x=>x.kind===m&&idOf(m,x.snap)===key);
- if(hit){const sn=JSON.stringify(snapOf(m));if(JSON.stringify(hit.snap)!==sn){hit.snap=snapOf(m);saveSoon()}el.hidden=true;return}
+ if(GRAB)return;const m=U.mode,key=idOf(m,U),hit=curHit(m,key);
+ if(hit){let ch=false;const sn=JSON.stringify(snapOf(m));if(JSON.stringify(hit.snap)!==sn){hit.snap=snapOf(m);ch=true}
+  G.saved.forEach(x=>{if(x!==hit&&x.snap&&(x.bike||x.id)===(hit.bike||hit.id)&&["w","unit","eb"].some(k=>x.snap[k]!==U[k])){x.snap={...x.snap,w:U.w,unit:U.unit,eb:U.eb};ch=true}});if(ch)saveSoon();el.hidden=true;return}
  if(!USERPICK||NOTNOW.has(m+key)){el.hidden=true;return}
  const nn=m==="shock"?"shock":"fork",names=bikeNames();
  $("bike-names").innerHTML=names.map(n=>`<option value="${esc(n)}">`).join("");
@@ -1721,16 +1732,16 @@ function renderAddPrompt(){const el=$("addg");if(!el)return;try{G.saved=G.saved|
   <div class="row"><input id="ag-name" list="bike-names" maxlength="40" placeholder="${names[0]?esc(names[0]):"Levo, Big bike…"}" aria-label="Bike name"><button class="primary" id="ag-add">Add to garage</button><button class="link" id="ag-no">Not now</button></div>`;
  $("ag-add").onclick=()=>{const name=$("ag-name").value.trim()||(m==="shock"?`${SHK[U.sb].name} ${SHK[U.sb].shocks[U.sk].name}`:`${CAT[U.brand].name} ${forkOf().name}`);addPart(m,{...U},name);el.innerHTML=`<p class="done">Added to ${esc(name)} in your garage.</p>`;renderGarage();setTimeout(()=>{el.hidden=true},1800)};
  $("ag-no").onclick=()=>{NOTNOW.add(m+key);el.hidden=true}}
-function addPart(m,o,name){G.saved=G.saved||[];const key=idOf(m,o),ex=G.saved.find(x=>x.kind===m&&idOf(m,x.snap)===key);
+function addPart(m,o,name){G.saved=G.saved||[];const key=idOf(m,o),ex=G.saved.find(x=>x.kind===m&&x.name===name&&idOf(m,x.snap)===key);
  const same=G.saved.find(x=>x.name===name),bike=same?same.bike||same.id:uidGen();
  const snap=Object.fromEntries(SNAPK[m].map(k=>[k,o[k]]));
- if(ex){ex.name=name;ex.bike=bike;ex.snap=snap;ex.label=partLabel(m,o)}else G.saved.push({id:uidGen(),kind:m,name,label:partLabel(m,o),snap,bike});svcSave()}
+ if(ex){ex.name=name;ex.bike=bike;ex.snap=snap;ex.label=partLabel(m,o)}else G.saved.push({id:uidGen(),kind:m,name,label:partLabel(m,o),snap,bike});CURB=bike;svcSave()}
 
 // ---------- landing: pick your bike, name it, put it in the garage ----------
 const LDK="landing-done-v1";let LD=null;
 function landingDone(){try{return!!localStorage.getItem(LDK)}catch(e){return false}}
 function showLanding(on){document.body.classList.toggle("landing",on);$("landing").hidden=!on;
- if(on){$("ph1").textContent="Set up your bike";$("psub").textContent="Pick your fork and rear shock, give the bike a name, and it goes in your garage. We'll give you starting settings for each part.";}
+ if(on){$("ph1").textContent="Set up your bike";$("psub").textContent="Pick your parts and get starting settings for each one.";}
  else setTab(tab||"u");scrollTo({top:0})}
 function openLanding(){LD={step:"what",what:null,f:{brand:U.brand,fork:U.fork,year:U.year,ver:U.ver,travel:U.travel,damp:U.damp},s:{sb:U.sb,sk:U.sk,stroke:U.stroke,rate:U.rate},name:"",w:U.w,unit:U.unit,eb:U.eb};showLanding(true);renderLanding()}
 function maybeLanding(){if(!(G.saved||[]).length&&!landingDone()&&!LD)openLanding();else if(LD&&LD.step==="what"&&(G.saved||[]).length&&!document.body.classList.contains("ldkeep"))closeLanding()}
@@ -1772,7 +1783,7 @@ function renderLanding(){const el=$("landing"),L=LD;if(!L)return;
    <div class="field"><span class="lab">Brand</span><div class="chips" id="l-sb"></div></div>
    <div class="field"><span class="lab">Shock</span><div class="tiles" id="l-sk"></div></div>
    <div class="field"><span class="lab">Stroke</span><div class="chips" id="l-st"></div></div>
-   ${sh.kind==="coil"?`<div class="field"><label for="l-rate">Spring rate (lb/in)</label><input id="l-rate" type="number" inputmode="numeric" min="200" max="800" step="25" value="${L.s.rate}"><span class="fk">Printed on the spring. Not sure? Leave it; the coil spring guide in Setup helps you pick one.</span></div>`:""}${nav()}`;
+   ${sh.kind==="coil"?`<div class="field"><label for="l-rate">Spring rate (lb/in)</label><input id="l-rate" type="number" inputmode="numeric" min="200" max="800" step="25" value="${L.s.rate}"><span class="fk">Printed on the spring. Not sure? Leave it; the coil spring guide under My shock helps you pick one.</span></div>`:""}${nav()}`;
   el.innerHTML=`<section class="card picker">${h}</section>`;const re=()=>renderLanding();
   chips("l-sb",Object.entries(SHK).map(([k,x])=>[k,x.name]),L.s.sb,x=>{L.s.sb=x;re()});
   chips("l-sk",Object.entries(SHK[L.s.sb].shocks).map(([k,x])=>[k,x.name,x.sub,x.kind==="coil"?ICO.coil:ICO.air]),L.s.sk,x=>{L.s.sk=x;re()});
@@ -1789,23 +1800,24 @@ function renderLanding(){const el=$("landing"),L=LD;if(!L)return;
   $("l-name").oninput=e=>{L.name=e.target.value};$("l-w").oninput=e=>{const v=parseFloat(e.target.value);if(v>0)L.w=v};$("l-eb").onchange=e=>{L.eb=e.target.checked}}
  const bk=$("ld-back");if(bk)bk.onclick=()=>{L.step=steps[at-1];renderLanding();scrollTo({top:0})};
  const nx=$("ld-next");if(nx)nx.onclick=()=>{if(L.step==="name")finishLanding();else{L.step=steps[at+1];renderLanding();scrollTo({top:0})}}}
-function finishLanding(){const L=LD,name=(L.name||"").trim()||"My bike";
+function finishLanding(){const L=LD;let name=(L.name||"").trim();if(!name){const N=bikeNames();name="My bike";for(let i=2;N.includes(name);i++)name="My bike "+i}
  Object.assign(U,{w:L.w,unit:L.unit,eb:L.eb});
- if(L.what!=="shock"){Object.assign(U,L.f);addPart("fork",{...U},name)}
+ if(L.what!=="shock"){U.runt=false;U.lrunt=false;Object.assign(U,L.f);addPart("fork",{...U},name)}
  if(L.what!=="fork"){Object.assign(U,L.s);addPart("shock",{...U},name)}
  U.mode=L.what==="shock"?"shock":"fork";if(L.what!=="shock")pickSet("fork",false);if(L.what!=="fork")pickSet("shock",false);$("wt").value=U.w;$("eb").checked=!!U.eb;$("rate").value=U.rate;
  LD=null;try{localStorage.setItem(LDK,"1")}catch(e){}
  // the parts were just picked, so go straight into the easy mode, one step per screen (Setup builds the numbers first)
  document.body.classList.remove("landing");$("landing").hidden=true;renderSetup();setTab("u");gdOpen()}
-const LASTK="setup-last-v1";
-function rememberLast(){try{const o=JSON.parse(localStorage.getItem(LASTK)||"{}");o[U.mode]=snapOf(U.mode);o.mode=U.mode;localStorage.setItem(LASTK,JSON.stringify(o))}catch(e){}}
-function restoreLast(){try{const o=JSON.parse(localStorage.getItem(LASTK)||"{}");["fork","shock"].forEach(m=>{if(o[m])Object.assign(U,o[m])});if(o.mode)U.mode=o.mode;$("wt").value=U.w;$("eb").checked=!!U.eb;$("rate").value=U.rate}catch(e){}}
+const LASTK="setup-last-v1";var CURB=null;// the garage bike in use, in case two bikes have the same fork or shock
+function curHit(m,key){const L=(G.saved||[]).filter(x=>x.kind===m&&idOf(m,x.snap)===key);return L.find(x=>(x.bike||x.id)===CURB)||L[0]}
+function rememberLast(){if(GRAB)return;try{const o=JSON.parse(localStorage.getItem(LASTK)||"{}");o[U.mode]=snapOf(U.mode);o.mode=U.mode;o.bike=CURB;localStorage.setItem(LASTK,JSON.stringify(o))}catch(e){}}
+function restoreLast(){try{const o=JSON.parse(localStorage.getItem(LASTK)||"{}");(o.mode==="fork"?["shock","fork"]:["fork","shock"]).forEach(m=>{if(o[m])Object.assign(U,o[m])});if(o.mode)U.mode=o.mode;if(o.bike)CURB=o.bike;}catch(e){}try{fixU();if(!(U.w>0))U.w=175;$("wt").value=U.w;$("eb").checked=!!U.eb;$("rate").value=U.rate}catch(e){}}
 function renderGarage(){let saved;try{saved=G.saved||(G.saved=[])}catch(e){return}
  const mine=saved.filter(x=>x.kind===U.mode),cur=JSON.stringify(snapOf(U.mode));
  const el=$("garage");
  if(!mine.length){el.innerHTML=`<h2>Your garage</h2><div class="gl"><button class="gadd" id="g-addbike">+ Add a bike</button></div>`;$("g-addbike").onclick=()=>openLanding();return}
  el.innerHTML=`<h2>Your garage</h2><div class="gl">`+mine.map(x=>`<div class="gi${JSON.stringify(x.snap)===cur?" on":""}"><button data-gload="${x.id}">${esc(x.name||x.label)}<small>${validSnap(x.kind,x.snap)?esc(x.name?x.label:(x.snap.unit==="kg"?x.snap.w+" kg":x.snap.w+" lb")):esc(x.label)+" · discontinued, no longer in the app"}</small></button><button class="x" data-gdel="${x.id}" aria-label="Remove ${esc(x.name||x.label)}">×</button></div>`).join("")+`<button class="gadd" id="g-addbike">+ Add a bike</button></div>`;$("g-addbike").onclick=()=>openLanding();
- el.querySelectorAll("[data-gload]").forEach(b=>b.onclick=()=>{const x=saved.find(y=>y.id===b.dataset.gload);if(!validSnap(x.kind,x.snap))return;if(x.kind==="fork"){U.runt=false;U.lrunt=false}Object.assign(U,x.snap);U.mode=x.kind;$("wt").value=U.w;$("eb").checked=!!U.eb;$("rate").value=U.rate;pickSet(x.kind,false);renderSetup()});
+ el.querySelectorAll("[data-gload]").forEach(b=>b.onclick=()=>{const x=saved.find(y=>y.id===b.dataset.gload);if(!validSnap(x.kind,x.snap))return;if(x.kind==="fork"){U.runt=false;U.lrunt=false}Object.assign(U,x.snap);U.mode=x.kind;CURB=x.bike||x.id;$("wt").value=U.w;$("eb").checked=!!U.eb;$("rate").value=U.rate;pickSet(x.kind,false);renderSetup()});
  el.querySelectorAll("[data-gdel]").forEach(b=>b.onclick=()=>{G.saved=saved.filter(y=>y.id!==b.dataset.gdel);svcSave();renderGarage()})}
 // Riding profiles: changes from the maker's starting point. Sag and offsets follow what tuners and riders commonly run
 // (EMTB Forums park guide, Howler Bike Park, Cam Cole, ENDURO, Blister, Competitive Cyclist, Vital/MTBR threads). They are the app's suggestions, not maker settings.
@@ -1819,13 +1831,15 @@ const PROFILES=[
 const profOf=()=>PROFILES.find(p=>p.id===U.prof)||PROFILES[0];
 function applyProfile(realPsi){const P=profOf(),box=$("r-prof");PROFRES=null;
  if(P.id==="trail"||!D){box.hidden=true;return}
- const fork=U.mode==="fork",i=fork?0:1,dp=DAMP.x||{},coil=s.prof==="coil",ramp=s.rp!=null,q={...D},o={sag:P.sag[i],lines:[]};
+ const fork=U.mode==="fork",i=fork?0:1,dp=DAMP.x||{},coil=s.prof==="coil",ramp=s.rp!=null,q={...D},o={sag:P.sag[i],lines:[]},runt=fork&&!!verOf().runtOn;
  const mx=fork?forkMax(verOf()):(maxP(SHK[U.sb].shocks[U.sk])||null);
  const nn=fork?"fork":"shock",tokN=fork?"token":TCC?"cc of volume spacers":"volume spacer";
  const TR=fork?forkSagR():shockSagR(),off=P.sag[i]-(fork?20:30),base=sagMid(TR),q0={...D};o.sag=base+off;o.sagR=[TR[0]+off,TR[1]+off];
- if(P.tok&&!coil&&!ramp){const t0=q.t;q.t=Math.max(0,Math.min(TMAX,q.t+(TCC?P.tok*1:P.tok)));if(q.t!==t0)o.tok=q.t}
+ if(P.tok&&!coil&&!ramp&&!NOTOK){const t0=q.t;q.t=Math.max(0,Math.min(TMAX,q.t+(TCC?P.tok*1:P.tok)));if(q.t!==t0)o.tok=q.t}
  else if(P.tok&&ramp)o.ramp=true;
- if(!coil){const mp=off===0?D.p:pAt(q0,!fork&&LEV?levInvG(LEV,o.sag/100):o.sag/100);q.p=mp;if(realPsi!=null){let r=Math.round(mp*PS);if(mx&&r>mx){r=mx;o.capped=true}o.psi=r;o.psi0=realPsi}}
+ if(!coil){const sx=!fork&&LEV?levInvG(LEV,o.sag/100):o.sag/100;let mp=off===0?D.p:pAt(q0,sx);
+  // a ramp-up chamber can throw the model off, so its answer has to be close to the change on a fork without one
+  if(ramp&&off){const z={...q0};delete z.rp;const e=D.p*pAt(z,sx)/pAt(z,SAGT);if(!(Math.abs(mp-e)<=Math.abs(e)*.12)||(off<0?mp<=D.p:mp>=D.p))mp=e}q.p=mp;if(realPsi!=null){let r=Math.round(mp*PS);if(mx&&r>mx){r=mx;o.capped=true}q.p=r/PS;o.psi=r;o.psi0=realPsi;if(runt)q.rp=o.hi=Math.min(200,2*r)}}
  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
  if(dp.r&&P.reb){q.r=clamp(q.r+P.reb,0,dp.r)}
  if(dp.hr&&P.hrb){q.hr=clamp(q.hr+P.hrb,0,dp.hr)}
@@ -1833,8 +1847,8 @@ function applyProfile(realPsi){const P=profOf(),box=$("r-prof");PROFRES=null;
  if(dp.lever&&P.id==="xc"&&dp.l>=2)o.lever=dp.lever[1];
  if(dp.h&&P.hsc[i]){q.h=clamp(q.h+P.hsc[i],0,dp.h)}
  // state for the Spring and Damping tabs
- D={...q};s={...q};R={...q};cache={};last=last2=null;setCC(q);["p","t","n","r","l","h","hr"].forEach(k=>{$(k).value=q[k]??0});
- const L=o.lines,cw=(n,tot,g)=>g?"":`${n} ${CWO} (of ${tot}), `,dial=SHK[U.sb]&&!fork&&SHK[U.sb].shocks[U.sk].rebDial,tk=fork?ebV(verOf()).tokens[String(U.travel)]:null;
+ D={...q};s={...q};R={...q};cache={};last=last2=null;setCC(q);if(q.p>+$("p").max)$("p").max=q.p;if(q.rp!=null){$("rp").max=Math.max(+$("rp").max,q.rp);$("rp").min=Math.min(+$("rp").min,q.rp);$("rp").value=q.rp}["p","t","n","r","l","h","hr"].forEach(k=>{$(k).value=q[k]??0});
+ const L=o.lines,dial=SHK[U.sb]&&!fork&&SHK[U.sb].shocks[U.sk].rebDial,tk=fork?tokOf(verOf()):null;
  if(coil&&off===0)L.push(`<b>Sag:</b> stays at ${pctR(TR)}, so keep your spring.`);
  else if(coil&&fork)L.push(`<b>Sag:</b> ${pctR(o.sagR)} of travel. On a coil fork that means a ${off<0?"firmer":"softer"} spring: try the next one ${off<0?"up":"down"} on the chart and check sag.`);
  else if(coil)L.push(`<b>Sag:</b> ${pctR(o.sagR)} of stroke. On a coil shock that means a different spring rate, not air: enter ${Math.round(o.sag)}% in the spring guide below to see the rate.`);
@@ -1842,18 +1856,25 @@ function applyProfile(realPsi){const P=profOf(),box=$("r-prof");PROFRES=null;
  else if(o.psi!=null)L.push(`<b>Sag:</b> ${pctR(o.sagR)} of ${fork?"travel":"stroke"} instead of ${pctR(TR)}, so pump to about <b>${o.psi} psi</b> (the starting point is ${o.psi0} psi). Set it by measuring sag: the pressure is the app's estimate.${o.capped?` That's capped at the ${mx} psi maximum.`:""}`);
  else L.push(`<b>Sag:</b> ${pctR(o.sagR)} of ${fork?"travel":"stroke"}. Set the pressure by measuring sag.`);
  if(o.tok!=null)L.push(TCC?`<b>Volume spacers:</b> add ${P.tok*TCC} cc.`:`<b>${fork?"Tokens":"Volume spacers"}:</b> add ${P.tok}${tk?`, for ${o.tok} (stock ${tk[0]}, max ${tk[1]})`:""}.`);
+ else if(o.hi!=null)L.push(`<b>HIGH chamber:</b> keep it at twice LOW, about ${o.hi} psi.`);
  else if(P.tok&&o.ramp)L.push(`<b>Ramp-up chamber:</b> add about 10 psi for more end-of-travel support, in place of a token.`);
+ else if(NOTOK&&!coil&&!ramp)L.push("<b>Tokens:</b> the app has no token count for this fork, so leave them as they are.");
  else if(P.tok&&!coil)L.push(`<b>${fork?"Tokens":"Volume spacers"}:</b> already at the maximum, so leave them.`);
  else if(!P.tok&&!coil)L.push(ramp?`<b>Ramp-up chamber:</b> no change from the starting point.`:`<b>${fork?"Tokens":"Volume spacers"}:</b> no change, keep the same number as the starting point.`);
- if(dp.r&&P.reb)L.push(`<b>Rebound:</b> ${dial?`one mark ${P.reb<0?"slower (clockwise)":"faster (counterclockwise)"} than the starting mark.`:`${cw(q.r,dp.r,dp.rGuess)}${Math.abs(P.reb)} click ${P.reb<0?"slower (clockwise)":"faster (counterclockwise)"} than the starting point.`}`);
- if(dp.hr&&P.hrb)L.push(`<b>High-speed rebound:</b> ${cw(q.hr,dp.hr,dp.hrGuess)}${Math.abs(P.hrb)} click slower (clockwise) than the starting point.`);
- if(dp.l&&!dp.lever&&P.lsc[i])L.push(`<b>Low-speed compression:</b> ${cw(dp.l-q.l,dp.l,dp.lGuess)}${Math.abs(P.lsc[i])} click${Math.abs(P.lsc[i])>1?"s":""} ${P.lsc[i]>0?"firmer (clockwise)":"softer (counterclockwise)"} than the starting point.`);
- if(o.lever)L.push(`<b>Lever:</b> use ${o.lever} for climbs and smooth trail, Open for descents.`);
- if(dp.h&&P.hsc[i])L.push(`<b>High-speed compression:</b> ${cw(dp.h-q.h,dp.h,dp.hGuess)}${Math.abs(P.hsc[i])} click${Math.abs(P.hsc[i])>1?"s":""} ${P.hsc[i]>0?"firmer (clockwise)":"softer (counterclockwise)"} than the starting point.`);
+ {const ln=[...$("r-lines").children].find(li=>/^Rebound/.test(li.textContent)),noStart=!ln||/get your number|see your fork/i.test(ln.textContent),
+  // clicks out from closed now and at the start; "up" is the direction the profile asks for (+1 = counterclockwise)
+  mv=(name,now,was,tot,g,unk,want,cwT,ccwT)=>{const d=g?want:now-was,n=Math.abs(d),t=d>0?ccwT:cwT;
+   L.push(`<b>${name}:</b> `+(d?`${g?"":`${now} ${CWO}${unk?"":` (of ${tot})`}, `}${n} click${n>1?"s":""} ${t} than the starting point.`:`already fully ${want>0?"open":"closed"} at the starting point, so leave it.`))};
+  const SL="slower (clockwise)",FA="faster (counterclockwise)",FI="firmer (clockwise)",SO="softer (counterclockwise)";
+  if(dp.r&&P.reb){if(dial)L.push(`<b>Rebound:</b> one mark ${P.reb<0?SL:FA} than the starting mark.`);else mv("Rebound",q.r,q0.r,dp.r,dp.rGuess||noStart,dp.rUnk,P.reb,SL,FA)}
+  if(dp.hr&&P.hrb)mv("High-speed rebound",q.hr,q0.hr,dp.hr,dp.hrGuess||noStart,false,P.hrb,SL,FA);
+  if(dp.l&&!dp.lever&&P.lsc[i])mv("Low-speed compression",dp.l-q.l,dp.l-q0.l,dp.l,dp.lGuess,false,-P.lsc[i],FI,SO);
+  if(o.lever)L.push(`<b>Lever:</b> use ${o.lever} for climbs and smooth trail, Open for descents.`);
+  if(dp.h&&P.hsc[i])mv("High-speed compression",dp.h-q.h,dp.h-q0.h,dp.h,dp.hGuess,false,-P.hsc[i],FI,SO)}
  if(!dp.h&&P.hsc[i]>0&&!dp.lever)L.push(`<b>High-speed compression:</b> this ${nn} has no high-speed dial${dp.l?", so the low-speed change does the job":""}.`);
  box.innerHTML=`<p><b>${P.name}:</b> ${P.why}</p><ul>${L.map(x=>`<li>${x}</li>`).join("")}</ul><p class="fk">These are common starting points from riders and suspension tuners, not the maker's numbers. Change one thing at a time on the trail.</p>`;
  box.hidden=false;PROFRES=o;
- if(o.psi!=null){$("r-psi").textContent=o.psi+" psi";if(!ramp)$("r-l1").textContent=`${P.name} pressure`}$("r-sag").innerHTML=sagText(o.sagR,fork?U.travel:U.stroke);if(o.tok!=null&&tk)$("r-tok").textContent=`${o.tok} of ${tk[1]} max`}
+ if(o.psi!=null){$("r-psi").textContent=o.psi+" psi";if(!ramp)$("r-l1").textContent=`${P.name} pressure`;if(o.hi!=null)$("r-tok").textContent=o.hi+" psi"}$("r-sag").innerHTML=sagText(o.sagR,fork?U.travel:U.stroke);if(o.tok!=null&&tk)$("r-tok").textContent=`${o.tok} of ${tk[1]} max`}
 let PROFRES=null;
 // ---------- declutter: answer first, four numbers up front, tools tucked away, guided setup ----------
 // Once a fork or shock has been picked, the picker folds into one summary line so the numbers come first.
@@ -1921,7 +1942,7 @@ function gdData(){const tx=id=>$(id).textContent.trim(),fork=U.mode==="fork",sh=
 // the pump steps point at numbers "above" on the Spring page; here the numbers sit on the same screen
 const gdClean=t=>t.replace(/\s*\(see (above|below)\)/g,"").replace(/\s+above(?=\s*[.,;:()]|$)/g,"");
 function gdChips(t,D){const out=[],has=re=>re.test(t),num=x=>/\d/.test(x.v);
- const kw=l=>{const w=(l||"").split(" ")[0];if(!/\w/.test(w))return new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));return/^[A-Z]{2,}$/.test(w)?new RegExp("\\b"+w+"\\b"):new RegExp("\\b"+w.replace(/-/g,"\\-")+"\\b","i")};
+ const kw=l=>{const w=(l||"").split(" ")[0];const q=(/^\w/.test(w)?"\\b":"")+w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+(/\w$/.test(w)?"\\b":"");return new RegExp(q,!/\w/.test(w)||/^[A-Z]{2,}$/.test(w)?"":"i")};
  const PR=/\bpump (to|it|the)\b|pressure|psi|inflate|add air|\bfill|top (it )?(back )?up|gauge/i;
  if(has(/\bsag\b(?! check)/i))out.push({s:D.SG});
  else if(has(/reservoir|bladder|IFP/i)){const r=D.L["Reservoir bladder"]||D.L["Reservoir (IFP)"];if(r)out.push({row:["Reservoir",r]})}
@@ -1960,7 +1981,7 @@ function gdKnobSVG(n,T,ls){T=T>=n&&T>0?T:Math.max(n+4,12);const s=Math.min(22,30
  for(let i=0;i<18;i++){const[x1,y1]=gdPol(c,25,i*20),[x2,y2]=gdPol(c,21.5,i*20);kn+=`<line class="kn" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`}
  return`<svg class="gk" viewBox="0 0 80 80" aria-hidden="true" data-anim="knob" data-n="${n}" data-s="${s}" data-t="${T}" data-ls="${ls?1:""}"><g class="gk-t">${t}</g><g class="gk-k" transform="rotate(${(-n*s).toFixed(1)} ${c} ${c})"><circle class="gk-b" cx="${c}" cy="${c}" r="25"/>${kn}<line class="gk-p" x1="${c}" y1="${c-13}" x2="${c}" y2="${c-23}"/></g><circle class="gk-c" cx="${c}" cy="${c}" r="11"/><text class="gk-n" x="${c}" y="${c+4}" text-anchor="middle">${n}</text></svg>`}
 // a dial line gets the counting animation when it's a single click number, counted from fully closed
-function gdDialRow(t,html,D,anim){const txt=String(html).replace(/<[^>]+>/g,""),N=dialNums([[t,txt]]),n=t==="Rebound"?N.reb:t==="Compression"?N.lsc:null,T=!D?0:t==="Rebound"?D.tot.r:D.tot.l;
+function gdDialRow(t,html,D,anim){const txt=plain(html),N=dialNums([[t,txt]]),n=t==="Rebound"?N.reb:t==="Compression"?N.lsc:null,T=!D?0:t==="Rebound"?D.tot.r:D.tot.l;
  const ok=anim&&n!=null&&/counterclockwise from fully closed/.test(txt)&&!/^\D*\d+\s*[–-]\s*\d+/.test(txt)&&(t!=="Compression"||T>0);
  return ok?`<li class="gd-kr">${gdKnobSVG(n,T,/low-speed/i.test(txt))}<div><b>${t}</b>${html}<small class="gk-cap" aria-hidden="true">${n} click${n===1?"":"s"} out from closed</small></div></li>`:`<li><b>${t}</b>${html}</li>`}
 function gdAnimStart(root){gdStop();const rm=gdRM();
@@ -2008,9 +2029,15 @@ function gdOpen(){GD={...gdBuild(),done:[],from:document.activeElement};
  gdRender()}
 function gdClose(fromPop){if(!GD)return;gdStop();const o=GD;GD=null;$("guide").hidden=true;document.body.classList.remove("gd-on");(o.inert||[]).forEach(el=>{el.inert=false});
  if(o.hist&&!fromPop){try{history.back()}catch(e){}}if(o.from&&o.from.focus)o.from.focus({preventScroll:true})}
-window.addEventListener("popstate",()=>{if(GD)gdClose(true)});
+window.addEventListener("popstate",()=>{if(!GD)return;if(OVX){OVX();try{history.pushState({pbGuide:1},"")}catch(e){}return}gdClose(true)});
+// the setup card and shop sheet: focus goes in, Tab stays in, Escape and Back close only the card
+var OVX=null;function ovOpen(ov){const from=document.activeElement;ov.querySelector(".scard").setAttribute("aria-modal","true");ov.hidden=false;ov.scrollTop=0;
+ OVX=()=>{OVX=null;ov.hidden=true;ov.onkeydown=null;if(from&&from.isConnected&&from.focus)from.focus({preventScroll:true})};
+ $("card-close").onclick=()=>OVX&&OVX();ov.onclick=e=>{if(e.target===ov&&OVX)OVX()};
+ ov.onkeydown=e=>{if(e.key==="Escape"){e.preventDefault();if(OVX)OVX()}else if(e.key==="Tab"){const b=[...ov.querySelectorAll("button,a[href],input")].filter(q=>q.offsetParent&&!q.disabled),i=b.indexOf(document.activeElement);if(!b.length)return;e.preventDefault();b[(i+(e.shiftKey?-1:1)+b.length)%b.length].focus()}};
+ $("card-close").focus({preventScroll:true})}
 // the same bike's other part (fork or shock) in the garage, if it hasn't had its turn in this run
-function gdOther(){try{const m=U.mode,k=idOf(m,U),sv=G.saved||[],hit=sv.find(x=>x.kind===m&&idOf(m,x.snap)===k);if(!hit)return null;
+function gdOther(){try{const m=U.mode,k=idOf(m,U),sv=G.saved||[],hit=curHit(m,k);if(!hit)return null;
  const o=sv.find(x=>x.kind!==m&&(x.bike||x.id)===(hit.bike||hit.id)&&validSnap(x.kind,x.snap));return o&&!GD.done.includes(o.kind)?o:null}catch(e){return null}}
 function gdNextPart(o){GD.done.push(U.mode);if(o.kind==="fork"){U.runt=false;U.lrunt=false}Object.assign(U,o.snap);U.mode=o.kind;
  $("wt").value=U.w;$("eb").checked=!!U.eb;$("rate").value=U.rate;pickSet(o.kind,false);setTab("u");Object.assign(GD,gdBuild());gdRender()}
@@ -2032,28 +2059,28 @@ function gdRender(){const g=$("guide"),S=GD.steps,st=S[GD.i],D=GD.D,last=GD.i===
   <div class="gd-more"><button type="button" id="gd-damp">See what each dial does</button><button type="button" id="gd-card">Setup card</button></div>`}
  g.innerHTML=`<div class="gd-top"><div class="gd-wrap"><div class="gd-row"><div><b>First-time setup</b><small>${esc(D.name)}</small></div><button type="button" class="gd-x" id="gd-x">Close</button></div>
   <div class="ld-prog" aria-hidden="true">${S.map((x,i)=>`<i class="${i<=GD.i?"on":""}"></i>`).join("")}</div></div></div>
-  <div class="gd-body" id="gd-body"><div class="gd-wrap">${n?`<span class="gd-n">${n}</span>`:""}<h2 class="gd-h${h.replace(/<[^>]+>/g,"").length>70?" long":""}" id="gd-h" tabindex="-1">${h}</h2>${b}</div></div>
+  <div class="gd-body" id="gd-body"><div class="gd-wrap">${n?`<span class="gd-n">${n}</span>`:""}<h2 class="gd-h${plain(h).length>70?" long":""}" id="gd-h" tabindex="-1">${h}</h2>${b}</div></div>
   <div class="gd-foot"><div class="gd-wrap">${GD.i>0?`<button type="button" id="gd-back">Back</button>`:""}<button type="button" class="primary" id="gd-next">${GD.i===0?"Start":nx?`Next: your ${nx.kind==="shock"?"shock":"fork"}`:last?"Done":"Next"}</button></div></div>`;
  $("gd-x").onclick=()=>gdClose();if($("gd-back"))$("gd-back").onclick=()=>{GD.i--;gdRender()};
  $("gd-next").onclick=()=>{if(nx)gdNextPart(nx);else if(last)gdClose();else{GD.i++;gdRender()}};
  if($("gd-add")){const nm=$("gd-name");$("bike-names").innerHTML=bikeNames().map(x=>`<option value="${esc(x)}">`).join("");
   $("gd-add").onclick=()=>{const m=U.mode,name=nm.value.trim()||D.name;addPart(m,{...U},name);renderGarage();renderAddPrompt();$("gd-save").innerHTML=`<p class="done">Added to ${esc(name)} in your garage.</p>`}}
  if($("gd-card"))$("gd-card").onclick=()=>openCard();
- if($("gd-damp"))$("gd-damp").onclick=()=>{gdClose();setTab("d");play()};
+ if($("gd-damp"))$("gd-damp").onclick=()=>{const go=()=>{setTab("d");play()};if(GD.hist){addEventListener("popstate",()=>setTimeout(go,0),{once:true});gdClose()}else{gdClose();go()}};
  $("gd-body").scrollTop=0;$("gd-h").focus({preventScroll:true});gdAnimStart(g)}
 $("gd-open").onclick=gdOpen;
 function renderSetup(){
  fixU();
  chips("c-mode",[["fork","Fork"],["shock","Rear shock"]],U.mode,v=>{U.mode=v;renderSetup()});
- chips("c-unit",[["lb","lb"],["kg","kg"]],U.unit,v=>{if(v!==U.unit){U.w=Math.round(v==="kg"?U.w/2.20462:U.w*2.20462);U.unit=v;$("wt").value=U.w}renderSetup()});
+ chips("c-unit",[["lb","lb"],["kg","kg"]],U.unit,v=>{if(v!==U.unit){const w0=U.w,u0=U.unit;U.w=WBACK&&WBACK.unit===v&&WBACK.to===w0?WBACK.w:Math.round(v==="kg"?w0/2.20462:w0*2.20462);WBACK={w:w0,unit:u0,to:U.w};U.unit=v;$("wt").value=U.w}renderSetup()});
  $("st-u-l").textContent=U.mode==="shock"?"Shock":"Fork";$("fork-ui").hidden=U.mode!=="fork";$("shock-ui").hidden=U.mode!=="shock";$("eb-row").hidden=false;if(U.mode!=="fork"){$("runt-row").hidden=true;$("lrunt-row").hidden=true}
  $("cta").hidden=false;$("shock-learn").hidden=true;
  chips("c-prof",PROFILES.map(p=>[p.id,p.name]),profOf().id,v=>{U.prof=v;renderSetup()});{const r=$("c-prof"),b=r.querySelector('[aria-pressed="true"]');if(b&&(b.offsetLeft<r.scrollLeft||b.offsetLeft+b.offsetWidth>r.scrollLeft+r.clientWidth))r.scrollLeft=b.offsetLeft-r.offsetLeft-8}
  const tk0=tuneKey(),keepS=s&&{...s},keepR=R&&{...R};
  U.mode==="fork"?renderFork():renderShock();
  // keep the rider's slider changes and comparison while the bike and profile are unchanged, including after a reload
- {const k=tuneKey();let src=null;if(k===TUNEK&&keepS)src={s:keepS,R:keepR,ps:PS};else src=tuneLoad()[k]||null;
-  if(src&&src.s&&src.s.prof===D.prof&&src.ps){const f=src.ps/PS;s={...src.s};R={...(src.R||src.s)};if(f!==1){const g=+$("p").step||1;s.p=Math.round(s.p*f/g)*g;R.p=Math.round(R.p*f/g)*g}cache={};last=last2=null;prevS={...s};prevD={...s};["p","t","n"].forEach(k2=>{$(k2).value=s[k2]??0});if(s.rp!=null)$("rp").value=s.rp}
+ {const k=tuneKey();let src=null;if(k===TUNEK&&keepS)src={s:keepS,R:keepR,ps:PS};else{src=tuneLoad()[k]||null;if(src&&!src.v&&JSON.stringify(src.s)===JSON.stringify(src.R))src=null}
+  if(src&&src.s&&src.s.prof===D.prof&&src.ps){const f=src.ps/PS;s={...src.s};R={...(src.R||src.s)};if(f!==1){const g=+$("p").step||1;s.p=Math.round(s.p*f/g)*g;R.p=Math.round(R.p*f/g)*g}[s,R].forEach(q=>{q.p=Math.max(+$("p").min,Math.min(+$("p").max,q.p))});cache={};last=last2=null;prevS={...s};prevD={...s};["p","t","n"].forEach(k2=>{$(k2).value=s[k2]??0});if(s.rp!=null)$("rp").value=s.rp}
   TUNEK=k;saveTune()}
  rememberLast();renderGarage();renderAddPrompt();renderBal();if(!GRAB){renderDcount();if($("brk")&&$("brk").open)renderBrk(true)}declutter();applyPick();toolsSum()}
 // ---------- balance check: measured sag at both ends against the profile's targets ----------
@@ -2078,13 +2105,14 @@ function renderBal(){if(!$("bal-out"))return;const P=profOf(),FR=forkSagR().map(
  ${first?`<p class="fk">${first}, the end that's furthest off, then measure both again: changing one end shifts your weight onto the other. Targets are each maker's sag${P.id==="trail"?"":`, shifted for the ${P.name} profile`}; if your frame maker gives a rear sag, use that.</p>`:""}`}
 // ---------- setup card: every number for the bike on one screen ----------
 var GRAB=0;
-function cardGrab(){const one=t=>{const m=t.trim().match(/^([\s\S]*?[.!?])(\s|$)/);return m?m[1]:t.trim()};
+// shorten to the first sentence, plus a following one that holds a setting for the other dial, a limit or the real start
+function cardGrab(){const keep=t=>{const f=one(t),n=one(t.trim().slice(f.length)),w=/^(High-speed (?:\d|\(|rebound|compression)|Keep it between|Lever in|About \d+ clicks|Open-mode|The Open Mode|Marzocchi's 2017)/.test(n);return w?f+" "+n.replace(/: Öhlins labels.*$/,"."):f},one=t=>{const m=t.trim().match(/^([\s\S]*?[.!?])(\s|$)/);return m?m[1]:t.trim()};
  return{mode:U.mode,title:$("r-title").textContent,l1:$("r-l1").textContent,psi:$("r-psi").textContent,sag:$("r-sag").innerText.replace(/\s+/g," "),l3:$("r-l3").textContent,tok:$("r-tok").textContent,
-  lines:[...$("r-lines").children].map(li=>{const b=li.querySelector("b"),h=b?b.textContent:"";return[h,one(li.textContent.slice(h.length))]}),
+  lines:[...$("r-lines").children].map(li=>{const b=li.querySelector("b"),h=b?b.textContent:"";return[h,keep(li.textContent.slice(h.length))]}),
   prof:$("r-prof").hidden?[]:[...$("r-prof").querySelectorAll("li")].map(li=>one(li.textContent).replace(/\), \d+ clicks? (slower|faster|firmer|softer)[^.]*\./,")."))}}
 // the dial readouts used on the Damping step and on the dialed-in setup card
 function dialTxt(dp,q){return{rl:dp.hr?"Low-speed rebound":"Rebound",ll:dp.lever?"Compression lever":dp.h?"Low-speed compression":"Compression",
- r:dp.rGuess?`about ${q.r} of ${dp.r} from fully closed`:`${q.r} ${CWO} (of ${dp.r})`,
+ r:dp.rGuess?`about ${q.r} of ${dp.r} from fully closed`:`${q.r} ${CWO}${dp.rUnk?"":` (of ${dp.r})`}`,
  hr:!dp.hr?"":dp.hrGuess?`about ${q.hr} of ${dp.hr} from fully closed`:`${q.hr} ${CWO} (of ${dp.hr})`,
  l:dp.lever?dp.lever[q.l]:dp.lGuess?`about ${dp.l-q.l} of ${dp.l} from fully closed`:dp.lLab?`${dp.l-q.l} ${CWO} (bezel ${q.l-7>0?"+":""}${q.l-7})`:`${dp.l-q.l} ${CWO} (of ${dp.l})`,
  h:dp.hGuess?`about ${dp.h-q.h} of ${dp.h} from fully closed`:dp.hLab?`${dp.h-q.h} ${CWO} (bezel ${q.h-2>0?"+":""}${q.h-2})`:`${dp.h-q.h} ${CWO} (of ${dp.h})`}}
@@ -2106,7 +2134,7 @@ function tunedGrab(){const g=cardGrab(),dp=DAMP.x||{},coil=s.prof==="coil",ramp=
  if(dp.h&&s.h!==D.h)ch.push(`high-speed compression ${n(s.h-D.h,"firmer","softer")}`);
  lines.push(["From the starting point",ch.length?ch.join(", ").replace(/^./,c=>c.toUpperCase())+".":"No changes."]);
  // spring settings that don't have a box of their own
- if(!coil&&!ramp&&!tokBox&&(TCC||TMAX))lines.push([U.mode==="shock"?"Volume spacers":"Tokens",tTxt(s)+(s.t!==D.t?` (start ${tTxt(D)})`:"")]);
+ if(!coil&&!ramp&&!tokBox&&!NOTOK&&(TCC||TMAX))lines.push([U.mode==="shock"?"Volume spacers":"Tokens",tTxt(s)+(s.t!==D.t?` (start ${tTxt(D)})`:"")]);
  if(!coil&&NMAX)lines.push(["Negative volume spacers",`${s.n} of ${NMAX} max`+(s.n!==D.n?` (start ${D.n})`:"")]);
  // one line per dial
  [["r",A.rl],["hr","High-speed rebound"],["l",A.ll],["h","High-speed compression"]].forEach(([k,name])=>{if(!dp[k])return;
@@ -2115,23 +2143,24 @@ function tunedGrab(){const g=cardGrab(),dp=DAMP.x||{},coil=s.prof==="coil",ramp=
  g.lines.filter(([h])=>!/rebound|compression/i.test(h)).forEach(l=>lines.push(l));
  return{mode:U.mode,title:g.title,l1:coil?g.l1:ramp?"Main chamber":"Pressure",psi:hasP?pTxt(s):g.psi,sag:g.sag,
   l3:g.l3,tok:tokBox?tTxt(s):rampBox?`${s.rp} psi`:g.tok,lines,prof:[]}}
-function openCard(tuned){tuned=tuned===true;const grab=tuned?tunedGrab:cardGrab,m=U.mode,key=idOf(m,U),sv=G.saved||[],hit=sv.find(x=>x.kind===m&&idOf(m,x.snap)===key);let parts=[grab()];
+const sagCard=t=>{const m=String(t).match(/^(.*?mm)\s+(\S.*)$/);return m?`<b>${esc(m[1])}</b><small>${esc(m[2])}</small>`:`<b>${esc(t)}</b>`};
+function openCard(tuned){tuned=tuned===true;const grab=tuned?tunedGrab:cardGrab,m=U.mode,key=idOf(m,U),sv=G.saved||[],hit=curHit(m,key);let parts=[grab()];
  if(hit){const o=sv.find(x=>x.kind!==m&&(x.bike||x.id)===(hit.bike||hit.id)&&validSnap(x.kind,x.snap));
   if(o){const keep={...U};GRAB++;try{Object.assign(U,o.snap);U.mode=o.kind;renderSetup();parts.push(grab())}catch(e){}Object.keys(U).forEach(k=>delete U[k]);Object.assign(U,keep);renderSetup();GRAB--;if(tuned)render()}}
  parts.sort((a,b)=>a.mode===b.mode?0:a.mode==="fork"?-1:1);
- const P=profOf(),sec=p=>`<h3>${esc(p.title)}</h3><div class="sc-st"><div><small>${esc(p.l1)}</small><b>${esc(p.psi)}</b></div><div><small>Sag target</small><b>${esc(p.sag)}</b></div><div><small>${esc(p.l3)}</small><b>${esc(p.tok)}</b></div></div>
+ const P=profOf(),sec=p=>`<h3>${esc(p.title)}</h3><div class="sc-st"><div><small>${esc(p.l1)}</small><b>${esc(p.psi)}</b></div><div><small>Sag target</small>${sagCard(p.sag)}</div><div><small>${esc(p.l3)}</small><b>${esc(p.tok)}</b></div></div>
   <ul>${p.lines.map(([h,t])=>`<li><b>${esc(h)}:</b> ${esc(t)}</li>`).join("")}${p.prof.map(t=>`<li><b>${esc(P.name)}:</b> ${esc(t)}</li>`).join("")}</ul>`.replace(/ clicks? counterclockwise from fully closed/g," out");
  let ov=$("card-ov");if(!ov){ov=document.createElement("div");ov.id="card-ov";document.body.appendChild(ov)}
- ov.innerHTML=`<div class="scard" role="dialog" aria-label="Setup card"><div class="sc-h"><b>PLUSHBUCKET</b><span>${today()}</span></div><h2>${esc(hit&&hit.name||"My setup")}</h2><p class="sc-sub">${esc(String(U.w))} ${U.unit} rider${U.eb?" · e-bike":""} · ${esc(P.name)} profile${tuned?" · my settings":""}</p>
+ ov.innerHTML=`<div class="scard" role="dialog" aria-label="Setup card"><div class="sc-h"><b>PLUSHBUCKET</b><span>${esc(niceDate(today()))}</span></div><h2>${esc(hit&&hit.name||"My setup")}</h2><p class="sc-sub">${esc(String(U.w))} ${U.unit} rider${U.eb?" · e-bike":""} · ${esc(P.name)} profile${tuned?" · my settings":""}</p>
   ${parts.map(sec).join("")}
   <p class="sc-f">"Out" means clicks counterclockwise from fully closed.${tuned?` These are the settings on the Spring and Damping sliders; "start" is the starting point for your weight${P.id==="trail"?"":` and the ${esc(P.name)} profile`}. Check sag after changing pressure,`:`${P.id==="trail"?"":` ${esc(P.name)} lines are the app's changes from the maker's starting point.`} Starting points only: check sag,`} and never exceed the maximum pressure printed on your fork or shock. plushbucket.com</p></div>
   <div class="scbtns"><span class="fk">${parts.length<2?"Add your fork and shock to the same bike in your garage to get both on one card.":"Take a screenshot to keep it."}</span>${NATIVE?"":`<button type="button" id="card-print">Print</button>`}<button type="button" class="primary" id="card-close">Close</button></div>`;
- ov.hidden=false;ov.scrollTop=0;$("card-close").onclick=()=>{ov.hidden=true};if($("card-print"))$("card-print").onclick=()=>window.print();ov.onclick=e=>{if(e.target===ov)ov.hidden=true}}
+ ovOpen(ov);if($("card-print"))$("card-print").onclick=()=>window.print()}
 let TUNEK=null,TUNES=null;const TUNESK="tune-state-v2";
 // slider settings are kept per part (fork and shock separately), so switching between them doesn't lose either
 function tuneLoad(){if(!TUNES){try{TUNES=JSON.parse(localStorage.getItem(TUNESK)||"{}")||{}}catch(e){TUNES={}}}return TUNES}
 const tuneKey=()=>JSON.stringify([U.mode,U.mode==="fork"?[U.brand,U.fork,U.year,U.ver,U.travel,U.damp].concat(U.runt?["runt"]:[],U.lrunt?["lrunt"]:[]):[U.sb,U.sk,U.stroke,U.rate,U.levA||0,U.levB||0,U.wtrav],U.w,U.unit,U.eb,U.prof]);
-function saveTune(){if(!TUNEK||!s)return;const T=tuneLoad();delete T[TUNEK];T[TUNEK]={s:{...s},R:{...R},ps:PS,t:Date.now()};const ks=Object.keys(T);if(ks.length>40)ks.sort((a,b)=>T[a].t-T[b].t).slice(0,ks.length-40).forEach(x=>delete T[x]);try{localStorage.setItem(TUNESK,JSON.stringify(T))}catch(e){}}
+function saveTune(){if(!TUNEK||!s)return;const T=tuneLoad();delete T[TUNEK];const d0=JSON.stringify(D);if(JSON.stringify(s)!==d0||JSON.stringify(R)!==d0)T[TUNEK]={s:{...s},R:{...R},ps:PS,t:Date.now(),v:3};const ks=Object.keys(T);if(ks.length>40)ks.sort((a,b)=>T[a].t-T[b].t).slice(0,ks.length-40).forEach(x=>delete T[x]);try{localStorage.setItem(TUNESK,JSON.stringify(T))}catch(e){}}
 function renderFork(){
  const B=CAT[U.brand],fk=forkOf(),y=yearOf(),v=verOf(),dm=DMP[U.damp],w=lb();
  chips("c-brand",Object.entries(CAT).map(([k,x])=>[k,x.name]),U.brand,x=>{U.brand=x;renderSetup()});
@@ -2152,7 +2181,7 @@ function renderFork(){
  $("r-psi").textContent=p.psi!=null?p.psi+" psi":"—";
  if(cs){$("r-l1").textContent="Spring";$("r-psi").textContent=`${cs[1]} lb/in`;$("r-l3").textContent=v.coilL3?v.coilL3[0]:"Bottom-out air"}
  $("r-sag").innerHTML=sagText(forkSagR(),U.travel);
- const tk=ebV(v).tokens[String(U.travel)];$("r-tok").textContent=v.ramp?rampPsi(v,w)+" psi":tk?`${tk[0]} stock · ${tk[1]} max`:"—";
+ const tk=tokOf(v);$("r-tok").textContent=v.ramp?rampPsi(v,w)+" psi":tk?`${tk[0]} stock · ${tk[1]} max`:"—";
  if(cs)$("r-tok").textContent=v.coilL3?v.coilL3[1]:"5–50 psi";
  if(v.tokText)$("r-tok").textContent=typeof v.tokText==="string"?v.tokText:v.tokText[String(U.travel)]||"—";
  const L=[];if(cs)L.push(`<b>Spring:</b> ${cs[0]}, ${cs[1]} lb/in, for ${Math.round(w)} lb${v.coilBands.all?"":` at ${U.travel} mm`} on ${CAT[U.brand].name}'s chart (${cs[2]<=0?`under ${cs[3]}`:cs[3]>=999?`over ${cs[2]}`:`${cs[2]}–${cs[3]}`} lb).${COILF.alt.length?` ${COILF.alt.map(b=>`${b[0]} (${b[1]} lb/in)`).join(" and ")} also cover${COILF.alt.length>1?"":"s"} your weight.`:""}`);
@@ -2161,7 +2190,7 @@ function renderFork(){
  const rb=rebFor(ebV(v),U.damp,w);L.push(`<b>Rebound:</b> ${rb.text}.`);
  L.push(`<b>Compression:</b> ${startFor(v,U.damp)}`);
  if(v.ramp&&v.rampLine)L.push(v.rampLine);else if(v.ramp)L.push("<b>Ramp-up chamber:</b> a second air chamber that sets how hard the fork resists the end of its travel, in place of tokens. Pump it through the valve at the bottom of the right leg, before the main chamber.");
- if(v.abo)L.push("<b>Adjustable Bottom Out:</b> on Ultimate forks, a dial at the bottom of the air leg changes end-of-travel support. Turn it fully clockwise, then 4 clicks counterclockwise (of 8).");
+ if(v.abo)L.push("<b>Adjustable Bottom Out:</b> fully clockwise, then 4 clicks counterclockwise (of 8). It's the dial at the bottom of the air leg on Ultimate forks, and it changes end-of-travel support.");
  v.notes.forEach(n=>L.push(n));
  setLines(L);
  warn.push(...v.warns);if(dm.warn)warn.push(dm.warn);if(!tk&&!v.ramp&&!cs&&!v.tokText&&U.brand!=="dvo"&&U.brand!=="ext")warn.push("Token or spacer counts for this travel aren't confirmed yet.");
@@ -2269,7 +2298,7 @@ function renderCoil(sh){const box=$("coil-guide");box.hidden=sh.kind!=="coil";if
    `Off by a millimeter or two? Preload can make that up, within your shock's limit. Further off than that, or out of preload: change the spring. Too much preload can bind the coils.`].map(x=>`<li>${x}</li>`).join("")}
  $("cg-trav").value=U.wtrav;$("cg-sag").value=U.csag;$("cg-bias").value=U.cbias;
  const ok=U.wtrav>=60&&U.wtrav<=250&&U.cbias>=40&&U.cbias<=85;
- if(!ok){$("cg-out").innerHTML=`<p style="margin:0">Enter your frame's rear wheel travel to get an estimate.</p>`}
+ if(!ok){$("cg-out").innerHTML=`<p style="margin:0">${U.cbias<40||U.cbias>85?"Enter a rear weight share between 40 and 85% to get an estimate.":"Enter your frame's rear wheel travel to get an estimate."}</p>`}
  else{const {r,L}=coilRate(),lo=Math.floor(r/50)*50,hi=Math.ceil(r/50)*50,opts=lo===hi?[lo]:[lo,hi];
   $("cg-out").innerHTML=`<small class="fk">Estimated spring rate</small><div class="big">${Math.round(r)} lb/in</div>`+
    `<p>${opts.length>1?`Most springs come in 50 lb steps, so try a <b>${lo}</b> for a softer start or a <b>${hi}</b> for a firmer one.`:`That lands right on a common size: a <b>${lo}</b>.`} Between two, many riders start softer: a little preload can firm a spring up, but nothing makes it softer.</p>`+
@@ -2325,15 +2354,15 @@ const SDMP={
  tpwp:{name:"Topaz WP1",r:9,l:18,h:6,init:{l:12,h:2}},
  jxwp:{name:"Jade X WP",r:18,rGuess:true,l:18,h:6,init:{l:12,h:2}},
  jadeo:{name:"DVO Jade",r:37,l:22,h:24,init:{l:2,h:4}},
- kair:{name:"Kitsuma Air",r:11,hr:11,l:11,h:11,init:{l:5,h:5}},
- kcoil:{name:"Kitsuma Coil",r:11,hr:11,l:11,h:11,init:{l:5,h:5}},
+ kair:{name:"Kitsuma Air",r:11,hr:11,l:11,h:11,init:{l:5,h:5,r:6}},
+ kcoil:{name:"Kitsuma Coil",r:11,hr:11,l:11,h:11,init:{l:5,h:5,r:6}},
  dbkair:{name:"DB Kitsuma Air",r:11,hr:13,l:11,h:13,init:{l:5,h:6}},
  dbkcoil:{name:"DB Kitsuma Coil",r:11,hr:13,l:11,h:13,init:{l:5,h:6}},
- tigon:{name:"Tigon",r:15,l:12,h:0,hFix:.45,init:{l:6}},
- ail:{name:"Air IL",r:25,l:25,h:0,hFix:.45,init:{l:13}},
- cil:{name:"Coil IL",r:25,l:25,h:0,hFix:.45,init:{l:13}},
- marapro:{name:"Mara Pro",r:12,l:30,h:6,init:{l:18,h:2}},
- marail:{name:"Mara Inline Pro",r:17,l:3,lever:["Aggressive Descend","Trail Control","Technical Climb","Aggressive Climb"],h:0,hFix:.45,init:{l:0}},
+ tigon:{name:"Tigon",r:15,l:12,h:0,hFix:.45,init:{l:6,r:7}},
+ ail:{name:"Air IL",r:25,l:25,h:0,hFix:.45,init:{l:13,r:12}},
+ cil:{name:"Coil IL",r:25,l:25,h:0,hFix:.45,init:{l:13,r:12}},
+ marapro:{name:"Mara Pro",r:12,l:30,h:6,init:{l:18,h:2,r:6}},
+ marail:{name:"Mara Inline Pro",r:17,l:3,lever:["Aggressive Descend","Trail Control","Technical Climb","Aggressive Climb"],h:0,hFix:.45,init:{l:0,r:7}},
  jadep:{name:"Jade X Prime",r:18,rGuess:true,l:5,h:10,init:{l:0,h:0}},
  e116:{name:"PUSH ElevenSix",r:15,rGuess:true,l:20,lGuess:true,h:15,hGuess:true,init:{l:10,h:7}},
  storia:{name:"EXT Storia V3",r:20,rGuess:true,l:12,lGuess:true,h:10,hGuess:true,init:{l:6,h:5}},
@@ -2370,8 +2399,8 @@ const levProg=L=>(L.a-L.b)/L.a*100;
 const toG=x=>LEV?levG(LEV,x):x,fromG=g=>LEV?levInvG(LEV,g):g;
 function applyShock(psi){
  LEV=levOf();const sh=SHK[U.sb].shocks[U.sk],dm=SDMP[U.sk],coil=sh.kind==="coil",trav=LEV?U.wtrav:U.stroke*LR;
- S=trav/10;T=trav/1000;SC=trav/160;TCC=coil?0:(sh.tcc||0);TMAX=sh.tmax||vivTmax()||4;$("t").step=TCC?1/TCC:1;NMAX=coil?0:(sh.neg||0);{const sg=sagMid(shockSagR())/100;SAGT=LEV?levInvG(LEV,sg):sg}$("rp-ctl").hidden=true;
- DAMP={x:dm};let r=Math.round(dm.r*.6),hrv=dm.hr?Math.round(dm.hr/2):0;
+ S=trav/10;T=trav/1000;SC=trav/160;TCC=coil?0:(sh.tcc||0);TMAX=sh.tmax||vivTmax()||4;NOTOK=false;$("t").step=TCC?1/TCC:1;NMAX=coil?0:(sh.neg||0);{const sg=sagMid(shockSagR())/100;SAGT=LEV?levInvG(LEV,sg):sg}$("rp-ctl").hidden=true;
+ DAMP={x:dm};let r=dm.init.r??Math.round(dm.r*.6),hrv=dm.hr?Math.round(dm.hr/2):0;
  if(dm.tbl==="x2"&&psi!=null){const B2=[100,120,140,160,180,200,220,240,260,280];let i=0;while(i<B2.length&&psi>=B2[i])i++;r=X2T.LSR[Math.min(i,X2T.LSR.length-1)];hrv=X2T.HSR[Math.min(i,X2T.HSR.length-1)]}
  if(dm.tbl==="dhx2tt"){const d=dhxTT();if(d){const mid=v=>{const [a,b]=String(v).split("-").map(Number);return Math.round((a+(b??a))/2)};r=Math.min(16,mid(d.t.LSR[d.i]));hrv=Math.min(8,mid(d.t.HSR[d.i]))}}
  if(sh.rebDial&&psi!=null){const B2=[100,120,140,160,180,200,220,240,260,280];let i=0;while(i<B2.length&&psi>=B2[i])i++;r=Math.round(dm.r*(1-i/10))}
@@ -2386,17 +2415,18 @@ function applyShock(psi){
  let lc=dm.init.l||0,hc=dm.init.h||0;{const mid=v=>{const [a,b]=String(v).split("-").map(Number);return Math.round((a+(b??a))/2)},B2=[100,120,140,160,180,200,220,240,260,280];let T=null,i=0;
   if(dm.tbl==="x2"&&psi!=null){while(i<B2.length&&psi>=B2[i])i++;i=Math.min(i,X2T.LSC.length-1);T=X2T}
   else if(dm.tbl==="x2tt"&&psi!=null){i=Math.max(0,Math.min(21,Math.round((psi-90)/10)));T=X2TT}
+  else if(dm.tbl==="x2o"&&psi!=null){i=Math.max(0,Math.min(21,Math.round((psi-90)/10)));T=X2O}
   else if(dm.tbl==="dhx2"){const Rr=DH2T.springLbIn;let bb=1e9;Rr.forEach((x,j)=>{if(Math.abs(x-U.rate)<bb){bb=Math.abs(x-U.rate);i=j}});T=DH2T}
   else if(dm.tbl==="dhx2tt"){const d=dhxTT();if(d){T=d.t;i=d.i}}
   if(T&&T.LSC&&T.HSC){lc=Math.max(0,dm.l-Math.min(dm.l,mid(T.LSC[i])));hc=Math.max(0,dm.h-Math.min(dm.h,mid(T.HSC[i])))}}
  if(TR){lc=Math.min(dm.l,midT(TR[4]));hc=Math.min(dm.h,midT(TR[3]))}
  {const ec=extClk(SHK[U.sb].shocks[U.sk]);if(ec){r=Math.min(dm.r,ec.r);hc=Math.max(0,dm.h-ec.h);lc=Math.max(0,dm.l-ec.l)}}  // EXT counts from closed; the sim stores compression from open  // DVO lists the Jade's compression in clicks from open
  const base={prof:coil?"coil":(sh.shape||"std"),damp:"x",t:coil?0:1,n:0,r:Math.min(r,dm.r),l:lc,h:hc,hr:dm.hr?Math.min(hrv,dm.hr):0};
- if(coil){COIL0=U.rate;base.p=U.rate;PS=1}else{base.p=pAt(base,SAGT);PS=psi?psi/base.p:1}
- D={...base};s={...base};R={...base};cache={};last=last2=null;setCC(base);
- $("t").max=TMAX;$("n").max=Math.max(1,NMAX);{const g=coil||PS===1?1:1/PS;$("p").step=coil?25:g;$("p").min=coil?200:Math.ceil(base.p*.55/g)*g;$("p").max=coil?800:Math.floor(base.p*1.5/g)*g}
+ if(coil){COIL0=U.rate;base.p=U.rate;PS=1;COIL0*=F(SAGT,base)/LOAD}else{base.p=pAt(base,SAGT);PS=psi?psi/base.p:1}
+ BASE0={...base};D={...base};s={...base};R={...base};cache={};last=last2=null;setCC(base);
+ $("t").max=TMAX;$("n").max=Math.max(1,NMAX);{const g=coil||PS===1?1:1/PS;$("p").step=coil?25:g;const mx=!coil&&psi?maxP(sh):null;$("p").min=coil?U.rate-25*Math.max(0,Math.floor((U.rate-150)/25)):Math.ceil(base.p*.55/g)*g;$("p").max=coil?Math.max(800,U.rate+100):(Math.min(Math.floor(base.p*1.5/g),mx||1e9)+.01)*g}
  ["p","t","n","r","l","h","hr"].forEach(k=>{$(k).value=s[k]});if(s.rp!=null)$("rp").value=s.rp;
- $("sp-name").textContent=`${SHK[U.sb].name} ${sh.name}, ${U.stroke} mm stroke (modelled as about ${Math.round(trav)} mm of rear wheel travel). ${coil?"A coil spring is a straight line: no ramp-up, so bottom-out control comes from the damper.":psi?"Pressure is scaled to your starting point.":""}`;
+ $("sp-name").textContent=`${SHK[U.sb].name} ${sh.name}, ${U.stroke} mm stroke (modelled as about ${Math.round(trav)} mm of rear wheel travel). ${coil?"A coil spring is a straight line: no ramp-up, so bottom-out control comes from the damper.":psi?"Pressure is scaled to your starting point.":"No starting pressure for this shock, so pressure is shown in model units. Set the real one by sag."}`;
  $("dp-name").textContent=[dm.name,dm.rGuess||dm.lGuess||dm.hGuess?"Some click counts aren’t published, so those dials show position in their range.":""].filter(Boolean).join(". ")}
 
 
@@ -2435,7 +2465,7 @@ function drawCut(fr){
  const space=coil?null:Math.max(1,Math.round((realP(s.p)+ATM)/((posP||0)+ATM)*100));
  $("cutstat").innerHTML=coil?
   `<div><small>Spring rate</small><strong>${s.p}</strong><em>lb/in</em></div><div class="now"><small>Squashed by</small><strong>${shock?Math.round(fr*U.stroke):Math.round(fr*100)+"%"}</strong><em>${shock?"mm of shock stroke":"of its travel"}</em></div><div><small>Pushing back</small><strong>${ratio.toFixed(1)}×</strong><em>your weight</em></div>`
-  :`<div><small>You pumped in</small><strong>${pump}</strong><em>psi, ${nn} at full length</em></div><div class="now"><small>Pressure now</small><strong>${posP}</strong><em>psi in the main chamber</em></div><div><small>Pushing back</small><strong>${ratio.toFixed(1)}×</strong><em>your weight</em></div>`;
+  :`<div><small>Pumped in</small><strong>${pump}</strong><em>psi, ${nn} at full length</em></div><div class="now"><small>Pressure now</small><strong>${posP}</strong><em>psi in the main chamber</em></div><div><small>Pushing back</small><strong>${ratio.toFixed(1)}×</strong><em>your weight</em></div>`;
  $("cutwhy").innerHTML=coil?`Every millimeter of squash adds the same force (the rate, in lb/in), so the graph is a straight line.`
   :fr<.02?`At full length the air is at the ${pump} psi you pumped in. Compress the ${nn} and watch it climb.`
   :`<b>No air was added.</b> The same air is squeezed into ${space}% of its room, so ${pump} psi becomes ${posP} psi and the ${nn} gets firmer.`;
@@ -2467,19 +2497,19 @@ function animateCut(){cancelAnimationFrame(cutAnim);
 function kAt(q){const xs=Math.min(.6,Math.max(.05,sagOf(q)));return Math.max(1,(F(xs+.01,q)-F(xs-.01,q)))}
 function springDiff(){const coil=s.prof==="coil",dp=Math.round(realP(s.p)-realP(D.p)),pct=Math.round((s.p/D.p-1)*100),dt=s.t-D.t,dn=s.n-D.n,drp=s.rp!=null?s.rp-D.rp:0,
   ratio=kAt(s)/kAt(D),clicks=Math.round(Math.log(Math.sqrt(ratio))/Math.log(RSTEP)),sag0=Math.round(toG(sagOf(D))*100),sag1=Math.round(toG(sagOf(s))*100),ramp0=F(fromG(.9),D)/LOAD,ramp1=F(fromG(.9),s)/LOAD;
- return{coil,dp,pct,dt,dn,drp,clicks,sag0,sag1,ramp0,ramp1,changed:s.p!==D.p||dt!==0||dn!==0||drp!==0}}
+ return{coil,dp,pct,dt,dn,drp,clicks,sag0,sag1,ramp0,ramp1,changed:dp!==0||dt!==0||dn!==0||drp!==0}}
 const unitP=()=>s.prof==="coil"?" lb/in":" psi";
-const springWords=()=>s.prof==="coil"?"the spring rate":["pressure",s.rp!=null?"ramp-up chamber pressure":U.mode==="shock"?"volume spacers":"tokens"].concat(NMAX?["negative spacers"]:[]).join(", ").replace(/, ([^,]*)$/," or $1");
-const addTok=()=>s.rp!=null?"more ramp-up chamber pressure":s.prof==="coil"?"a stiffer spring":"a token",lessTok=()=>s.rp!=null?"a little less ramp-up chamber pressure":s.prof==="coil"?"a softer spring":"one fewer token";
-function renderLinks(){const d=springDiff(),noun=U.mode==="shock"?"shock":"fork";
+const springWords=()=>s.prof==="coil"?"the spring rate":["pressure",s.rp!=null?"ramp-up chamber pressure":U.mode==="shock"?"volume spacers":NOTOK?"":"tokens"].filter(Boolean).concat(NMAX?["negative spacers"]:[]).join(", ").replace(/, ([^,]*)$/," or $1");
+const addTok=()=>s.rp!=null?"more ramp-up chamber pressure":s.prof==="coil"?"a stiffer spring":NOTOK?"a little more air":"a token",lessTok=()=>s.rp!=null?"a little less ramp-up chamber pressure":s.prof==="coil"?"a softer spring":NOTOK?"a little less air":U.mode==="shock"?"one fewer volume spacer":"one fewer token";
+function renderLinks(){const d=springDiff(),noun=U.mode==="shock"?"shock":"fork",hs=!!(DAMP.x||{}).h,ls=!!(DAMP.x||{}).l&&!DAMP.x.lever;
  // Damping step: what the current spring means for the dials
  const L=[];
- if(!d.changed){$("dlink").innerHTML=`<h3>Your spring is at the starting point</h3><p class="fk">The dials below are matched to it. Change ${springWords()} in step 2 and this panel shows what that does to your damping.</p>`}
+ if(!d.changed){$("dlink").innerHTML=`<h3>Your spring is at the starting point</h3><p class="fk">The dials are matched to it. Change ${springWords()} in step 2 and this panel shows what that does to your damping.</p>`}
  else{
-  if(s.p!==D.p){const up=d.dp>0;L.push(`<span class="chg">${up?"+":""}${d.dp}${unitP()}</span> ${up?"stiffer":"softer"} spring: sag goes from ${d.sag0}% to ${d.sag1}%. ${up?"It pushes back harder, so rebound will feel faster and can kick.":"It pushes back less, so rebound will feel slower and can pack down."}`)}
-  if(d.dt){L.push(`<span class="chg">${tokTxt(d.dt,1)}</span>: support deep in the travel goes from ${d.ramp0.toFixed(1)}× to ${d.ramp1.toFixed(1)}× your weight. ${d.dt>0?"Less need for high-speed compression on big hits; try opening it a click.":"More need for high-speed compression on big hits; try a click more."}`)}
-  if(d.drp){L.push(`<span class="chg">${d.drp>0?"+":""}${d.drp} psi ramp-up chamber</span>: support deep in the travel goes from ${d.ramp0.toFixed(1)}× to ${d.ramp1.toFixed(1)}× your weight. ${d.drp>0?"Less need for high-speed compression on big hits; try opening it a click.":"More need for high-speed compression on big hits; try a click more."}`)}
-  if(d.dn){L.push(`<span class="chg">${d.dn>0?"+":""}${d.dn} negative spacer${Math.abs(d.dn)>1?"s":""}</span>: ${d.dn>0?"firmer off the top, so the bike dives less under braking. You may need less low-speed compression.":"softer off the top, so it dives more under braking. You may need more low-speed compression."}`)}
+  if(d.dp){const up=d.dp>0;L.push(`<span class="chg">${up?"+":""}${d.dp}${unitP()}</span> ${up?"stiffer":"softer"} spring: sag goes from ${d.sag0}% to ${d.sag1}%. ${up?"It pushes back harder, so rebound will feel faster and can kick.":"It pushes back less, so rebound will feel slower and can pack down."}`)}
+  if(d.dt){L.push(`<span class="chg">${tokTxt(d.dt,1)}</span>: support deep in the travel goes from ${d.ramp0.toFixed(1)}× to ${d.ramp1.toFixed(1)}× your weight. ${d.dt>0?!hs?"":"Less need for high-speed compression on big hits; try opening it a click.":!hs?"":"More need for high-speed compression on big hits; try a click more."}`)}
+  if(d.drp){L.push(`<span class="chg">${d.drp>0?"+":""}${d.drp} psi ramp-up chamber</span>: support deep in the travel goes from ${d.ramp0.toFixed(1)}× to ${d.ramp1.toFixed(1)}× your weight. ${d.drp>0?!hs?"":"Less need for high-speed compression on big hits; try opening it a click.":!hs?"":"More need for high-speed compression on big hits; try a click more."}`)}
+  if(d.dn){L.push(`<span class="chg">${d.dn>0?"+":""}${d.dn} negative spacer${Math.abs(d.dn)>1?"s":""}</span>: ${d.dn>0?"firmer off the top, so the bike dives less under braking."+(ls?" You may need less low-speed compression.":""):"softer off the top, so it dives more under braking."+(ls?" You may need more low-speed compression.":"")}`)}
   const c=d.clicks,need=c!==0;
   $("dlink").innerHTML=`<h3>Your spring changed in step 2</h3><ul>${L.map(x=>`<li>${x}</li>`).join("")}</ul>`+
    (need?`<p style="margin-top:8px"><b>To match rebound:</b> about ${Math.abs(c)} click${Math.abs(c)>1?"s":""} ${c>0?"clockwise (slower)":"counterclockwise (faster)"} from your starting rebound.</p><button id="match">Match rebound to this spring</button>`:`<p class="fk" style="margin-top:8px">Rebound still suits this spring.</p>`);
@@ -2498,19 +2528,22 @@ let S=16,T=.16,SC=1,PS=1,TMAX=6,NMAX=0,TCC=0,DAMP={};
 // spacer wording: whole tokens, or cc on shocks with 1 cc / 2 cc spacers (2026 FLOAT X2)
 const ccMix=cc=>{const b=Math.floor(cc/2),g=cc%2;return [b&&`${b}× 2 cc`,g&&"1× 1 cc"].filter(Boolean).join(" + ")};
 const tokTxt=(t,sign)=>{const sg=sign&&t>0?"+":"";if(TCC){const cc=Math.round(t*TCC);return `${sg}${cc} cc of spacers`}const n=U.mode==="shock"?"spacer":"token";return `${sg}${t} ${n}${Math.abs(t)===1?"":"s"}`};
+let NOTOK=false,BASE0={};
 let D={},s={},R={},zoom=false,last=null,last2=null,scn="land",tab="u",cache={};
 const mainP=(x,q)=>{const P=q.p+ATM,dv=A*S*x;if(q.rp==null){const Vp=SC*(PROF[q.prof].vp-12*q.t);return P*Vp/(Vp-dv)}
  const Vp=SC*RVP,Vr=SC*RVR,Pr=q.rp/PS+ATM,Pm=P*Vp/(Vp-dv);return Pm<Pr?Pm:(P*Vp+Pr*Vr)/(Vp+Vr-dv)};
 const rampAt=q=>{const P=q.p+ATM,Pr=q.rp/PS+ATM;return Math.max(0,(1-P/Pr)*SC*RVP/(A*S))};
 const F=(x,q)=>LEV?F0(levG(LEV,x),q)*levAvg(LEV)/LR_at(LEV,x):F0(x,q);
 const F0=(x,q)=>{if(q.prof==="coil")return LOAD*(x/.3)*(q.p/COIL0);const Vn=SC*(PROF[q.prof].vn-10*q.n),dv=A*S*x,P=q.p+ATM;return(mainP(x,q)-P*Vn/(Vn+dv))*A*K};
-const pAt=(q,x)=>{let lo=-ATM+1,hi=2000;for(let i=0;i<50;i++){const m=(lo+hi)/2;if(F(x,{...q,p:m})<LOAD)lo=m;else hi=m}return Math.round((lo+hi)/2)};
+// With a ramp-up chamber the push stops rising once the main chamber catches up with it, so stop the search at that peak
+const pAt=(q,x)=>{let lo=-ATM+1,hi=2000;if(q.rp!=null){const f=p=>F(x,{...q,p});hi=lo+1;while(hi<2000&&f(hi)<LOAD&&f(hi+1)>f(hi))hi++}for(let i=0;i<50;i++){const m=(lo+hi)/2;if(F(x,{...q,p:m})<LOAD)lo=m;else hi=m}return Math.round((lo+hi)/2)};
 const sagOf=q=>{let lo=0,hi=1;for(let i=0;i<40;i++){const m=(lo+hi)/2;if(F(m,q)<LOAD)lo=m;else hi=m}return lo};
 function applyFork(realPsi,rebR,rebH){LEV=null;
- const v=verOf(),dm=DMP[U.damp],tk=ebV(v).tokens[String(U.travel)];
- S=U.travel/10;T=U.travel/1000;SC=U.travel/160;TCC=0;$("t").step=1;TMAX=tk?tk[1]:6;NMAX=v.neg||0;
- DAMP={x:dm};
- const r=rebR!=null?Math.min(dm.r,rebR):Math.round(dm.r*.6);
+ const v=verOf(),dm=DMP[U.damp],tk=tokOf(v);
+ S=U.travel/10;T=U.travel/1000;SC=U.travel/160;TCC=0;$("t").step=1;TMAX=tk?tk[1]:6;NOTOK=!tk;NMAX=v.neg||0;
+ // an unknown dial total must never be smaller than the maker's own start
+ DAMP={x:dm.rUnk&&rebR!=null&&rebR+2>dm.r?{...dm,r:rebR+2}:dm};
+ const r=rebR!=null?Math.min(DAMP.x.r,rebR):Math.round(dm.r*.6);
  let l=dm.init.l||0,hh=dm.init.h||0;if(dm.clkW){const rw=clkRow(dm,lb());l=Math.max(0,dm.l-rw[3]);hh=Math.max(0,dm.h-rw[2])}if(dm.hscClk&&realPsi){const T=dm.hscClk,rw=T.find(x=>realPsi>=x[0]&&realPsi<x[1])||T[realPsi<50?0:T.length-1];hh=Math.round((rw[2]+rw[3])/2)}if(U.damp==="gx"&&v.start&&v.start.gx){l=dm.l-v.start.gx[1];hh=dm.h-v.start.gx[0]}if(U.damp==="gx2"&&v.start&&v.start.gx2){l=dm.l-v.start.gx2[1];hh=dm.h-v.start.gx2[0]}
  const base={prof:v.shape,damp:"x",t:v.ramp?0:Math.min(tk?tk[0]:1,TMAX),n:0,r,l,h:hh,hr:dm.hr?Math.min(dm.hr,rebH??Math.round(dm.hr/2)):0};
  SAGT=sagMid(forkSagR())/100;PS=1;
@@ -2518,12 +2551,12 @@ function applyFork(realPsi,rebR,rebH){LEV=null;
   // scale so main and ramp-up keep the chart's ratio; iterate because the sag pressure depends on the ramp pressure
   base.rp=rr;PS=realPsi?realPsi/90:1;for(let i=0;i<6;i++){base.p=pAt(base,SAGT);PS=realPsi?realPsi/base.p:1}
   {const st=rr<40?1:5;$("rp").step=st;$("rp").min=Math.max(st,Math.round(rr*.7/st)*st);$("rp").max=Math.max(Math.round(rr*1.3/st)*st,rr+st);$("rp").value=rr}}
- else if(COILF){base.prof="coil";base.t=0;COIL0=COILF.rate/1.5;base.p=COILF.rate}
+ else if(COILF){base.prof="coil";base.t=0;COIL0=COILF.rate*SAGT/.3;base.p=COILF.rate}
  else base.p=pAt(base,SAGT);
- PS=COILF?1:realPsi?realPsi/base.p:1;$("rp-ctl").hidden=!v.ramp;const PG=COILF||PS===1?1:1/PS;$("p").step=PG;D={...base};s={...base};R={...base};cache={};last=last2=null;setCC(base);
- $("t").max=TMAX;$("n").max=Math.max(1,NMAX);$("p").min=Math.ceil(base.p*.55/PG)*PG;$("p").max=Math.floor(base.p*1.5/PG)*PG;
+ PS=COILF?1:realPsi?realPsi/base.p:1;$("rp-ctl").hidden=!v.ramp;const PG=COILF||PS===1?1:1/PS;$("p").step=PG;BASE0={...base};D={...base};s={...base};R={...base};cache={};last=last2=null;setCC(base);
+ $("t").max=TMAX;$("n").max=Math.max(1,NMAX);$("p").min=Math.ceil(base.p*.55/PG)*PG;{const mx=!COILF&&realPsi?forkMax(v):null;$("p").max=(Math.min(Math.floor(base.p*1.5/PG),mx||1e9)+.01)*PG}
  ["p","t","n","r","l","h","hr"].forEach(k=>{$(k).value=s[k]});if(s.rp!=null)$("rp").value=s.rp;
- $("sp-name").textContent=`${v.spring}, ${U.travel} mm. ${realPsi?"Pressure is scaled to your starting point.":"No starting pressure for this fork yet, so pressure is shown in model units."}`;
+ $("sp-name").textContent=`${v.spring}, ${U.travel} mm. ${COILF?"The rate is matched to your weight.":realPsi?"Pressure is scaled to your starting point.":"No starting pressure for this fork yet, so pressure is shown in model units."}`;
  $("dp-name").textContent=[dm.name,dm.rGuess||dm.lGuess?"Some click counts aren’t published yet, so those dials show position in their range.":""].filter(Boolean).join(". ")}
 // Damping is anchored to the manufacturer starting point (D): at the starting clicks each circuit gives a set
 // damping ratio for this setup's own spring rate at sag (CC = critical damping). Each click away from the start
@@ -2581,7 +2614,7 @@ hr:"High-speed rebound controls the return after a big, fast compression, like a
 h:"High-speed compression works on fast hits. It stops the fork blowing through its travel on landings, but too much makes sharp edges feel harsh."};
 const realP=p=>Math.round(p*PS);
 const NOUN=s=>U.mode==="shock"?s.replace(/\bfork\b/g,"shock").replace("a token","a volume spacer"):s;
-const CAPC={p:"Spring rate lifts the whole line. A coil spring is straight, with no ramp-up at the end, so it feels the same deep in the travel as near the top. That's why coil shocks lean on the damper and bottom-out bumper (or a hydraulic bottom-out circuit) at the end of travel, and why you change springs, not tokens, to fix sag."};
+const CAPC={p:"Spring rate lifts the whole line. A coil spring is straight, with no ramp-up at the end, so it feels the same deep in the travel as near the top. That's why coil springs lean on the damper and bottom-out bumper (or a hydraulic bottom-out circuit) at the end of travel, and why you change springs, not tokens, to fix sag."};
 const PEDCAP="Pedaling. Every pedal stroke pushes on the shock. Low-speed compression, or the climb lever, keeps it from bobbing and wasting your effort.";
 function renderSpring(){
  // y axis is in multiples of the load the spring carries at sag ("your weight"), not newtons
@@ -2595,27 +2628,28 @@ function renderSpring(){
  $("ze").style.display=$("zel").style.display=$("zml").style.display=zoom?"none":"";at($("zml"),{x:(px(.25)+px(.7))/2});
  const P=q=>{let d="";for(let i=0;i<=80;i++){const x=xm*i/80;d+=(i?"L":"M")+px(x).toFixed(1)+" "+py(F(fromG(x),q)).toFixed(1)}return d};
  $("ref").setAttribute("d",P(R));$("cur").setAttribute("d",P(s));window.SPMAP={px,py,xm,ym};
- const ly=py(LOAD),sg=toG(sagOf(s)),sx=px(sg),ok=sg<=xm,right=sx>X0+W*.7;
+ const ly=py(LOAD),sg=toG(sagOf(s)),sx=px(sg),ok=sg<=xm+.015,right=sx>X0+W*.7;
  at($("ld"),{x1:X0,x2:X0+W,y1:ly,y2:ly});at($("ldl"),{x:X0+W-3,y:ly-5});
  at($("sm"),{cx:sx,cy:ly});at($("sv"),{x1:sx,x2:sx,y1:ly,y2:Y1});
  at($("st"),{x:sx+(right?-6:6),y:Y1-6,"text-anchor":right?"end":"start"});
  $("st").textContent="sag "+Math.round(sg*100)+"%";
  ["sm","sv","st"].forEach(i=>{$(i).style.display=ok?"":"none"});
  const rp=q=>F(fromG(.9),q)/LOAD;
- $("sag").textContent=Math.round(sg*100)+"%";$("sagr").textContent="start "+Math.round(toG(sagOf(R))*100)+"%";
- $("rmp").textContent=rp(s).toFixed(1)+"×";$("rmpr").textContent=`your weight, at 90% travel · start ${rp(R).toFixed(1)}×`;
- const coil=s.prof==="coil",ramp=s.rp!=null;["zs","ze","zsl","zel","zml"].forEach(i=>{$(i).style.visibility=coil?"hidden":""});$("t").closest(".ctl").hidden=coil||ramp;$("n").closest(".ctl").hidden=coil||!NMAX;$("rp-ctl").hidden=!ramp;
+ $("sag").textContent=Math.round(sg*100)+"%";const wr=JSON.stringify(R)===JSON.stringify(D)?"start":"comparison";$("sagr").textContent=wr+" "+Math.round(toG(sagOf(R))*100)+"%";
+ $("rmp").textContent=rp(s).toFixed(1)+"×";$("rmpr").textContent=`your weight, at 90% travel · ${wr} ${rp(R).toFixed(1)}×`;
+ const coil=s.prof==="coil",ramp=s.rp!=null;["zs","ze","zsl","zel","zml"].forEach(i=>{$(i).style.visibility=coil?"hidden":""});$("t").closest(".ctl").hidden=coil||ramp||NOTOK;$("n").closest(".ctl").hidden=coil||!NMAX;$("rp-ctl").hidden=!ramp;
  const nn=U.mode==="shock"?"shock":"fork",endBy=ramp?"the ramp-up chamber pressure":U.mode==="shock"?"volume spacers":"tokens",startBy=NMAX?"negative spacers and the negative chamber":"the negative chamber";
  $("s-lede").textContent=coil?`The more the coil is squashed, the harder it pushes back, and that push is what holds you up.`:`Squashed air pushes back harder, and that push is what holds you up. Slide the ${nn} through its travel to watch it happen.`;
  $("howread").innerHTML=[`<b>The orange line</b> is how hard the spring pushes back at each point in the travel. The dot moves with the travel slider.`,
   `<b>The dotted line</b> is your weight on the ${nn}. Where the orange line crosses it is your sag: the point where the spring holds you up.`,
   coil?`<b>A straight line</b> means the spring pushes back just as much more for every extra millimeter, so the end of the travel feels no firmer than the middle.`:`<b>The shaded ends</b> are where you tune: the start (off the top) is set by ${startBy}; the bottom-out zone by ${endBy}. The steeper the line climbs on the right, the harder the ${nn} is to bottom out.`,
-  `<b>Change a slider below</b> and a dashed line keeps your starting setup for comparison.`].map(x=>`<li>${x}</li>`).join("");
+  `<b>Change a slider below</b> and a dashed line keeps ${wr==="start"?"your starting setup":"the setup you set as comparison"} on the graph.`].map(x=>`<li>${x}</li>`).join("");
  $("n-help").textContent="A firmer, more supportive start of the travel."+(SHK[U.sb]&&U.mode==="shock"&&SHK[U.sb].shocks[U.sk].negGuess?" DVO doesn't publish how many fit; the app shows up to 2.":"");
  $("pv").textContent=coil?s.p+" lb/in":realP(s.p)+" psi";{const cc=Math.round(s.t*TCC),tc=$("t").closest(".ctl");$("tv").textContent=TCC?cc+" cc":s.t+" of "+TMAX+" max";tc.querySelector("label").textContent=U.mode==="shock"?"Volume spacers":"Tokens (volume spacers)";tc.querySelector("p").textContent=(TCC?(cc?ccMix(cc)+". ":"None fitted. ")+"Moves in 1 cc steps. ":"")+"More ramp-up at the end of the travel."}$("nv").textContent=s.n+" of "+NMAX+" max";if(ramp)$("rpv").textContent=s.rp+" psi";
- $("s-sum").innerHTML=`<div class="stats" style="margin-top:0"><div class="stat"><small>Pump to</small><strong class="big">${$("r-psi").textContent}</strong></div><div class="stat"><small>Sag target</small><strong>${$("r-sag").innerHTML}</strong></div><div class="stat"><small>${$("r-l3").textContent}</small><strong>${$("r-tok").textContent}</strong></div></div>`;
+ document.querySelector('label[for="p"]').textContent=coil?"Spring rate":"Air pressure";$("cut").setAttribute("aria-label",coil?"Cutaway of the coil spring":"Cutaway of the air spring");document.querySelector(".howto>summary").textContent=coil?"How to set it up":"How to pump it up";
+ $("s-sum").innerHTML=`<div class="stats" style="margin-top:0"><div class="stat"><small>${coil?"Spring":"Pump to"}</small><strong class="big"></strong></div><div class="stat"><small>Sag target</small><strong></strong></div><div class="stat"><small></small><strong></strong></div></div>`;{const b=$("s-sum").querySelectorAll("strong");b[0].textContent=$("r-psi").textContent;b[1].append(...$("r-sag").cloneNode(true).childNodes);b[2].textContent=$("r-tok").textContent;b[2].previousElementSibling.textContent=$("r-l3").textContent}
  drawCut(CUT);renderLinks();
- $("cap").textContent=last?NOUN((coil&&CAPC[last])||CAP[last]):"Move a slider under Adjust the spring. The picture stays pinned at the top while you do, and a dashed line keeps your starting setup on the graph.";
+ $("cap").textContent=last?NOUN((coil&&CAPC[last])||CAP[last]):"Move a slider under Adjust the spring. The picture stays pinned at the top while you do, and a dashed line keeps "+(wr==="start"?"your starting setup":"the setup you set as comparison")+" on the graph.";
  $("vf").setAttribute("aria-pressed",String(!zoom));$("vs").setAttribute("aria-pressed",String(zoom));
 }
 const X2=40,W2=310,Y2=216,H2=200;
@@ -2637,13 +2671,13 @@ function verdict(r){
  if(scn!=="brake"&&b.mn-a.mn>.05)return NOUN("Rebound is faster than your starting point: the fork springs back past sag after each hit, which feels like a kick and costs grip.");
  if(scn==="brake"&&a.mx>b.mx+.05)return DAMP.x.l?"Dives harder than your starting point. More low-speed compression slows the dive.":"Dives harder than your starting point. This damper has no compression dial, so a little more air pressure is the main fix.";
  if(scn==="brake"&&a.mx<b.mx-.04)return"Firmer than your starting point: the bike stays more level under braking, but small bumps will feel harsher.";
- if(scn==="land"&&a.mx<Math.min(.75,b.mx-.12))return`Only ${Math.round(a.mx*100)}% of travel used on a big landing. You're leaving travel unused: try less high-speed compression or ${lessTok()}.`;
+ if(scn==="land"&&a.mx<Math.min(.75,b.mx-.12))return`Only ${Math.round(a.mx*100)}% of travel used on a big landing. You're leaving travel unused: try ${DAMP.x.h?"less high-speed compression or ":""}${lessTok()}.`;
  return ok}
 const LEVER=["Open","Medium","Firm"];
 // on-bike rebound checks, after Clayton at CB Cycle Works (Utah): find the fast limit by bouncing, then match the ends
 // on-trail tuning by terrain, after Clayton at CB Cycle Works ("Practical On-Trail Suspension Guide")
 function renderTrailTune(){const dp=DAMP.x||{},nn=U.mode==="shock"?"shock":"fork",hs=!!dp.h,ls=!!dp.l&&!dp.lever,hr=!!dp.hr,coil=s.prof==="coil";
- const end=coil?"a firmer hydraulic bottom-out setting, if your shock has one":s.rp!=null?"more ramp-up chamber pressure":U.mode==="shock"?"a volume spacer":"a token, or more bottom-out if your fork has that dial";
+ const end=coil?"a firmer hydraulic bottom-out setting, if your "+nn+" has one":s.rp!=null?"more ramp-up chamber pressure":U.mode==="shock"?"a volume spacer":"a token, or more bottom-out if your fork has that dial";
  const L=(t,items)=>`<h3 class="cg-h">${t}</h3><ul class="tt">${items.filter(Boolean).map(x=>`<li>${x}</li>`).join("")}</ul>`;
  $("trailtune-body").innerHTML=`<p class="fk" style="margin:0 0 10px">Once sag and rebound are set, small changes for the trails you ride make the biggest difference. Change one dial at a time, a click or two, and stay inside your rebound window.</p>`+
  L("Where each dial works",[
@@ -2732,9 +2766,9 @@ function drawScene(r,idx,tt,mxSoFar,el,opt){if(U.mode==="shock")return drawShock
  const [hx,hy]=tr(loc.head);
  // close-up
  const zx=262,zy=14,stn=`<rect class="zb" x="${zx}" y="${zy}" width="92" height="164" rx="10"/>`,
-  ty=zy+30,trv=96,lowTop=ty+8+fr*trv,ringY=ty+8+(mxSoFar??fr)*trv;
+  ty=zy+30,trv=80,lowTop=ty+8+fr*trv,ringY=ty+8+(mxSoFar??fr)*trv;
  const close=stn+`<rect class="crw" x="${zx+20}" y="${ty-10}" width="52" height="12" rx="3"/><rect class="stn" x="${zx+38}" y="${ty+2}" width="16" height="${trv+30}"/>`+
-  `<rect class="low" x="${zx+33}" y="${lowTop.toFixed(1)}" width="26" height="${(zy+164-6-lowTop).toFixed(1)}" rx="5"/>`+
+  `<rect class="low" x="${zx+33}" y="${lowTop.toFixed(1)}" width="26" height="${(zy+142-lowTop).toFixed(1)}" rx="5"/>`+
   `<rect class="or" x="${zx+36}" y="${(ringY-3).toFixed(1)}" width="20" height="4" rx="2"/>`+
   `<text x="${zx+46}" y="${zy+16}" text-anchor="middle">Fork close-up</text><text x="${zx+46}" y="${zy+158}" text-anchor="middle">${opt&&opt.lab||Math.round(fr*100)+"% travel"}</text>`;
  (el||$("sc")).innerHTML=`<path class="gnd" d="${gp}"/>${ticks}`+wheel(0,rAy)+wheel(WB,fAy)+
@@ -2818,7 +2852,7 @@ function springFx(k){before();const a=prevS,b=s,pc=x=>Math.round(x*100)+"%",nn=U
  else if(k==="n")m=`Push-back off the top <b>${(F(.1,a)/LOAD).toFixed(2)}× → ${(F(.1,b)/LOAD).toFixed(2)}×</b>`;
  prevS={...s};if(!m)return;showFx("fx-s",m);
  if($("spnl").dataset.v==="gr")pulse($("cur"));else{pulse($("cutstat"));if(!reduced())animateCut()}}
-function dampFx(k){before();const a=stats(sim(prevD,scn),scn),b=stats(sim(s,scn),scn),pc=x=>Math.round(x*100)+"%";let m;
+function dampFx(k){before();const a=stats(sim({...prevD,p:s.p,t:s.t,n:s.n,...(s.rp!=null?{rp:s.rp}:{})},scn),scn),b=stats(sim(s,scn),scn),pc=x=>Math.round(x*100)+"%";let m;
  if(U.mode==="shock"&&scn==="brake")m=`Bob while pedaling <b>±${pc(a.amp/2)} → ±${pc(b.amp/2)}</b>`;
  else if(scn==="rock")m=`Rides through the rocks at <b>${pc(a.avg)} → ${pc(b.avg)}</b> travel`;
  else if(scn==="brake")m=`Dives to <b>${pc(a.mx)} → ${pc(b.mx)}</b> of its travel`;
@@ -2854,7 +2888,7 @@ $("vf").onclick=()=>{zoom=false;render()};$("vs").onclick=()=>{zoom=true;render(
 $("wt").addEventListener("input",e=>{const v=parseFloat(e.target.value);if(v>0){U.w=v;renderSetup()}});
 $("rate").addEventListener("input",e=>{const v=parseFloat(e.target.value);if(v>0){U.rate=v;renderSetup()}});
 [["lev-a","levA"],["lev-b","levB"],["lev-t","wtrav"]].forEach(([i,k])=>$(i).addEventListener("change",e=>{const v=parseFloat(e.target.value);if(v>0){U[k]=v;U.bike=U.bike&&U.bike!=="custom"&&k!=="wtrav"?"custom":U.bike||"custom";renderSetup()}}));
-[["cg-trav","wtrav"],["cg-sag","csag"],["cg-bias","cbias"]].forEach(([i,k])=>$(i).addEventListener(i==="cg-sag"?"change":"input",e=>{const v=parseFloat(e.target.value);if(v>0){U[k]=v;renderCoil(SHK[U.sb].shocks[U.sk]);rememberLast();renderGarage()}}));
+[["cg-trav","wtrav"],["cg-sag","csag"],["cg-bias","cbias"]].forEach(([i,k])=>$(i).addEventListener(i==="cg-sag"?"change":"input",e=>{const v=parseFloat(e.target.value);if(v>0){U[k]=v;renderSetup()}}));
 $("eb").addEventListener("change",e=>{U.eb=e.target.checked;renderSetup()});
 $("runt").addEventListener("change",e=>{U.runt=e.target.checked;USERPICK=true;renderSetup()});
 $("lrunt").addEventListener("change",e=>{U.lrunt=e.target.checked;USERPICK=true;renderSetup()});
@@ -2873,19 +2907,29 @@ function gdSplit(){const w=document.querySelector("#gd-body>.gd-wrap");if(!w||w.
 wideCheck();
 // the right-hand page renders once the whole script has run (some of what it draws is defined further down)
 setTimeout(()=>{WREADY=true;if(WIDE)setTab(tab)},0);
-{const onWide=()=>{const was=WIDE,w3=W3;wideCheck();if(was!==WIDE||w3!==W3){setTab(tab==="u"?RS:tab);if(document.body.classList.contains("gd-on"))gdRender()}};[WIDEQ,W3Q].forEach(q=>q.addEventListener?q.addEventListener("change",onWide):q.addListener(onWide))}
-function setTab(x){if(WIDE&&x==="u")x=RS;if(x==="s"||x==="d")RS=x;tab=x;const learn=x==="s"||x==="d",setup=learn||x==="u";
+{const onWide=()=>{const was=WIDE,w3=W3;wideCheck();if(was!==WIDE||w3!==W3){setTab(tab==="u"?RS:tab);if(LD)showLanding(true);if(document.body.classList.contains("gd-on")){const n=$("gd-name"),v=n&&n.value;gdRender();if(v&&$("gd-name"))$("gd-name").value=v}}};[WIDEQ,W3Q].forEach(q=>q.addEventListener?q.addEventListener("change",onWide):q.addListener(onWide))}
+function setTab(x){const af=document.activeElement;if(WIDE&&x==="u")x=RS;$("pane-u").setAttribute("aria-labelledby",U.mode==="shock"?"tb-k":"tb-u");if(x==="s"||x==="d")RS=x;tab=x;const learn=x==="s"||x==="d",setup=learn||x==="u";
  $("tb-u").setAttribute("aria-selected",String(setup&&U.mode==="fork"));$("tb-k").setAttribute("aria-selected",String(setup&&U.mode==="shock"));$("tb-v").setAttribute("aria-selected",String(x==="v"));$("tb-r").setAttribute("aria-selected",String(x==="r"));$("tb-p").setAttribute("aria-selected",String(x==="p"));
  $("st-u").setAttribute("aria-selected",String(x==="u"));$("tb-s").setAttribute("aria-selected",String(x==="s"));$("tb-d").setAttribute("aria-selected",String(x==="d"));
  [["u","pane-u"],["s","pane-s"],["d","pane-d"],["r","pane-r"],["v","pane-v"],["p","pane-p"]].forEach(([k,p])=>{$(p).hidden=k!==x&&!(WIDE&&k==="u")&&!(W3&&learn&&(k==="s"||k==="d"))});
  const nn=U.mode==="shock"?"shock":"fork";
- const HD={u:[U.mode==="shock"?"Set up your shock":"Set up your fork",`Step 1 of 3: pick your ${nn} for a starting pressure and dial settings.`],s:["Set the spring","Step 2 of 3: pump it to your starting pressure and check your sag."],d:["Set the damping","Step 3 of 3: set your starting clicks, then see what each dial does on the trail."],r:["Ride tuning","Tune one dial at a time on the trail, and note how each ride felt."],v:["Service","See when each service is due, and log your rides."],p:["Shop mode","For mechanics: hand a customer the setup you put on their bike, as a link or QR code."]};
+ const HD={u:[U.mode==="shock"?"Set up your shock":"Set up your fork",`Step 1 of 3: pick your ${nn} for a starting pressure and dial settings.`],s:["Set the spring",(U.mode==="shock"?SHK[U.sb].shocks[U.sk].kind==="coil":!!verOf().coilBands)?"Step 2 of 3: fit the right spring and check your sag.":"Step 2 of 3: pump it to your starting pressure and check your sag."],d:["Set the damping","Step 3 of 3: set your starting clicks, then see what each dial does on the trail."],r:["Ride tuning","Tune one dial at a time on the trail, and note how each ride felt."],v:["Service","See when each service is due, and log your rides."],p:["Shop mode","For mechanics: hand a customer the setup you put on their bike, as a link or QR code."]};
  $("ph1").textContent=HD[x][0];$("psub").textContent=HD[x][1];if(WIDE&&learn){$("ph1").textContent=HD.u[0];$("psub").textContent=W3?"Your numbers on the left, with the spring and damping side by side.":"Your numbers stay on the left. Set the spring and damping on the right."}
  $("learn-head").hidden=WIDE?!learn:!setup;$("btns").hidden=!learn;$("foot").hidden=!learn;if(learn)(x==="s"?$("smin"):$("dmin")).prepend($("btns"));if(WIDE&&learn)$("pane-"+(W3?"d":x)).append($("foot"));else $("pane-d").after($("foot"));
- const c=$("ctx");c.hidden=!learn||WIDE;if(learn&&!WIDE){c.innerHTML=`Setting up <b>${esc($("r-title").textContent)}</b> <button class="link" id="ctx-ch">Change</button>`;$("ctx-ch").onclick=()=>{pickSet(U.mode,true);setTab("u")}}
- if(WIDE){renderSetup();const rp=$("pane-"+x);if(rp)rp.scrollTop=0}else{render();window.scrollTo({top:0})}}
+ const c=$("ctx");c.hidden=!learn||WIDE;if(learn&&!WIDE){c.innerHTML=`<span>Setting up <b>${esc($("r-title").textContent)}</b></span> <button class="link" id="ctx-ch">Change</button>`;$("ctx-ch").onclick=()=>{pickSet(U.mode,true);setTab("u")}}
+ if(WIDE){renderSetup();const rp=$("pane-"+x);if(rp)rp.scrollTop=0}else{render();window.scrollTo({top:0})}
+ if(af&&af!==document.body&&!(af.isConnected&&af.getClientRects().length)){$("ph1").tabIndex=-1;$("ph1").focus({preventScroll:true})}}
 const goMode=m=>{if(U.mode!==m){U.mode=m;setTab("u")}else setTab(tab==="v"||tab==="r"||tab==="p"?"u":tab)};
 $("tb-u").onclick=()=>goMode("fork");$("tb-k").onclick=()=>goMode("shock");$("tb-r").onclick=()=>setTab("r");$("tb-v").onclick=()=>setTab("v");$("tn-go-v").onclick=()=>setTab("v");$("tb-p").onclick=()=>setTab("p");$("st-u").onclick=()=>setTab("u");$("tb-s").onclick=()=>setTab("s");$("tb-d").onclick=()=>setTab("d");
+document.querySelectorAll("[role=tablist]").forEach(l=>l.addEventListener("keydown",e=>{const d=/^Arrow(Right|Down)$/.test(e.key)?1:/^Arrow(Left|Up)$/.test(e.key)?-1:0;if(!d)return;
+ const t=[...l.querySelectorAll("[role=tab]")].filter(x=>x.getClientRects().length),i=t.indexOf(document.activeElement);if(i<0)return;e.preventDefault();const n=t[(i+d+t.length)%t.length];n.click();n.focus({preventScroll:true})}));
+// sliders read out what the screen shows
+{const r1=render;render=function(){const r=r1.apply(this,arguments);[["p","pv"],["t","tv"],["rp","rpv"],["n","nv"],["r","rv"],["hr","hrv"],["l","lv"],["h","hv"]].forEach(([k,o])=>{if($(k)&&$(o))$(k).setAttribute("aria-valuetext",$(o).textContent)});return r}}
+// screens drawn again after a tap keep keyboard focus on the same button, or on the new heading
+{const wrap=(fn,id)=>function(){const box=$(id),a=document.activeElement;if(!box||!a||!box.contains(a))return fn.apply(this,arguments);
+  const q=a.id,da=[...a.attributes].find(x=>x.name.startsWith("data-")),r=fn.apply(this,arguments);if(!box.contains(document.activeElement)){
+   let t=(q&&$(q))||(da&&box.querySelector(`[${da.name}="${CSS.escape(da.value)}"]`));if(!t||!box.contains(t)||t.disabled){t=box.querySelector("h2,h3,.lab");if(t)t.tabIndex=-1}if(t)t.focus({preventScroll:true})}return r};
+ renderLanding=wrap(renderLanding,"landing");renderSession=wrap(renderSession,"ts-in");renderService=wrap(renderService,"pane-v")}
 $("go-d").onclick=()=>setTab("d");$("back-u").onclick=()=>setTab("u");$("back-s").onclick=()=>setTab("s");
 $("go-s").onclick=()=>setTab("s");
 $("go-v").onclick=()=>{const p=partFromSetup();if(!G.parts.some(x=>x.label===p.label)){G.parts.push(p);svcSave()}setTab("v")};
@@ -2923,15 +2967,19 @@ function svcPlan(p){
  const air=(sk==="sdd"||sk==="vad"||sk==="vac")?100:50,dmp=200;
  return[{k:"air",n:"Air can service",h:air,why:SVC_WHY.aircan},{k:"damper",n:"Air can and damper service",h:dmp,resets:["air"],why:SVC_WHY.damper}]}
 let G={parts:[],rides:[],saved:[]},svcRef=null,svcMode="device";const SK="svc-garage-v1";
+const niceDate=d=>{const x=/^\d{4}-\d\d-\d\d$/.test(d||"")?new Date(d+"T00:00"):null;return x&&!isNaN(x)?x.toLocaleDateString(undefined,{year:"numeric",month:"short",day:"numeric"}):String(d||"")};
 const today=()=>{const d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
 const uidGen=()=>Math.random().toString(36).slice(2,9);
 async function svcInit(){
- try{const raw=localStorage.getItem(SK);if(raw)G=JSON.parse(raw)}catch(e){}
+ try{const g=JSON.parse(localStorage.getItem(SK)||"null");if(g&&typeof g==="object")G={...G,...g}}catch(e){}["parts","rides","saved"].forEach(k=>{if(!Array.isArray(G[k]))G[k]=[]});
  maybeLanding();
  if(tab==="v")renderService();else if(tab==="r")renderRide();renderGarage();maybeLanding()}
 async function svcSave(){try{localStorage.setItem(SK,JSON.stringify(G))}catch(e){}watchSoon();
  if(svcRef){try{await svcRef.set(JSON.parse(JSON.stringify(G)))}catch(e){svcMode="device";svcRef=null;$("svc-where").textContent="Couldn't save to your account just now, so this is saved on this device only."}}}
-function effHours(p){let h=p.base||0;G.rides.forEach(r=>{if(r.parts.includes(p.id))h+=r.h*(r.wet?1.5:1)*(p.ebike?1.25:1)});return h}
+const rideH=(r,p)=>r.h*(r.wet?1.5:1)*(p.ebike?1.25:1);
+function effHours(p){let h=p.base||0;G.rides.forEach(r=>{if(r.parts.includes(p.id))h+=rideH(r,p)});return h}
+// "Mark done" keeps the hours at that moment; keep those right when the hours behind them are edited
+const doneFix=(p,f)=>Object.values(p.done||{}).forEach(d=>{if(d&&d.h>0)d.h=Math.max(0,f(d))});
 function partFromSetup(){
  if(U.mode==="fork"){const fk=forkOf(),y=yearOf(),v=verOf();
   return{id:uidGen(),kind:"fork",brand:U.brand,label:`${CAT[U.brand].name} ${fk.name} ${U.year}${y.versions.length>1?" "+v.name:""} · ${U.travel} mm`,ebike:U.eb,added:today(),base:0,done:{}}}
@@ -2939,8 +2987,9 @@ function partFromSetup(){
  return{id:uidGen(),kind:"shock",brand:U.sb,sk:U.sk,label:`${SHK[U.sb].name} ${sh.name} (${sh.years})`,ebike:U.eb,added:today(),base:0,done:{}}}
 function svcStatus(p){const H=effHours(p);return svcPlan(p).map(s=>{
  // a "last serviced" date the rider enters counts as a service on that day, unless a later one was marked done
- const b0={h:0,date:p.svcDate||p.added},dn=p.done[s.k],d=dn&&(!p.svcDate||dn.date>=p.svcDate)?dn:b0;const used=H-d.h,left=s.h-used;
- let daysLeft=null;if(s.yr){daysLeft=Math.round((new Date(d.date).getTime()+365*864e5-Date.now())/864e5)}
+ // hours ridden before that date belong to the old service
+ const pre=p.svcDate?G.rides.filter(r=>r.parts.includes(p.id)&&r.date<p.svcDate).reduce((a,r)=>a+rideH(r,p),0):0,b0={h:pre,date:p.svcDate||p.added},dn=p.done[s.k],d=dn&&(!p.svcDate||dn.date>=p.svcDate)?dn:b0;const used=Math.max(0,H-d.h),left=s.h-used;
+ let daysLeft=null;if(s.yr){daysLeft=Math.round((Date.parse(d.date)+365*864e5-Date.parse(today()))/864e5)}
  const over=left<=0||(daysLeft!=null&&daysLeft<=0);return{...s,used,left,daysLeft,over,last:d}})}
 const f1=x=>Math.round(x*10)/10;
 
@@ -2967,7 +3016,10 @@ let TS={kind:null,pre:null,loading:false,ans:null,conf:null,justDone:null};
 const profName=id=>(PROFILES.find(p=>p.id===id)||PROFILES[0]).name;
 function tsLabel(k){const m=U.mode;U.mode=k;try{return partFromSetup().label}catch(e){return k==="fork"?"Your fork":"Your shock"}finally{U.mode=m}}
 function tsInfo(k){return withSnap({snap:{...U},kind:k},()=>{const n=dialNums();
- return{kind:k,prof:U.prof,label:partFromSetup().label,dials:brkDials().map(([key,name,tot])=>({k:key,name,tot,start:n[key]!=null&&n[key]<=tot?n[key]:Math.round(tot/2)}))}})}
+ return{kind:k,prof:U.prof,label:partFromSetup().label,dials:brkDials().map(([key,name,tot])=>{const ok=n[key]!=null&&n[key]<=tot;return{k:key,name,tot,start:ok?n[key]:dialBase(key,tot),guess:!ok}})}})}
+// where the Damping page starts a dial the setup card has no number for
+function dialBase(k,tot){const dp=DAMP.x||{},b=BASE0,v=k==="reb"?b.r:k==="hsr"?b.hr:k==="lsc"?dp.l-b.l:dp.h-b.h;return v>=0&&v<=tot?v:Math.round(tot/2)}
+const tsKey=k=>JSON.stringify([snapOf(k),U.prof]);
 const tprog=(n,N)=>`<div class="tprog"><div class="bar"><i style="width:${N?Math.round(n/N*100):0}%"></i></div><small class="fk">${n} of ${N} dial${N===1?"":"s"} dialed in</small></div>`;
 function rdialHTML(d){const p=v=>(d.tot?v/d.tot*100:0).toFixed(1);
  return `<div class="rdial" aria-label="${esc(d.name)} at ${d.now} of ${d.tot} clicks out"><div class="rd-l"><span>Composure</span><span>Traction</span></div><div class="rd-bar"><i class="st" style="left:${p(d.start)}%"></i><i class="now" style="left:${p(d.now)}%"></i></div><div class="rd-l"><small>Slower: calmer after hits, can pack down</small><small>Faster: tracks the ground, can kick</small></div></div>`}
@@ -2975,14 +3027,14 @@ function tsTurn(d,from,to){const n=Math.abs(to-from),cw=to<from,reb=d.k==="reb"|
  return `Turn ${d.name.toLowerCase()} ${n} click${n>1?"s":""} ${cw?"clockwise":"counterclockwise"} (${cw?(reb?"slower":"firmer"):(reb?"faster":"softer")}), to ${to} clicks out from fully closed.`}
 function tsFinish(){const S=G.ses;if(!S)return;G.tunes=G.tunes||[];
  const rec={id:S.id,date:S.date,kind:S.kind,label:S.label,prof:S.prof,loop:S.loop,laps:new Set(S.laps.map(l=>l.n)).size,
-  dials:S.dials.map(x=>({k:x.k,name:x.name,tot:x.tot,start:x.start,end:x.now,locked:x.locked})),mine:false};
+  dials:S.dials.map(x=>({k:x.k,name:x.name,tot:x.tot,start:x.start,end:x.now,locked:!!x.locked&&!x.skipped,skipped:!!x.skipped})),mine:false};
  G.tunes.push(rec);if(G.tunes.length>60)G.tunes=G.tunes.slice(-60);G.ses=null;TS.justDone=rec.id}
 // one answered lap: move the current dial, or lock it and go on to the next one
 function tsStep(ans,conf,skip){const S=G.ses,d=S.dials[S.cur],was=S.dials.map(x=>x.now);let msg="";
  S.laps.push({n:S.lap,k:d.k,at:d.now,ans:skip?"skip":ans||null,conf:conf||null});
- if(skip){d.locked=true;msg=`Skipped ${d.name.toLowerCase()}: it stays at ${d.now} clicks out.`}
+ if(skip){d.locked=d.skipped=true;msg=`Skipped ${d.name.toLowerCase()}: it stays at ${d.now} clicks out.`}
  else if(conf==="less"&&d.prev!=null){const back=d.prev;
-  if(d.step>1){d.step=1;const t=Math.max(0,Math.min(d.tot,back+d.last));msg=`Less confident, so try half that change. ${tsTurn(d,d.now,t)}`;d.now=t}
+  if(d.step>1&&Math.abs(d.now-back)>1){d.step=1;const t=Math.max(0,Math.min(d.tot,back+d.last));msg=`Less confident, so try half that change. ${tsTurn(d,d.now,t)}`;d.now=t}
   else{msg=`Less confident, so ${back} was better. ${tsTurn(d,d.now,back)}`;d.now=back;d.locked=true}}
  else if(ans==="ok"){d.locked=true;msg=`${d.name} stays at ${d.now} clicks out.`}
  else{const dir=((TSQ[d.k].a.find(a=>a[0]===ans))||[])[2]||0;
@@ -2991,33 +3043,36 @@ function tsStep(ans,conf,skip){const S=G.ses,d=S.dials[S.cur],was=S.dials.map(x=
    if(t===d.now){d.locked=true;msg=`That's the end of the dial, so ${d.name.toLowerCase()} stays at ${d.now}. If it still feels off, recheck sag and pressure, or try Trail notes below.`}
    else{msg=tsTurn(d,d.now,t);d.prev=d.now;d.last=dir;d.now=t}}}
  const moved=S.dials.some((x,i)=>x.now!==was[i]);S.changed=!d.locked&&moved;
- if(d.locked){const nx=S.dials.findIndex(x=>!x.locked);if(nx<0){tsFinish();return}S.cur=nx}
+ if(d.locked){const nx=S.dials.findIndex(x=>!x.locked);if(nx<0){tsFinish();TS.lastMsg=moved?msg:"";return}S.cur=nx}
  if(moved){S.lap++;S.sameLap=false;msg+=` Then ride lap ${S.lap}.`}
  else{S.sameLap=true;msg+=` Think back over the same lap for ${S.dials[S.cur].name.toLowerCase()}.`}
  S.msg=msg}
 function renderSession(){const box=$("ts-in");if(!box)return;const S=G.ses;
+ // keep what the rider typed when the form is drawn again
+ const typed=[...box.querySelectorAll("#ts-loop,[data-tsd]")];if(typed.length)TS.draft={kind:box.dataset.kind,v:typed.filter(i=>i.value!==i.defaultValue).map(i=>[i.id?"#"+i.id:`[data-tsd="${i.dataset.tsd}"]`,i.value])};
  if(!S){
   if(!TS.kind)TS.kind=U.mode==="shock"?"shock":"fork";
   const P=TS.pre;
-  if(!P||P.kind!==TS.kind||P.prof!==U.prof||P.label!==tsLabel(TS.kind)){
-   if(!TS.loading){TS.loading=true;setTimeout(()=>{const k=TS.kind;try{TS.pre=tsInfo(k)}catch(e){TS.pre={kind:k,prof:U.prof,label:tsLabel(k),dials:[]}}TS.loading=false;renderSession()},0)}
+  if(!P||P.kind!==TS.kind||P.key!==tsKey(TS.kind)){
+   if(!TS.loading){TS.loading=true;setTimeout(()=>{const k=TS.kind;const key=tsKey(k);try{TS.pre=tsInfo(k)}catch(e){TS.pre=null}TS.pre={...(TS.pre||{kind:k,prof:U.prof,label:tsLabel(k),dials:[]}),key};TS.loading=false;renderSession()},0)}
    box.innerHTML=`<p class="fk" style="margin:0">Loading your ${TS.kind}…</p>`;return}
   const noun=P.kind,dn=TS.justDone&&(G.tunes||[]).find(t=>t.id===TS.justDone);
-  box.innerHTML=(dn?`<div class="tn-out" style="margin-bottom:14px"><b>Saved to your Tune log</b>${dn.dials.filter(x=>x.locked).length} of ${dn.dials.length} dials dialed in over ${dn.laps} lap${dn.laps===1?"":"s"}. ${dn.mine?"":`<button class="tx" id="ts-mine">Use as my ${esc(profName(dn.prof))} tune</button>`}</div>`:"")+
+  box.innerHTML=(dn?`<div class="tn-out" style="margin-bottom:14px"><b>Saved to your Tune log</b>${dn.dials.filter(x=>x.locked).length} of ${dn.dials.length} dials dialed in over ${dn.laps} lap${dn.laps===1?"":"s"}. ${TS.lastMsg?`<b>${esc(TS.lastMsg)}</b> `:""}${dn.mine?"":`<button class="tx" id="ts-mine">Use as my ${esc(profName(dn.prof))} tune</button>`}</div>`:"")+
   `<p class="fk" style="margin-top:0">Ride a short loop, answer one question after each lap, and the app moves one dial at a time by a set number of clicks until it feels right.</p>
-<div class="field"><span class="lab">What to tune</span><div class="chips" id="ts-part"></div><span class="fk">For your ${esc(profName(U.prof))} riding profile, set on the Setup tab.</span></div>
+<div class="field"><span class="lab">What to tune</span><div class="chips" id="ts-part"></div><span class="fk">For your ${esc(profName(U.prof))} riding profile. Change it under ${noun==="shock"?"My shock":"My fork"}.</span></div>
 <div class="field"><span class="lab">Before you start</span><ol class="ts-tips"><li>Set your sag first.${prepHTML(noun)}</li><li>Pick a loop you can ride in under 10 minutes, with the kind of trail you care about.</li><li>Ride it at about 80%, on the same lines each lap, so you're judging the bike and not your pace.</li><li>Change only the dial the app asks for, one per lap.</li></ol></div>
 <div class="field"><label for="ts-loop">Name your loop (optional)</label><input id="ts-loop" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Upper ridge to the creek"></div>`+
-  (P.dials.length?`<div class="field"><span class="lab">Where your dials are now, in clicks out from fully closed</span><div class="ts-dials">${P.dials.map((d,i)=>`<label><span>${esc(d.name)} <small class="fk">of ${d.tot}</small></span><input type="number" inputmode="numeric" min="0" max="${d.tot}" step="1" data-tsd="${i}" value="${d.start}"></label>`).join("")}</div><span class="fk">Filled in from your setup card. Change them if your dials are somewhere else.</span></div><div class="ts-btns"><button class="primary" id="ts-go">Start session</button></div>`
+  (P.dials.length?`<div class="field"><span class="lab">Where your dials are now, in clicks out from fully closed</span><div class="ts-dials">${P.dials.map((d,i)=>`<label><span>${esc(d.name)} <small class="fk">of ${d.tot}</small></span><input type="number" inputmode="numeric" min="0" max="${d.tot}" step="1" data-tsd="${i}" value="${d.start}"></label>`).join("")}</div><span class="fk">${P.dials.some(d=>d.guess)?`Your setup card has no single number for ${esc(P.dials.filter(d=>d.guess).map(d=>d.name.toLowerCase()).join(" or "))}, so that's a guess. Enter where your dials are now.`:"Filled in from your setup card. Change them if your dials are somewhere else."}</span></div><div class="ts-btns"><button class="primary" id="ts-go">Start session</button></div>`
   :`<p class="fk">This ${noun} has no dial the app can count, so a session can't guide it. Trail notes below still works.</p>`);
+  box.dataset.kind=noun;if(TS.draft)TS.draft.v.forEach(([q,v])=>{const i=(q==="#ts-loop"||TS.draft.kind===noun)&&box.querySelector(q);if(i)i.value=v});
   chips("ts-part",[["fork","Fork: "+esc(tsLabel("fork"))],["shock","Shock: "+esc(tsLabel("shock"))]],TS.kind,v=>{TS.kind=v;TS.justDone=null;renderSession()});
   const mine=$("ts-mine");if(mine)mine.onclick=()=>{tlMine(TS.justDone,true)};
   const go=$("ts-go");if(go)go.onclick=()=>{const dl=P.dials.map((d,i)=>{const inp=box.querySelector(`[data-tsd="${i}"]`),v=Math.max(0,Math.min(d.tot,Math.round(+inp.value||0)));
     return{k:d.k,name:d.name,tot:d.tot,start:v,now:v,prev:null,step:0,last:0,locked:false}});
    G.ses={id:uidGen(),date:today(),kind:P.kind,label:P.label,prof:U.prof,loop:$("ts-loop").value.trim().slice(0,60),dials:dl,cur:0,lap:1,laps:[],changed:false,sameLap:false,msg:""};
-   TS.ans=TS.conf=TS.justDone=null;svcSave();renderSession()};
+   TS.ans=TS.conf=TS.justDone=TS.draft=null;TS.lastMsg="";box.innerHTML="";svcSave();renderSession()};
   return}
- const d=S.dials[S.cur],noun=S.kind,q=TSQ[d.k],ch=S.changed,n=S.dials.filter(x=>x.locked).length,N=S.dials.length;
+ const d=S.dials[S.cur],noun=S.kind,q=TSQ[d.k],ch=S.changed,n=S.dials.filter(x=>x.locked&&!x.skipped).length,N=S.dials.length;
  const ready=(!ch||TS.conf)&&(TS.ans||TS.conf==="less");
  box.innerHTML=`<div class="ts-h"><b>${esc(S.label)}</b><small>${esc(profName(S.prof))} profile${S.loop?` · ${esc(S.loop)}`:""}</small></div>`+tprog(n,N)+
   `<ul class="ts-set">${S.dials.map((x,i)=>`<li class="${x.locked?"ok":""}${i===S.cur?" cur":""}"><b>${esc(x.name)}</b><span>${x.now} out${x.now!==x.start?` <small class="fk">(started at ${x.start})</small>`:""}</span></li>`).join("")}</ul>`+
@@ -3031,45 +3086,47 @@ function renderSession(){const box=$("ts-in");if(!box)return;const S=G.ses;
  const after=()=>{TS.ans=TS.conf=null;svcSave();renderSession();renderTuneLog()};
  $("ts-next").onclick=()=>{if(!((!S.changed||TS.conf)&&(TS.ans||TS.conf==="less")))return;tsStep(TS.ans,S.changed?TS.conf:null);after()};
  $("ts-skip").onclick=()=>{tsStep(null,null,true);after()};
- $("ts-end").onclick=()=>{tsFinish();after()}}
+ $("ts-end").onclick=()=>{TS.lastMsg="";tsFinish();after()}}
 function tlMine(id,on){const t=(G.tunes||[]).find(x=>x.id===id);if(!t)return;
  G.tunes.forEach(x=>{if(x.label===t.label&&x.prof===t.prof&&x.kind===t.kind)x.mine=false});t.mine=!!on;svcSave();renderTuneLog();renderSession()}
 function renderTuneLog(){const el=$("tl-list");if(!el)return;const L=(G.tunes||[]).slice().reverse();$("tl-empty").hidden=L.length>0;
  el.innerHTML=L.map(t=>{const n=t.dials.filter(x=>x.locked).length,N=t.dials.length,pn=esc(profName(t.prof));
-  return `<li><div class="meta"><span>${esc(t.date)} · ${esc(t.label)}</span><button class="tx" data-tdel="${t.id}" aria-label="Delete this tune">Delete</button></div><b>${pn} profile${t.loop?` · ${esc(t.loop)}`:""} · ${t.laps} lap${t.laps===1?"":"s"}</b>${tprog(n,N)}`+
-  `<ul class="td">${t.dials.map(x=>`<li>${esc(x.name)}: ${x.start===x.end?x.end:`${x.start} → ${x.end}`} clicks out${x.locked?" ✓":" (not finished)"}</li>`).join("")}</ul>`+
+  return `<li><div class="meta"><span>${esc(niceDate(t.date))} · ${esc(t.label)}</span><button class="tx" data-tdel="${t.id}" aria-label="Delete this tune">Delete</button></div><b>${pn} profile${t.loop?` · ${esc(t.loop)}`:""} · ${t.laps} lap${t.laps===1?"":"s"}</b>${tprog(n,N)}`+
+  `<ul class="td">${t.dials.map(x=>`<li>${esc(x.name)}: ${x.start===x.end?x.end:`${x.start} → ${x.end}`} clicks out${x.locked?" ✓":x.skipped?" (skipped)":" (not finished)"}</li>`).join("")}</ul>`+
   (t.mine?`<span class="badge">Your ${pn} tune</span> <button class="tx" data-tmine="${t.id}|">Stop using</button>`:`<button data-tmine="${t.id}|1">Use as my ${pn} tune</button>`)+`</li>`}).join("");
  el.querySelectorAll("[data-tdel]").forEach(b=>b.onclick=()=>{G.tunes=(G.tunes||[]).filter(x=>x.id!==b.dataset.tdel);svcSave();renderTuneLog()});
  el.querySelectorAll("[data-tmine]").forEach(b=>b.onclick=()=>{const [id,on]=b.dataset.tmine.split("|");tlMine(id,!!on)})}
 // the setup card shows the tune you chose for this fork or shock and riding profile
 {const rs1=renderSetup;renderSetup=function(){const r=rs1.apply(this,arguments);try{const el=$("r-mytune");if(el){const lab=partFromSetup().label,
  t=(G.tunes||[]).filter(x=>x.mine&&x.label===lab&&x.prof===U.prof&&x.kind===U.mode).slice(-1)[0];el.hidden=!t;
- if(t)el.innerHTML=`<b>Your tune</b> from a trail session on ${esc(t.date)}: ${t.dials.map(x=>`${esc(x.name.toLowerCase())} ${x.end}`).join(" · ")} clicks out. The clicks above are the starting point.`}}catch(e){}return r}}
+ if(t)el.innerHTML=`<b>Your tune</b> from a trail session on ${esc(niceDate(t.date))}: ${t.dials.map(x=>`${esc(x.name.toLowerCase())} ${x.end}`).join(" · ")} clicks out. The clicks above are the starting point.`}}catch(e){}return r}}
 function renderRide(){renderNotes();renderSession();renderTuneLog()}
 function renderService(){
  renderNotes();renderSession();renderTuneLog();
  $("svc-where").textContent=NATIVE?"Saved on this phone. Deleting the app erases it, so make a backup now and then.":"Saved on this phone, in this browser. Clearing your browser data erases it.";
- $("svc-add-what").textContent=U.mode==="fork"?$("r-title").textContent.split(" · ").slice(0,-1).join(" · ")||"the fork in Setup":"the shock in Setup";
- const parts=$("svc-parts");
- if(!G.parts.length){parts.innerHTML=`<p class="fk">No fork or shock yet. Pick yours on the Setup tab, then add it here.</p>`}
+ $("svc-add-what").textContent=partFromSetup().label;
+ const parts=$("svc-parts");{const lab=partFromSetup().label;$("svc-add").firstChild.textContent=G.parts.some(x=>x.label===lab)?"Add another ":"Add ";$("svc-add").classList.toggle("primary",!G.parts.length)}
+ if(!G.parts.length){parts.innerHTML=`<p class="svc-empty">Nothing here yet. Pick your part under <b>My fork</b> or <b>My shock</b>, then add it below to track its service.</p>`}
  else parts.innerHTML=G.parts.map(p=>{const st=svcStatus(p);
   return`<div class="part"><div class="ph"><b>${esc(p.label)}</b><small>${f1(effHours(p))} h ridden${p.ebike?" · e-bike":""}</small></div>`+
   st.map(s=>{const pct=Math.max(0,Math.min(100,s.used/s.h*100));
    const due=s.over?`<span class="due">Due now</span>`:`${f1(s.left)} h left${s.daysLeft!=null?` or ${s.daysLeft} days`:""}`;
    return`<div class="svc"><div class="row"><span>${s.n}</span><span>${due}</span></div><div class="bar"><i style="width:${pct}%" class="${s.over?"over":pct>80?"near":""}"></i></div>
-   <details><summary>Why, and when it was last done</summary><p>${s.why}</p><p class="fk">Every ${s.h} hours${s.yr?" or once a year":""}. ${s.last===p.done[s.k]?"Last done "+s.last.date:p.svcDate?"Counting from your last service on "+p.svcDate:"Counting from when you added it on "+p.added+". Set the date of its last service below if it was done before that"}.</p></details>
+   <details><summary>Why, and when it was last done</summary><p>${s.why}</p><p class="fk">Every ${s.h} hours${s.yr?" or once a year":""}. ${s.last===p.done[s.k]?"Last done "+niceDate(s.last.date):p.svcDate?"Counting from your last service on "+niceDate(p.svcDate):"Counting from when you added it on "+niceDate(p.added)+". Set the date of its last service below if it was done before that"}.</p></details>
    <button class="sm" data-done="${p.id}|${s.k}">Mark done</button></div>`}).join("")+
   `<div class="prow"><label class="svdate">Last serviced <input type="date" max="${today()}" value="${p.svcDate||""}" data-sdate="${p.id}"></label><label>Hours ridden since that service <input type="number" min="0" step="1" value="${p.base||0}" data-base="${p.id}"></label><label class="sw"><input type="checkbox" data-eb="${p.id}" ${p.ebike?"checked":""}> E-bike</label><button class="sm ghost" data-del="${p.id}">Remove</button></div></div>`}).join("");
- const ck=$("ride-parts");ck.innerHTML=G.parts.map(p=>`<label class="sw"><input type="checkbox" value="${p.id}" checked> ${esc(p.label)}</label>`).join("")||`<p class="fk">Add a fork or shock first.</p>`;
- $("ride-list").innerHTML=G.rides.slice().reverse().slice(0,12).map(r=>`<li><span>${esc(r.date)} · ${f1(r.h)} h${r.wet?" · wet, muddy or dusty":""}${r.src?" · from "+esc(r.src):""}</span><button class="sm ghost" data-rdel="${r.id}">Delete</button></li>`).join("")||`<li class="fk">No rides logged yet.</li>`;
+ const ck=$("ride-parts"),off=new Set([...ck.querySelectorAll("input:not(:checked)")].map(i=>i.value));{const rd=$("ride-date");if(!rd.value||rd.value===SV.auto)rd.value=SV.auto=today()}
+ ck.innerHTML=G.parts.map(p=>`<label class="sw"><input type="checkbox" value="${p.id}"${off.has(p.id)?"":" checked"}> ${esc(p.label)}</label>`).join("")||`<p class="fk">Add a fork or shock first.</p>`;
+ $("ride-list").innerHTML=G.rides.slice().reverse().slice(0,SV.all?1e9:12).map(r=>`<li><span>${esc(niceDate(r.date))} · ${f1(r.h)} h${r.wet?" · wet, muddy or dusty":""}${r.src?" · from "+esc(r.src):""}</span><button class="sm ghost" data-rdel="${r.id}">Delete</button></li>`).join("")||`<li class="fk">No rides logged yet.</li>`;
+ if(!SV.all&&G.rides.length>12){$("ride-list").insertAdjacentHTML("beforeend",`<li><button class="link" id="ride-all">Show all ${G.rides.length} rides</button></li>`);$("ride-all").onclick=()=>{SV.all=true;renderService()}}
  chips("c-cond",[["0","Dry"],["1","Wet, muddy or dusty"]],String(SV.wet),v=>{SV.wet=+v;renderService()});
  parts.querySelectorAll("[data-done]").forEach(b=>b.onclick=()=>{const [id,k]=b.dataset.done.split("|"),p=G.parts.find(x=>x.id===id),s=svcPlan(p).find(x=>x.k===k),H=effHours(p);
   p.done[k]={h:H,date:today(),t:Date.now()};(s.resets||[]).forEach(r=>{p.done[r]={h:H,date:today(),t:Date.now()}});svcSave();renderService()});
  parts.querySelectorAll("[data-sdate]").forEach(i=>i.onchange=()=>{const p=G.parts.find(x=>x.id===i.dataset.sdate),v=i.value;p.svcDate=v&&v<=today()?v:"";if(v&&v>today())i.value="";svcSave();renderService()});
- parts.querySelectorAll("[data-base]").forEach(i=>i.onchange=()=>{const p=G.parts.find(x=>x.id===i.dataset.base);p.base=Math.max(0,+i.value||0);svcSave();renderService()});
- parts.querySelectorAll("[data-eb]").forEach(i=>i.onchange=()=>{const p=G.parts.find(x=>x.id===i.dataset.eb);p.ebike=i.checked;svcSave();renderService()});
+ parts.querySelectorAll("[data-base]").forEach(i=>i.onchange=()=>{const p=G.parts.find(x=>x.id===i.dataset.base);const b=Math.max(0,+i.value||0),less=Math.min(0,b-(p.base||0));doneFix(p,d=>d.h+less);p.base=b;svcSave();renderService()});
+ parts.querySelectorAll("[data-eb]").forEach(i=>i.onchange=()=>{const p=G.parts.find(x=>x.id===i.dataset.eb);const f=p.ebike===i.checked?1:i.checked?1.25:.8,b=p.base||0;doneFix(p,d=>d.h>b?b+(d.h-b)*f:d.h);p.ebike=i.checked;svcSave();renderService()});
  parts.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{if(!confirm("Remove this part and its service history?"))return;G.parts=G.parts.filter(x=>x.id!==b.dataset.del);G.rides.forEach(r=>r.parts=r.parts.filter(x=>x!==b.dataset.del));svcSave();renderService()});
- $("ride-list").querySelectorAll("[data-rdel]").forEach(b=>b.onclick=()=>{const r=G.rides.find(x=>x.id===b.dataset.rdel);if(r&&r.hid)G.hskip=(G.hskip||[]).concat(r.hid).slice(-600);
+ $("ride-list").querySelectorAll("[data-rdel]").forEach(b=>b.onclick=()=>{const r=G.rides.find(x=>x.id===b.dataset.rdel);if(r)G.parts.forEach(p=>{if(r.parts.includes(p.id))doneFix(p,d=>(r.at&&d.t?r.at<=d.t:r.date<=d.date)?d.h-rideH(r,p):d.h)});if(r&&r.hid)G.hskip=(G.hskip||[]).concat(r.hid).slice(-600);
   G.rides=G.rides.filter(x=>x.id!==b.dataset.rdel);svcSave();renderService()});
  if(typeof HR==="object"&&HR){hrRender();hrAuto()}}
 const SV={wet:0};
@@ -4739,10 +4796,10 @@ const BRK_FEEL={reb:{fork:["Front kicks up or deflects off roots and rocks; the 
  hsc:{fork:["Front blows through its travel on big hits and bottoms out","Front feels harsh on square edges; arm pump comes on sooner"],shock:["Rear bottoms out on big hits and landings","Rear feels harsh on square edges and kicks on fast hits"]}};
 const BRK_NAME={reb:"Rebound",hsr:"High-speed rebound",lsc:"Low-speed compression",hsc:"High-speed compression"};
 var BRK={pick:null};
-function brkDials(){const dm=U.mode==="fork"?DMP[U.damp]:SDMP[U.sk];if(!dm)return[];const o=[];
- if(dm.r&&!dm.rebClock)o.push(["reb",dm.hr?"Low-speed rebound":"Rebound",dm.r,dm.rGuess]);if(dm.hr)o.push(["hsr","High-speed rebound",dm.hr,false]);
+function brkDials(){const d0=U.mode==="fork"?DMP[U.damp]:SDMP[U.sk];if(!d0)return[];const dm=DAMP.x&&DAMP.x.name===d0.name?DAMP.x:d0;const o=[];
+ if(dm.r&&!dm.rebClock)o.push(["reb",dm.hr?"Low-speed rebound":"Rebound",dm.r,dm.rGuess||dm.rUnk]);if(dm.hr)o.push(["hsr","High-speed rebound",dm.hr,false]);
  if(dm.l&&!dm.lever)o.push(["lsc",dm.h?"Low-speed compression":"Compression",dm.l,dm.lGuess]);if(dm.h)o.push(["hsc","High-speed compression",dm.h,dm.hGuess]);return o}
-function dialNums(lines){const sec=re=>{const x=(lines||[...$("r-lines").children].map(li=>{const b=li.querySelector("b"),h=b?b.textContent:"";return[h,li.textContent.slice(h.length)]})).find(([h])=>re.test(h));return x?x[1]:""},
+function dialNums(lines){const sec=re=>{const x=(lines||[...$("r-lines").children].map(li=>{const b=li.querySelector("b"),h=b?b.textContent:"";return[h,li.textContent.slice(h.length)]})).find(([h])=>re.test(h));return x&&/click/.test(x[1])?x[1]:""},
  n=(t,re)=>{const m=t.match(re);return m?+m[1]:null},R=sec(/^Rebound/),C=sec(/^Compression/);
  return{reb:n(R,/low-speed (\d+)/i)??n(R,/^\s*(\d+)/),hsr:n(R,/high-speed (\d+)/i),lsc:n(C,/low-speed (?:\(inner dial\) )?(\d+)/i)??(/high-speed/i.test(C)?null:n(C,/^\s*(\d+)/)),hsc:n(C,/high-speed (?:\(outer dial\) )?(\d+)/i)}}
 function brkGuess(k){return dialNums()[k]}
@@ -4750,11 +4807,11 @@ function renderBrk(reset){if(!$("brk-out"))return;const D=brkDials(),sel=$("brk-
  if(!D.length){sel.innerHTML="";$("brk-out").innerHTML=`<p class="fk">This ${part} has no dial the app can count, so there's nothing to bracket here.</p>`;renderBrkList();return}
  const keep=sel.value;sel.innerHTML=D.map(d=>`<option value="${d[0]}">${d[1]} (${d[2]} clicks)</option>`).join("");if(D.some(d=>d[0]===keep))sel.value=keep;
  const d=D.find(x=>x[0]===sel.value)||D[0],tot=d[2];
- if(reset||$("brk-now").value===""){const g=brkGuess(d[0]);$("brk-now").value=g!=null&&g<=tot?g:Math.round(tot/2);BRK.pick=null}
+ if(reset||$("brk-now").value===""&&document.activeElement!==$("brk-now")){const g=brkGuess(d[0]);$("brk-now").value=g!=null&&g<=tot?g:dialBase(d[0],tot);BRK.pick=null}
  const now=Math.max(0,Math.min(tot,Math.round(+$("brk-now").value||0))),firm=Math.max(0,now-2),soft=Math.min(tot,now+2),reb=d[0]==="reb"||d[0]==="hsr";
  $("brk-now").max=tot;$("brk-nowl").textContent=`Where it is now (clicks out from fully closed, of ${tot})`;
- const F=BRK_FEEL[d[0]][part],fw=reb?"slower":"firmer",sw=reb?"faster":"softer";
- const runs=[["A",now,"Where it is now. Ride it twice to learn the section."],["B",firm,firm===now?`Already at fully closed, so B is the same as A.`:`${now-firm} clicks ${fw}: turn ${now-firm} clicks clockwise from A.`],["C",soft,soft===now?`Already fully open, so C is the same as A.`:`${soft-now} clicks ${sw}: turn ${soft-firm} clicks counterclockwise from B.`]];
+ const F=BRK_FEEL[d[0]][part],fw=reb?"slower":"firmer",sw=reb?"faster":"softer",ck=n=>n+" click"+(n===1?"":"s");
+ const runs=[["A",now,"Where it is now. Ride it twice to learn the section."],["B",firm,firm===now?`Already at fully closed, so B is the same as A.`:`${ck(now-firm)} ${fw}: turn ${ck(now-firm)} clockwise from A.`],["C",soft,soft===now?`Already fully open, so C is the same as A.`:`${ck(soft-now)} ${sw}: turn ${ck(soft-firm)} counterclockwise from B.`]];
  $("brk-out").innerHTML=`<div class="brk-feel"><div><b>Too ${reb?"fast":"soft"}</b>${esc(F[0])}</div><div><b>Too ${reb?"slow":"firm"}</b>${esc(F[1])}</div></div>
  <ul class="lines" style="margin-top:12px"><li><b>Pick a section</b>One to three minutes you can repeat at the same speed, with the kind of terrain this dial works on: ${reb?"rough, fast hits in a row":d[0]==="hsc"?"square edges, drops and big landings":"berms, braking zones and pumpy ground"}.</li>
  <li><b>Keep everything else the same</b>Same tyre pressures, lines and effort. Change only this dial${d[3]?". The app's click total is an estimate for this dial, so count yours first":""}.</li>
@@ -4765,7 +4822,7 @@ function renderBrk(reset){if(!$("brk-out"))return;const D=brkDials(),sel=$("brk-
  $("brk-out").querySelectorAll("[data-brk]").forEach(b=>b.onclick=()=>{BRK.pick=b.dataset.brk;renderBrk();$("brk-res").scrollIntoView({block:"nearest",behavior:"smooth"})});
  if(BRK.pick){const P=BRK.pick,val=P==="B"?firm:P==="C"?soft:now;let msg,next=null;
   if(P==="A")msg=`Your current setting won. Keep ${now} out, or fine-tune with 1 click either side another day.`;
-  else if(P==="same")msg=`If you can't feel 4 clicks of difference, this dial isn't what's holding you back on this section. Go back to ${now} out, then try a section that works it harder or bracket a different dial.`;
+  else if(P==="same")msg=`If you can't feel ${ck(soft-firm)} of difference, this dial isn't what's holding you back on this section. Go back to ${now} out, then try a section that works it harder or bracket a different dial.`;
   else if(val===now)msg=`That end of the dial is already reached, so ${now} out is as far as it goes.`;
   else{msg=`${P==="B"?capf(fw):capf(sw)} won at ${val} out. It may want even more, so bracket again around ${val}.`;next=val}
   $("brk-res").innerHTML=`<div class="brk-res"><p>${msg}</p><div class="brk-btns">${next!=null?`<button type="button" id="brk-again">Bracket again from ${next}</button>`:""}<button type="button" class="primary" id="brk-save">Save result</button></div></div>`;
@@ -4773,21 +4830,21 @@ function renderBrk(reset){if(!$("brk-out"))return;const D=brkDials(),sel=$("brk-
   $("brk-save").onclick=()=>{G.tests=G.tests||[];G.tests.push({id:uidGen(),date:today(),part:$("r-title").textContent.split(" · ").slice(0,2).join(" · "),dial:d[1],from:now,set:P==="same"?now:val,total:tot,res:P});svcSave();BRK.pick=null;renderBrk();renderBrkList()}}
  renderBrkList()}
 function renderBrkList(){const L=(G.tests||[]).slice().reverse().slice(0,20);
- $("brk-list").innerHTML=L.length?`<li style="border:0;padding-bottom:0"><b>Your results</b></li>`+L.map(t=>`<li><span>${esc(t.date)} · ${esc(t.part)}<br><b>${esc(t.dial)}: ${t.set} out</b> (of ${t.total}, from ${t.from})</span><button class="tx" data-tdel="${t.id}" aria-label="Delete result">Delete</button></li>`).join(""):"";
+ $("brk-list").innerHTML=L.length?`<li style="border:0;padding-bottom:0"><b>Your results</b></li>`+L.map(t=>`<li><span>${esc(niceDate(t.date))} · ${esc(t.part)}<br><b>${esc(t.dial)}: ${t.set} out</b> (of ${t.total}, from ${t.from})</span><button class="tx" data-tdel="${t.id}" aria-label="Delete result">Delete</button></li>`).join(""):"";
  $("brk-list").querySelectorAll("[data-tdel]").forEach(b=>b.onclick=()=>{G.tests=(G.tests||[]).filter(x=>x.id!==b.dataset.tdel);svcSave();renderBrkList()})}
-$("brk-dial").onchange=()=>renderBrk(true);$("brk-now").oninput=()=>{BRK.pick=null;renderBrk()};$("brk").addEventListener("toggle",()=>{if($("brk").open)renderBrk(true)});
+$("brk-dial").onchange=()=>renderBrk(true);$("brk-now").oninput=()=>{BRK.pick=null;renderBrk()};$("brk-now").onblur=()=>{if($("brk-now").value==="")renderBrk()};$("brk").addEventListener("toggle",()=>{if($("brk").open)renderBrk(true)});
 // ---------- shop mode: a mechanic's settings as a link and QR code ----------
 const SHOPK="shop-name-v1",SHOPURL="https://plushbucket.com/#shop=";
-function bikeSnaps(){const m=U.mode,key=idOf(m,U),sv=G.saved||[],hit=sv.find(x=>x.kind===m&&idOf(m,x.snap)===key);const out=[{m,snap:snapOf(m),g:cardGrab()}];
+function bikeSnaps(){const m=U.mode,key=idOf(m,U),sv=G.saved||[],hit=curHit(m,key);const out=[{m,snap:snapOf(m),g:cardGrab()}];
  if(hit){const o=sv.find(x=>x.kind!==m&&(x.bike||x.id)===(hit.bike||hit.id)&&validSnap(x.kind,x.snap));
   if(o){const keep={...U};GRAB++;try{Object.assign(U,o.snap);U.mode=o.kind;renderSetup();out.push({m:o.kind,snap:{...o.snap},g:cardGrab()})}catch(e){}Object.keys(U).forEach(k=>delete U[k]);Object.assign(U,keep);renderSetup();GRAB--}}
  return{name:hit&&hit.name||"",parts:out.sort((a,b)=>a.m===b.m?0:a.m==="fork"?-1:1)}}
 var SHOP=null;
-function shopFill(){const B=bikeSnaps();SHOP=B;if(B.name&&!$("shop-cust").value)$("shop-cust").value=B.name;
+function shopFill(){const B=bikeSnaps();SHOP=B;{const c=$("shop-cust");if(shopFill.bike&&B.name&&shopFill.bike!==B.name)$("shop-notes").value="";if(!c.value||c.value===shopFill.auto){c.value=B.name||"";shopFill.auto=c.value}shopFill.bike=B.name||shopFill.bike}
  
  $("shop-parts").innerHTML=B.parts.map((p,i)=>{const g=p.g,D=dialNums(g.lines),r=D.reb==null?"":D.hsr!=null?`low-speed ${D.reb}, high-speed ${D.hsr} out`:`${D.reb} out`,lo=D.lsc,hi=D.hsc;
   const mx=/max/i.test(g.l3),f=[["psi",g.l1.replace(/^Starting pressure$/,"Air pressure"),g.psi],["sag","Sag you measured",""],["reb","Rebound",r],["comp","Compression",lo!=null||hi!=null?[lo!=null&&(hi!=null?"low-speed ":"")+lo,hi!=null&&"high-speed "+hi].filter(x=>x!==false).join(", ")+" out":""],["tok",mx?"Volume spacers":g.l3,mx?"":g.tok]];
-  return`<div class="shop-part"><h3>${esc(g.title)}</h3><div class="grid2">${f.map(([k,l,v])=>`<div class="field"><label for="sp-${i}-${k}">${esc(l)}</label><input id="sp-${i}-${k}" type="text" maxlength="40" value="${esc(v||"")}"></div>`).join("")}</div></div>`}).join("")+
+  return`<div class="shop-part"><h3>${esc(g.title)}</h3><div class="grid2">${f.map(([k,l,v])=>`<div class="field${k==="comp"?" wide":""}"><label for="sp-${i}-${k}">${esc(l)}</label><input id="sp-${i}-${k}" type="text" maxlength="40" value="${esc(v||"")}"></div>`).join("")}</div></div>`}).join("")+
   (B.parts.length<2?`<p class="fk">Only the ${B.parts[0].m} is included. Save the fork and shock to the same bike in the garage to send both.</p>`:"");
  $("shop-out").hidden=true}
 const b64u={enc:u=>{let s="";u.forEach(c=>s+=String.fromCharCode(c));return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")},dec:t=>{t=t.replace(/-/g,"+").replace(/_/g,"/");const s=atob(t+"===".slice((t.length+3)%4));return Uint8Array.from(s,c=>c.charCodeAt(0))}};
@@ -4814,33 +4871,34 @@ try{$("shop-name").value=localStorage.getItem(SHOPK)||""}catch(e){}
 function validSnap(m,k){try{return m==="fork"?!!CAT[k.brand].forks[k.fork]:!!SHK[k.sb].shocks[k.sk]}catch(e){return false}}
 function showShop(o,incoming,qr){let ov=$("card-ov");if(!ov){ov=document.createElement("div");ov.id="card-ov";document.body.appendChild(ov)}
  const lab={psi:0,sag:"Sag measured",reb:"Rebound",comp:"Compression",tok:1};
- ov.innerHTML=`<div class="scard" role="dialog" aria-label="Setup from a shop"><div class="sc-h"><b>PLUSHBUCKET</b><span>${esc(o.d||"")}</span></div><h2>${esc(o.c||"Your setup")}</h2><p class="sc-sub">${o.s?`Set up by ${esc(o.s)}`:"Set up by your mechanic"}</p>
+ ov.innerHTML=`<div class="scard" role="dialog" aria-label="Setup from a shop"><div class="sc-h"><b>PLUSHBUCKET</b><span>${esc(niceDate(o.d))}</span></div><h2>${esc(o.c||"Your setup")}</h2><p class="sc-sub">${o.s?`Set up by ${esc(o.s)}`:"Set up by your mechanic"}</p>
   ${(o.p||[]).map(p=>`<h3>${esc(p.t||"")}</h3><table>${Object.entries(p.f||{}).map(([k,v])=>`<tr><td>${esc(typeof lab[k]==="number"?(p.l||[])[lab[k]]||k:lab[k]||k)}</td><td><b>${esc(v)}</b></td></tr>`).join("")}</table>`).join("")}
   ${o.n?`<h3>Notes</h3><p style="margin:0">${esc(o.n)}</p>`:""}${qr?`<div style="width:160px;margin:12px auto 0">${qr}</div>`:""}
   <p class="sc-f">These are the settings your mechanic set. Clicks count counterclockwise from fully closed. Check sag after your first ride, and never exceed the maximum pressure printed on your fork or shock. plushbucket.com</p></div>
   <div class="scbtns"><span class="fk">${incoming?"Add the bike to your garage to keep these settings with it.":""}</span>${incoming?`<button type="button" class="primary" id="shop-keep">Add to my garage</button>`:""}<button type="button" ${incoming?"":'class="primary"'} id="card-close">Close</button></div>`;
- ov.hidden=false;ov.scrollTop=0;$("card-close").onclick=()=>{ov.hidden=true};ov.onclick=e=>{if(e.target===ov)ov.hidden=true};
- if(incoming)$("shop-keep").onclick=()=>{const name=(o.c||o.s||"From the shop").slice(0,40);let n=0;(o.p||[]).forEach(p=>{if(validSnap(p.m,p.k)){addPart(p.m,{...U,...p.k},name);n++}});
+ ovOpen(ov);
+ if(incoming)$("shop-keep").onclick=()=>{const name=(o.c||o.s||"From the shop").slice(0,40);let n=0;
+  // settings the link leaves out are off, not whatever this phone had
+  const clean=p=>({...Object.fromEntries(SNAPK[p.m].filter(k=>!["w","unit","rate"].includes(k)).map(k=>[k,undefined])),eb:false,...p.k});(o.p||[]).forEach(p=>{if(validSnap(p.m,p.k)){addPart(p.m,{...U,...clean(p)},name);n++}});
   G.sheets=G.sheets||[];G.sheets.push({id:uidGen(),got:today(),o});svcSave();renderShopList();
-  const first=(o.p||[]).find(p=>validSnap(p.m,p.k));if(document.body.classList.contains("landing")){try{localStorage.setItem(LDK,"1")}catch(e){}try{closeLanding()}catch(e){}}if(first){Object.assign(U,first.k);U.mode=first.m;pickSet(first.m,false);setTab("u");renderSetup()}
-  $("shop-keep").textContent=n?"Added":"Saved";$("shop-keep").disabled=true}}
+  const first=(o.p||[]).find(p=>validSnap(p.m,p.k));if(document.body.classList.contains("landing")){try{localStorage.setItem(LDK,"1")}catch(e){}try{closeLanding()}catch(e){}}if(first){Object.assign(U,clean(first));U.mode=first.m;$("wt").value=U.w;$("eb").checked=!!U.eb;$("rate").value=U.rate;pickSet(first.m,false);setTab("u");renderSetup()}
+  $("shop-keep").textContent=n?"Added":"Saved";$("shop-keep").disabled=true;$("card-close").focus({preventScroll:true})}}
 function renderShopList(){const L=(G.sheets||[]).slice().reverse();
- $("shop-list").innerHTML=L.length?`<li style="border:0;padding-bottom:0"><b>Setups you've received</b></li>`+L.map(x=>`<li><span>${esc(x.o.d||x.got)} · ${esc(x.o.c||"Setup")}${x.o.s?" · "+esc(x.o.s):""}</span><span><button class="tx" data-sopen="${x.id}">Open</button><button class="tx" data-sdel="${x.id}" aria-label="Delete">Delete</button></span></li>`).join(""):"";
+ $("shop-list").innerHTML=L.length?`<li style="border:0;padding-bottom:0"><b>Setups you've received</b></li>`+L.map(x=>`<li><span>${esc(niceDate(x.o.d||x.got))} · ${esc(x.o.c||"Setup")}${x.o.s?" · "+esc(x.o.s):""}</span><span><button class="tx" data-sopen="${x.id}">Open</button><button class="tx" data-sdel="${x.id}" aria-label="Delete">Delete</button></span></li>`).join(""):"";
  $("shop-list").querySelectorAll("[data-sopen]").forEach(b=>b.onclick=()=>{const x=G.sheets.find(y=>y.id===b.dataset.sopen);if(x)showShop(x.o,false)});
  $("shop-list").querySelectorAll("[data-sdel]").forEach(b=>b.onclick=()=>{G.sheets=G.sheets.filter(y=>y.id!==b.dataset.sdel);svcSave();renderShopList()})}
 async function openShopLink(t){const i=t.indexOf("#shop=");if(i<0)throw new Error("no setup in link");return showShop(await shopDecode(t.slice(i+6).trim()),true)}
 $("shop-open").onclick=async()=>{try{await openShopLink($("shop-paste").value)}catch(e){$("shop-paste").setCustomValidity("That doesn't look like a Plushbucket setup link.");$("shop-paste").reportValidity();setTimeout(()=>$("shop-paste").setCustomValidity(""),2500)}};
 renderShopList();
-const shopFromHash=()=>{if(location.hash.startsWith("#shop="))setTimeout(async()=>{try{if(typeof closeLanding==="function"&&document.body.classList.contains("landing"))closeLanding();await openShopLink(location.hash)}catch(e){}try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}},400)};
+const shopFromHash=()=>{if(location.hash.startsWith("#shop="))setTimeout(async()=>{let o=null;try{o=await shopDecode(location.hash.slice(6).trim())}catch(e){}if(o&&typeof o==="object"){if(document.body.classList.contains("landing"))closeLanding();try{showShop(o,true)}catch(e){}}else alert("That setup link looks incomplete. Ask the shop to send it again.");try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}},400)};
 shopFromHash();addEventListener("hashchange",shopFromHash);
 $("card-open").onclick=openCard;
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-tcard]"))openCard(true)});
 try{const b=JSON.parse(localStorage.getItem("bal-v1")||"{}");$("bal-f").value=b.f||"";$("bal-r").value=b.r||""}catch(e){}
 ["bal-f","bal-r"].forEach(id=>$(id).oninput=()=>{try{localStorage.setItem("bal-v1",JSON.stringify({f:$("bal-f").value,r:$("bal-r").value}))}catch(e){}renderBal()});renderBal();
-$("ride-date").value=today();
 $("svc-add").onclick=()=>{G.parts.push(partFromSetup());svcSave();renderService()};
 $("ride-add").onclick=()=>{const hrs=parseFloat($("ride-h").value),ids=[...$("ride-parts").querySelectorAll("input:checked")].map(i=>i.value);
- if(!(hrs>0)||!ids.length)return;G.rides.push({id:uidGen(),date:$("ride-date").value||today(),h:hrs,wet:!!SV.wet,parts:ids});svcSave();renderService()};
+ const say=t=>{$("ride-msg").textContent=t};if(!(hrs>0))return say("Enter how many hours you rode.");if(!ids.length)return say(G.parts.length?"Tick the fork or shock you rode.":"Add your fork or shock above first.");say("");G.rides.push({id:uidGen(),at:Date.now(),date:$("ride-date").value||today(),h:hrs,wet:!!SV.wet,parts:ids});svcSave();renderService()};
 svcInit();
 // ---------- tip jar (iPhone app only): optional tips through Apple's in-app purchases; they unlock nothing ----------
 var TIPS=["com.plushbucket.app.tip.small","com.plushbucket.app.tip.coffee","com.plushbucket.app.tip.big2"]  // tip.big was created and deleted in App Store Connect, so it can never be reused;
@@ -4860,7 +4918,7 @@ function dcGet(){try{return JSON.parse(localStorage.getItem("dial-counts-v1")||"
 function dcSet(C){try{localStorage.setItem("dial-counts-v1",JSON.stringify(C))}catch(e){}}
 function dcCur(){return U.mode==="fork"?["f:"+U.damp,DMP[U.damp]]:["s:"+U.sk,SDMP[U.sk]]}
 function dcObj(k){const[m,id]=k.split(":");return(m==="f"?DMP:SDMP)[id]}
-function dcApply(){const C=dcGet();Object.keys(C).forEach(k=>{const d=dcObj(k);if(!d)return;if(!DCO[k])DCO[k]=JSON.parse(JSON.stringify(d));const o=DCO[k];
+function dcApply(){const C=dcGet();Object.keys(DCO).forEach(k=>{if(C[k])return;const d=dcObj(k);if(d){Object.keys(d).forEach(x=>delete d[x]);Object.assign(d,DCO[k])}delete DCO[k]});Object.keys(C).forEach(k=>{const d=dcObj(k);if(!d)return;if(!DCO[k])DCO[k]=JSON.parse(JSON.stringify(d));const o=DCO[k];
  dcDials().forEach(([f,,g])=>{d[f]=o[f];if(o[g])d[g]=true;else delete d[g]});if(o.rUnk)d.rUnk=true;else delete d.rUnk;d.init={...o.init};
  dcDials().forEach(([f,,g])=>{const n=Math.round(+((C[k]||{})[f]));if(!(n>0&&n<=60)||!o[f]||(f==="l"&&o.lever))return;d[f]=n;delete d[g];if(f==="r")delete d.rUnk;if(o.init&&o.init[f]!=null)d.init[f]=Math.min(n,Math.round(o.init[f]*n/o[f]))})})}
 function renderDcount(){const el=$("dcount");if(!el||DCO===undefined)return;const[k,d]=dcCur(),o=(DCO||{})[k]||d,C=dcGet()[k]||{};
@@ -4894,7 +4952,8 @@ async function watchTake(){const W=watchPlugin();if(!W)return;let r;try{r=await 
  let n=0;((r&&r.rides)||[]).forEach(s=>{let o;try{o=JSON.parse(s)}catch(e){return}if(!o||!(o.h>0)||G.rides.some(x=>x.id===o.id))return;
   const ids=(o.parts||[]).map(pid=>{const x=(G.saved||[]).find(y=>y.id===pid);if(!x)return null;
    return withSnap(x,()=>{const p=partFromSetup(),ex=G.parts.find(q=>q.label===p.label);if(ex)return ex.id;G.parts.push(p);return p.id})}).filter(Boolean);
-  if(!ids.length)return;G.rides.push({id:o.id,date:/^\d{4}-\d\d-\d\d$/.test(o.date)?o.date:today(),h:Math.round(o.h*100)/100,wet:!!o.wet,parts:ids});n++});
+  // a ride for a bike that has left the garage stays in the list, so it isn't lost
+  G.rides.push({id:o.id,at:Date.now(),...(ids.length?{}:{src:"your watch (that bike is no longer in your garage)"}),date:/^\d{4}-\d\d-\d\d$/.test(o.date)?o.date:today(),h:Math.round(o.h*100)/100,wet:!!o.wet,parts:ids});n++});
  if(n){svcSave();if(tab==="v")renderService()}}
 if(watchPlugin()){try{watchPlugin().addListener("ride",()=>watchTake())}catch(e){}
  setTimeout(()=>{watchTake();watchPush()},1500);
@@ -4948,11 +5007,11 @@ async function hrFind(ask){const H=hrPlugin();if(!H||HR.busy)return;HR.busy=true
  catch(e){HR.msg=`Couldn't read ${hrName()} just now. Try again in a moment.`}
  finally{HR.busy=false;hrRender()}}
 function hrAuto(){if(!hrPlugin()||HR.busy||!HR.st||!HR.st.available||!hrAsked()||Date.now()-HR.at<6e4)return;hrFind(false)}
-function hrAdd(){let n=0;
+function hrAdd(){let n=0,sk=0;
  HR.list.forEach(w=>{const s=HR.sel[w.id]||{},g=HR.groups.find(x=>x.k===s.g),ids=hrOk(w,g);
-  if(!s.on||!ids.length){G.hskip=(G.hskip||[]).concat(w.ids).slice(-600);return}
-  G.rides.push({id:uidGen(),date:hrDay(w.start),h:Math.round((w.duration||0)/36)/100,wet:!!s.wet,parts:ids,src:w.source||hrName(),hid:w.ids,hs:w.start,he:w.end});n++});
- HR.list=[];HR.sel={};HR.msg=n?`Added ${n} ride${n===1?"":"s"} to the service log.`:"Done. Those rides won't be offered again.";HR.at=Date.now();svcSave();renderService()}
+  if(!ids.length)return;if(!s.on){sk++;G.hskip=(G.hskip||[]).concat(w.ids).slice(-600);return}
+  G.rides.push({id:uidGen(),at:Date.now(),date:hrDay(w.start),h:Math.round((w.duration||0)/36)/100,wet:!!s.wet,parts:ids,src:w.source||hrName(),hid:w.ids,hs:w.start,he:w.end});n++});
+ HR.list=[];HR.sel={};HR.msg=n?`Added ${n} ride${n===1?"":"s"} to the service log.`:sk?"Done. Those rides won't be offered again.":"Nothing added. Those rides are from before the last service, so they don't count toward this one.";HR.at=Date.now();svcSave();renderService()}
 function hrRender(){const box=$("hr-box");if(!box)return;const H=hrPlugin(),st=HR.st,on=!!(H&&st&&(st.available||st.needsInstall));
  box.hidden=!on;$("hr-h").hidden=!on;if(!on)return;const N=hrName();
  // the list is rebuilt on every change: remember which control had focus, to give it back afterwards
@@ -4990,7 +5049,7 @@ if(hrPlugin()){setTimeout(hrInit,800);document.addEventListener("visibilitychang
  // back from Health Connect's settings: if access was just given, look right away
  if(hrAndroid()){const H=hrPlugin(),was=!!HR.st.granted;H&&H.status().then(s=>{HR.st=s;if(s.granted&&!was){HR.at=0;HR.perm=true;HR.msg=""}hrRender();if(tab==="v")hrAuto()}).catch(()=>{})}else if(tab==="v")hrAuto()}})}
 // ---------- backup and restore (all data lives in this browser) ----------
-const BKEYS=()=>[SK,TUNESK,LASTK,LDK];
+const BKEYS=()=>[SK,TUNESK,LASTK,LDK,"dial-counts-v1","bal-v1",SHOPK];
 $("bk-exp").onclick=async()=>{const data={app:"Plushbucket",version:1,saved:new Date().toISOString(),store:{}};
  BKEYS().forEach(k=>{try{const v=localStorage.getItem(k);if(v!=null)data.store[k]=v}catch(e){}});data.store[SK]=JSON.stringify(G);
  const name=`plushbucket-backup-${today()}.json`,blob=new Blob([JSON.stringify(data,null,1)],{type:"application/json"});
@@ -5007,7 +5066,7 @@ $("bk-imp").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f
   let g={parts:[],rides:[]};try{g=JSON.parse(d.store[SK]||"{}")}catch(x){}
   if(!confirm(`Restore the backup from ${String(d.saved||"").slice(0,10)}? It has ${(g.parts||[]).length} fork${(g.parts||[]).length===1?"":"s"} or shock${(g.parts||[]).length===1?"":"s"} in the service log and ${(g.rides||[]).length} ride${(g.rides||[]).length===1?"":"s"}. It replaces what's saved on this phone now.`))return;
   BKEYS().forEach(k=>{try{if(d.store[k]!=null)localStorage.setItem(k,d.store[k])}catch(x){}});
-  G={parts:g.parts||[],rides:g.rides||[],saved:g.saved||[],notes:g.notes||[],tests:g.tests||[],sheets:g.sheets||[],hskip:g.hskip||[]};await svcSave();
+  G={...g,parts:g.parts||[],rides:g.rides||[],saved:g.saved||[],notes:g.notes||[],tests:g.tests||[],sheets:g.sheets||[],hskip:g.hskip||[]};await svcSave();
   $("bk-msg").textContent="Restored. Reloading…";setTimeout(()=>location.reload(),600)}
  catch(x){$("bk-msg").textContent="That file isn't a Plushbucket backup, so nothing was changed."}};
 
